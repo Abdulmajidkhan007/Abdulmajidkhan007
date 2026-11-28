@@ -11,8 +11,8 @@ compatibility_date = "2026-10-01"
 SITES = '''
 {
   "https://abdulmajidkhan007.github.io": "Xizmatlar sayti",
-  "https://nafidastur.uz": "Xizmatlar sayti",
-  "https://www.nafidastur.uz": "Xizmatlar sayti",
+  "https://nafisoft.uz": "Xizmatlar sayti",
+  "https://www.nafisoft.uz": "Xizmatlar sayti",
   "https://abdulmajidkhan-portfolio.web.app": "Portfolio",
   "https://abdulmajidkhan-portfolio.firebaseapp.com": "Portfolio"
 }
