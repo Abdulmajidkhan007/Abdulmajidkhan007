@@ -13,6 +13,8 @@ SITES = '''
   "https://abdulmajidkhan007.github.io": "Xizmatlar sayti",
   "https://nafisoft.uz": "Xizmatlar sayti",
   "https://www.nafisoft.uz": "Xizmatlar sayti",
+  "https://abdulmajid.uz": "Portfolio",
+  "https://www.abdulmajid.uz": "Portfolio",
   "https://abdulmajidkhan-portfolio.web.app": "Portfolio",
   "https://abdulmajidkhan-portfolio.firebaseapp.com": "Portfolio"
 }
