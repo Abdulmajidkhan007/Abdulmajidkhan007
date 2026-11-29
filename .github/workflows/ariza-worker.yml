@@ -54,7 +54,8 @@ jobs:
             TELEGRAM_BOT_TOKEN
             TELEGRAM_CHAT_ID
         env:
-          LEAD_BUTTONS: ${{ vars.LEAD_BUTTONS }}
+          # Variable qo'yilmagan bo'lsa wrangler-action yiqiladi ("Value for var LEAD_BUTTONS not found").
+          LEAD_BUTTONS: ${{ vars.LEAD_BUTTONS || 'off' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       # Webhook holati har deploy'da chiqadi (o'zgartirmaydi). Boshqa joyda polling bo'lsa,
