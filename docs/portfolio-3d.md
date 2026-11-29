@@ -2,7 +2,7 @@
 
 > 3D portfolio sayti: React Three Fiber sahnasi, GSAP animatsiyalari, Firebase backend bilan.
 
-**Repo:** https://github.com/Abdulmajidkhan007/portfolio-3d (public) · **Jonli:** https://abdulmajidkhan-portfolio.web.app
+**Repo:** https://github.com/Abdulmajidkhan007/portfolio-3d (public) · **Jonli:** https://abdulmajid.uz
 **Holat:** ✅ Ishlayapti (forma — Blaze'dan keyin)
 
 ---
@@ -64,7 +64,7 @@ xatti-harakati bir xil emas.
 
 ## Holat
 
-**Ishlaydi:** sayt jonli — https://abdulmajidkhan-portfolio.web.app (Firebase
+**Ishlaydi:** sayt jonli — https://abdulmajid.uz (Firebase
 Hosting, Spark). 3D sahna, scroll animatsiyalari, 451 ta test. Deploy telefondan:
 `main` ga push → GitHub Actions → Firebase (service account bilan).
 Rezyume bitta manbada (`scripts/resume/resume.html`); test PDF HTML'dan

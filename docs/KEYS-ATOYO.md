@@ -59,8 +59,8 @@ Market'da emas, to'g'ridan-to'g'ri tarqatiladi.
 
 Shunga o'xshash tizim — do'kon sayti + Telegram bot + buyurtmalar guruhga —
 sizning biznesingiz uchun ham qilinadi. Yozing: [@abdulmajid_sharipov](https://t.me/abdulmajid_sharipov)
-· Xizmatlar va paketlar: https://abdulmajidkhan007.github.io/Abdulmajidkhan007/
-· Shu keys sayt ko'rinishida: https://abdulmajidkhan007.github.io/Abdulmajidkhan007/keys-atoyo.html
+· Xizmatlar va paketlar: https://nafisoft.uz/
+· Shu keys sayt ko'rinishida: https://nafisoft.uz/keys-atoyo.html
 
 ---
 

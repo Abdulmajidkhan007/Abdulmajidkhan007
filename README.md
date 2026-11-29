@@ -3,11 +3,11 @@ Abdulmajid Sharipov
 
 ### Frontend Developer · Qo'qon, O'zbekiston
 
-[GitHub](https://github.com/Abdulmajidkhan007) | [LinkedIn](https://linkedin.com/in/abdulmajid-sharipov-profile) | [Portfolio](https://abdulmajidkhan-portfolio.web.app) | [Telegram](https://t.me/abdulmajid_sharipov) | abdulmajidsharipovish@gmail.com | [Rezyume (PDF)](https://abdulmajidkhan-portfolio.web.app/Abdulmajid_Sharipov_Frontend_CV.pdf)
+[GitHub](https://github.com/Abdulmajidkhan007) | [LinkedIn](https://linkedin.com/in/abdulmajid-sharipov-profile) | [Portfolio](https://abdulmajid.uz) | [Telegram](https://t.me/abdulmajid_sharipov) | abdulmajidsharipovish@gmail.com | [Rezyume (PDF)](https://abdulmajid.uz/Abdulmajid_Sharipov_Frontend_CV.pdf)
 
 React va TypeScript bilan veb va mobil interfeyslar quraman; backendni o'zim yopaman va kerak bo'lganda AI integratsiyasini qo'shaman.
 
-💼 **Buyurtma qabul qilaman:** Telegram bot · do'kon sayti · landing — [xizmatlar sayti](https://abdulmajidkhan007.github.io/Abdulmajidkhan007/) · [Atoyo keysi](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/KEYS-ATOYO.md) · kanal: [@NafiSoftUz](https://t.me/NafiSoftUz)
+💼 **Buyurtma qabul qilaman:** Telegram bot · do'kon sayti · landing — [xizmatlar sayti](https://nafisoft.uz/) · [Atoyo keysi](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/KEYS-ATOYO.md) · kanal: [@NafiSoftUz](https://t.me/NafiSoftUz)
 
 
 ISH TAJRIBASI
@@ -43,8 +43,8 @@ LOYIHALAR
 ❄️ **[telegram-bots](https://github.com/Abdulmajidkhan007/telegram-bots)** — 16 ta bot bitta repoda, bitta buyruq bilan ishga tushadi. Hozir hammasi to'xtatilgan (2026-11), shuning uchun jonli bot havolalari yo'q; kod ochiq<br>
 <sub>Node · Python · TypeScript · Gemini API · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/telegram-bots.md)</sub>
 
-✅ **[portfolio-3d](https://abdulmajidkhan-portfolio.web.app)** — 3D portfolio: React Three Fiber sahnasi, uz/en, rezyume PDF; telefondan GitHub Actions orqali Firebase'ga deploy<br>
-<sub>React Three Fiber · three.js · GSAP · Vite 8 · Firebase · [🌐 jonli](https://abdulmajidkhan-portfolio.web.app) · [💻 kod](https://github.com/Abdulmajidkhan007/portfolio-3d) · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/portfolio-3d.md)</sub>
+✅ **[portfolio-3d](https://abdulmajid.uz)** — 3D portfolio: React Three Fiber sahnasi, uz/en, rezyume PDF; telefondan GitHub Actions orqali Firebase'ga deploy<br>
+<sub>React Three Fiber · three.js · GSAP · Vite 8 · Firebase · [🌐 jonli](https://abdulmajid.uz) · [💻 kod](https://github.com/Abdulmajidkhan007/portfolio-3d) · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/portfolio-3d.md)</sub>
 
 🚧 **[learning-center-front](https://github.com/nurulloh-coder-dev/learning-center-front)** — o'quv markazi CRM'i (A.L.I.A.), jamoaviy loyiha: men frontend tomonidaman<br>
 <sub>React 19 · TypeScript · Vite 8 · Tailwind v4 · TanStack Query 5 · Vitest · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/learning-center-front.md)</sub>
@@ -97,7 +97,7 @@ QO'SHIMCHA
 
 * **Tillar:** o'zbek — ona tili; ingliz — texnik hujjatlarni o'qiy olaman; rus — boshlang'ich.
 * **Ish formati:** masofaviy ishga tayyorman; Toshkentga ko'chish — kelishuv asosida.
-* [Rezyume (PDF)](https://abdulmajidkhan-portfolio.web.app/Abdulmajid_Sharipov_Frontend_CV.pdf) · [Vizitka](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/vizitka/vizitka.pdf)
+* [Rezyume (PDF)](https://abdulmajid.uz/Abdulmajid_Sharipov_Frontend_CV.pdf) · [Vizitka](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/vizitka/vizitka.pdf)
 
 ---
 
