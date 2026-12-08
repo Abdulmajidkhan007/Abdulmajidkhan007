@@ -49,14 +49,17 @@ LOYIHALAR
 🚧 **[learning-center-front](https://github.com/nurulloh-coder-dev/learning-center-front)** — o'quv markazi CRM'i (A.L.I.A.), jamoaviy loyiha: men frontend tomonidaman<br>
 <sub>React 19 · TypeScript · Vite 8 · Tailwind v4 · TanStack Query 5 · Vitest · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/learning-center-front.md)</sub>
 
-🚧 **[lumina](https://lumina-007app.web.app)** — Instagram uslubidagi social ilova; veb jonli, Android APK GitHub Releases'da, Play Store'da hali yo'q<br>
-<sub>React Native (bare) · TanStack Query · Zustand · Firebase · [🌐 jonli](https://lumina-007app.web.app) · [📱 APK](https://github.com/Abdulmajidkhan007/lumina/releases/latest/download/lumina.apk) · [💻 kod](https://github.com/Abdulmajidkhan007/lumina) · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/lumina.md)</sub>
+🚧 **[Lahza](https://lumina-007app.web.app)** 🔒 — Instagram uslubidagi social ilova (avval "Lumina"); veb jonli, Android APK bor, Play Store'da hali yo'q (repo yopiq)<br>
+<sub>React Native (bare) · TanStack Query · Zustand · Firebase · NestJS · [🌐 jonli](https://lumina-007app.web.app) · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/lumina.md)</sub>
 
 🚧 **[rn-r-e-commerce](https://kids-wear-007.web.app)** 🔒 — KidsWear: bolalar kiyimi do'koni, veb + Android bitta monorepoda; veb jonli (demo katalog, test to'lov), Android APK ham bor (repo yopiq)<br>
 <sub>React 19 · Vite 8 · MUI 9 · React Native (bare) · Turborepo · Firebase · [🌐 jonli](https://kids-wear-007.web.app) · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/rn-r-e-commerce.md)</sub>
 
-🚧 **[suhbat](https://suhbatweb-production.up.railway.app)** — o'zbekcha messenjer: shaxsiy chat, guruh, kanal, 1:1 qo'ng'iroq (WebRTC, o'z TURN serveri); veb jonli, desktop va Android relizlari GitHub'da (beta)<br>
-<sub>NestJS · Prisma 7 · PostgreSQL · Socket.IO · React 19 · Electron · React Native (bare) · [🌐 jonli](https://suhbatweb-production.up.railway.app) · [📦 reliz](https://github.com/Abdulmajidkhan007/suhbat/releases/latest) · [💻 kod](https://github.com/Abdulmajidkhan007/suhbat) · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/suhbat.md)</sub>
+🚧 **[Gashtak](https://web.gashtak-app.uz)** 🔒 — o'zbekcha messenjer (avval "Suhbat"): shaxsiy chat, guruh, kanal, 1:1 qo'ng'iroq (WebRTC, o'z TURN serveri); veb jonli, desktop va Android beta (repo yopiq)<br>
+<sub>NestJS · Prisma 7 · PostgreSQL · Socket.IO · React 19 · Electron · React Native (bare) · [🌐 jonli](https://web.gashtak-app.uz) · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/suhbat.md)</sub>
+
+🚧 **[Memory Game](https://nafisoft.uz/memory-game/)** 🔒 — xotira o'yini: veb (PWA) va Android bitta umumiy o'yin mantig'ida; 3 til, reyting, qorong'i/yorug' mavzu (repo yopiq)<br>
+<sub>React 19 · Vite 8 · TypeScript · React Native (bare) · Fastify · PostgreSQL · [🌐 jonli](https://nafisoft.uz/memory-game/)</sub>
 
 🚧 **[uzbek-tg](https://github.com/Abdulmajidkhan007/uzbek-tg)** — Telegram uchun uchinchi tomon mijozi (Android): haqiqiy akkaunt, chatlar, media va ghost mode (o'qildi / onlayn / yozmoqda yuborilmaydi); ghost mode telefonda hali sinalmagan<br>
 <sub>React Native (bare) · TDLib · TypeScript · Zustand · Reanimated · [💻 kod](https://github.com/Abdulmajidkhan007/uzbek-tg) · [📄 batafsil](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/uzbek-tg.md)</sub>

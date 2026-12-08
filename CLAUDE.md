@@ -32,9 +32,11 @@ kompyuter, kanal matnlari, post qoralamalari) — yopiq **`Abdulmajidkhan007/huj
   Bo'lim sarlavhalari katta harf, setext H2. Rezyume (`hujjatlar/rezyume/`, portfolio-3d PDF) bilan mos.
 - Loyihalar (2026-10-04 qarori, shu tartibda): atoyo-e-commerce (atoyo.uz), Organick_org,
   telegram-bots (ochiq botlar username bilan), portfolio-3d, learning-center-front
-  (nurulloh-coder-dev, jamoaviy — men frontend), lumina, rn-r-e-commerce, suhbat (2026-10-30
-  qo'shildi), uzbek-tg (2026-11-13 qo'shildi), go-uz.
-  lumina, uzbek-tg va go-uz — bare React Native CLI, Expo emas.
+  (nurulloh-coder-dev, jamoaviy — men frontend), Lahza (avval lumina; repo `lahza`), rn-r-e-commerce,
+  Gashtak (avval suhbat; repo `gashtak`, 2026-10-30 qo'shildi), Memory Game (2026-12-08 qo'shildi),
+  uzbek-tg (2026-11-13 qo'shildi), go-uz. Lahza, Gashtak, Memory Game repolari yopiq → README'da 🔒,
+  repo/reliz havolasi qo'yilmaydi (tashqi ko'ruvchiga 404).
+  Lahza, Memory Game mobil, uzbek-tg va go-uz — bare React Native CLI, Expo emas.
 - Holat faqat: ✅ Ishlayapti · 🚧 Qurilmoqda · ❄️ Muzlatilgan. "Rejalashtirilgan" yo'q.
   ✅ lar birinchi.
 - Stack'da versiya faqat hozirgi major bo'lsa (React 19, Next.js 16, Tailwind v4, Vite 8,
