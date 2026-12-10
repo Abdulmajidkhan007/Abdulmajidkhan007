@@ -1,6 +1,6 @@
 # atoyo-e-commerce
 
-> Qo'qondagi santexnika do'koni uchun e-commerce platformasi: veb, Android ilova, do'kon kompyuteri, televizor ekrani va Telegram bot — bitta baza ustida.
+> Qo'qondagi santexnika do'koni uchun e-commerce platformasi: veb, Android ilova, iOS (PWA), do'kon kompyuteri, televizor ekrani, Telegram bot va kanal, admin panel va AI yordamchilar — bitta baza ustida.
 
 **Repo:** 🔒 Private repo — ko'rish uchun so'rang (2026-10-26 dan) · ~~Jonli: atoyo.uz~~ (to'xtatilgan)
 **Holat:** ❄️ Muzlatilgan — 2026-10-26 da to'xtatildi
@@ -25,7 +25,10 @@ panel va buyurtma tushganda darrov xabar beradigan kanal.
 | Baza | Firebase Firestore (real-time) |
 | Auth | Firebase Authentication — Google Sign-In + OTP |
 | Hosting | Firebase Hosting |
-| Integratsiya | Telegram Bot API — buyurtma xabarnomasi |
+| Integratsiya | Telegram Bot API — buyurtmalar guruhi, bot, kanalga avtopost, stikerlar |
+| AI | Anthropic (yordamchi: savol-javob, narx va qoldiq bazadan), Gemini (rasm: tahlil, fon/rakurs, stiker) |
+| Xabarnoma | SMS (Eskiz), email, push (ilova) |
+| Mijoz ilovalari | Android APK (to'g'ridan-to'g'ri tarqatiladi), iOS — PWA (saytni bosh ekranga qo'shish), do'kon kompyuteri, TV ekran (brauzerda) |
 
 ## Arxitektura: asosiy qarorlar
 
@@ -58,18 +61,58 @@ joyda turadi — admin ko'rgan narsa mijoz ko'rgan narsa bilan bir xil.
 **Nega:** statik build + CDN, sozlash deyarli yo'q. O'zbekistondan kirish
 tezligi yetarli. VPS ushlab turish va sertifikat yangilash ishi qolmaydi.
 
+### 5. Bazada optom narx, dona narx ustama bilan hisoblanadi
+
+**Nega:** do'kon tovarni optom narxda biladi. Har mahsulotga ikki narx qo'lda yozilsa,
+biri albatta eskirib qoladi. Bitta narx va bitta ustama foizi — xato kamroq. Tannarx
+alohida yoziladi va mijozga hech qachon chiqmaydi (foyda hisoboti uchun).
+
+### 6. AI sarfiga limit — summaga yetganda o'zi to'xtaydi
+
+**Nega:** AI yordamchi va rasm generatsiyasi har so'rovda pul turadi. Do'kon egasi
+oy oxirida kutilmagan hisob olmasligi kerak. Limit sozlamada; har rasm urinishidan
+oldin taxminiy narx ko'rsatiladi.
+
+### 7. 3D ko'rinish — sozlamada yoqiladi, standart holatda o'chiq
+
+**Nega:** 3D kutubxonalar og'ir, telefonda sekin internet bilan sayt sekinlashadi.
+O'chiq bo'lsa 3D kodi umuman yuklanmaydi. Modellar kategoriya bo'yicha namunaviy —
+10 000+ mahsulotga alohida model yasab bo'lmaydi.
+
 ## Holat
 
-**Ishlaydi:**
-- Katalog, filtr va qidiruv — jonli saytda (katalog to'ldirilmoqda, ~500 mahsulot)
-- Admin panel: mahsulot, toifa, qoldiq, buyurtma boshqaruvi
-- Telegram xabarnomasi
-- Google Sign-In va OTP
+Loyiha 2026-10-26 da to'xtatilgan (pastda). Quyidagilar to'xtatilishdan oldin ishlagan —
+egasi loyihani ishga tushirib yig'gan demo (238 sahifa, kompyuter va telefon ko'rinishi) bo'yicha.
 
-**Hali yo'q:**
-- Onlayn to'lov (hozircha naqd / karta o'tkazmasi)
-- Ombor qoldig'ining avtomatik hisobi
-- Ko'p tilli interfeys
+**Mijoz uchun:**
+- Katalog: toifa, brend, davlat, narx bo'yicha filtr, qidiruv; savat, sevimlilar,
+  ro'yxatdan o'tmasdan «1 klikda» buyurtma; sharhlar
+- To'lov: kartaga o'tkazma + chek yuklash (onlayn to'lov ulanguncha)
+- Yetkazib berish: bepul radius, hududlar bo'yicha narx, o'rnatib berish xizmati; promokodlar
+- Optom mijozlar: viloyatdagi do'konlar maxfiy kalit bilan kirib optom narxni ko'radi
+- Blog, savol-javob, maxfiylik siyosati; Google Sign-In va OTP
+- Android ilova (APK, yangilanishni o'zi eslatadi), iOS uchun PWA, do'kon kompyuteri
+- TV ekran: do'kondagi televizorda mahsulotlar aylanadi — katta rasm, narx, QR kod; ilova shart emas
+- 3D ko'rinish (sinov): kategoriya modeli barmoq bilan aylantiriladi, qoplama almashtiriladi
+- AI yordamchi saytda, ilovada va botda: savollarga javob, narx va qoldiq bazadan,
+  rasm bo'yicha o'xshash mahsulot; botda buyurtmani o'zi qabul qiladi
+
+**Do'kon uchun (admin panel):**
+- Mahsulot: turlar (o'lcham, rang — har biriga narx va zaxira), 10 rasm, 3 video,
+  rasmni Ctrl+V bilan qo'yish; CSV/Excel import; o'chirilganlar savati
+- AI kontent: rasmni tahlil qilish, fon/rakurs/interyer generatsiyasi (asl mahsulot
+  o'zgarmaydi); o'zbekcha nom va rasmdan tavsif, en/ru tarjimasini AI to'ldiradi *(egasi ma'lumoti)*
+- Mahsulotni Telegram guruhidan ham kiritish — rasm va ma'lumot tashlansa yetarli
+- Ombor: kirim (tarixi bilan), chiqim, qaytish, sanoq
+- Buyurtmalar: Telegram guruhidagi tugmalar bilan holat (qabul, yetkazishda, yakunlandi)
+- Hisobot: tushum, foyda (sotuv − tannarx), o'rtacha chek, kunlik grafik, top mahsulotlar
+- Telegram kanalga avtopost (navbat bilan), kanalga xabar yuborish; stikerlar to'plami
+  va AI bilan stiker yasash
+- Xarajatlar: Firebase, AI, domen, SMS — muddati yaqinlashsa guruhga eslatma
+- Sozlamalar: TV ekran, 3D rejim, AI limitlari, email, Android yangilanishi, sahifa matnlari
+
+**Hali yo'q edi:**
+- Onlayn to'lov (Payme, Click)
 
 ## Bog'liq loyihalar
 
@@ -107,4 +150,4 @@ kelishuv bilan.
 **Saboq:** xarajat kelishuvi ishdan oldin yozma bo'lishi kerak; Firebase'da
 budjet ogohlantirishi (budget alert) boshidan qo'yilishi shart.
 
-*Oxirgi yangilanish: 2026-11-05*
+*Oxirgi yangilanish: 2026-12-10 (demo bo'yicha funksiyalar ro'yxati)*
