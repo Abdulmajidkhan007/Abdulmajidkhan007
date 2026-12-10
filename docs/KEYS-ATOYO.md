@@ -1,7 +1,8 @@
 # Keys: Atoyo Santexnika — do'kon onlayn chiqdi
 
 > Qo'qondagi santexnika va isitish tizimlari do'koni uchun sayt, Telegram bot va
-> kanal, Android ilova va admin panel — hammasi bitta bazada.
+> kanal, Android ilova, iOS (PWA), do'kondagi TV ekran, admin panel va AI yordamchilar —
+> hammasi bitta bazada.
 
 **Holat:** 2026-10-26 dan to'xtatilgan (do'kon xodimlarining butun tizimni boshqarishga vaqti yo'q), repo private · **Bot:** [@Atoyo_uz_bot](https://t.me/Atoyo_uz_bot)
 
@@ -31,11 +32,18 @@ Ilgari savdo Telegram kanali va telefon orqali ketardi:
 | 📢 | **Telegram kanal** | Yangi mahsulot rasm, narx va tavsif bilan avtomatik e'lon qilinadi. Ko'p mahsulot birdan kiritilsa ham kanal spam bo'lmaydi — postlar navbat bilan chiqadi. |
 | 📱 | **Android ilova** (1.5.2) | Saytdagi hamma narsa telefonda: katalog, savat, buyurtmalar tarixi, bildirishnomalar. Yangi versiya chiqsa, ilova o'zi eslatadi. |
 | 🛠 | **Admin panel** | Mahsulot, narx, qoldiq va buyurtmalarni bitta joydan boshqarish; tushum va eng ko'p sotilganlar. Narx bir joyda o'zgarsa — sayt, ilova, bot va kanalda bir xil. Mahsulotni Telegram guruhidan turib ham kiritish mumkin. |
-| 💬 | **AI yordamchi** — saytda va ilovada | "Issiq suv uchun qaysi kran mos?" kabi savollarga javob beradi. Narx va qoldiqni bazadan oladi — taxmin qilmaydi. Mahsulot suratini yuborsangiz, o'xshashini topadi. |
+| 💬 | **AI yordamchi** — saytda, ilovada va botda | "Issiq suv uchun qaysi kran mos?" kabi savollarga javob beradi. Narx va qoldiqni bazadan oladi — taxmin qilmaydi. Mahsulot suratini yuborsangiz, o'xshashini topadi. Botda buyurtmani odam aralashuvisiz qabul qiladi. |
+| 🖼 | **AI kontent** — admin panelda | Mahsulot o'zbekcha nomi va rasmi kiritilsa, AI tavsifni yozadi va inglizcha, ruscha tarjimasini to'ldiradi. Telefonda olingan oddiy rasmdan katalog rasmi yasaladi: oq fon, interyer, boshqa rakurs — mahsulotning o'zi o'zgarmaydi. AI sarfiga oylik limit qo'yiladi. |
+| 📦 | **Ombor va hisobot** | Kirim (tarixi bilan), chiqim, qaytish, sanoq. Tushum, foyda (sotuv − tannarx), o'rtacha chek, kunlik grafik, eng ko'p daromad keltirgan mahsulotlar. Excel/CSV'dan katalog yuklash. |
+| 🏬 | **Optom kabinet** | Viloyatdagi do'konlar maxfiy kalit bilan kirib, optom narxni ko'radi. Ro'yxatni Excel'dan yuklash mumkin. |
+| 📺 | **Do'kondagi TV ekran** | Televizorda mahsulotlar aylanib turadi: katta rasm, narx, QR kod. Ilova o'rnatish shart emas — brauzer yetarli. |
+| 📲 | **iOS va kompyuter** | iPhone uchun PWA (saytni bosh ekranga qo'shish), do'kon kompyuteri uchun ilova. |
+| 🧊 | **3D ko'rinish** (sinov) | Kategoriya modelini barmoq bilan aylantirish, qoplamani almashtirish. Sozlamada yoqiladi; o'chiq bo'lsa sayt sekinlashmaydi. |
+| 🧾 | **Xarajat nazorati** | Firebase, AI, domen, SMS to'lovlari muddati — yaqinlashsa xodimlar guruhiga eslatma. |
 
 Qo'shimcha: optom mijozlar alohida narxni ko'radi (tannarx va optom narx oddiy
-mijozga hech qachon chiqmaydi), kartaga o'tkazma + chek yuklash, do'kondagi
-televizor uchun mahsulot ekrani.
+mijozga hech qachon chiqmaydi), kartaga o'tkazma + chek yuklash, promokodlar, yetkazib berish hududlari va o'rnatib
+berish xizmati, blog, Telegram stikerlari (AI bilan yasash ham).
 
 **Hali yo'q (rostini):** onlayn to'lov (Payme, Click) ulanish jarayonida;
 katalog hozir to'ldirilmoqda — hamma mahsulot hali kiritilmagan; ilova Play
@@ -43,8 +51,8 @@ Market'da emas, to'g'ridan-to'g'ri tarqatiladi.
 
 ## Natija
 
-- Tizim tayyor va jonli. Do'kon unga asta-sekin o'tyapti: mahsulotlar
-  bosqichma-bosqich kiritilmoqda, foydalanish endi boshlanmoqda.
+- Tizim to'liq ishladi: mahsulotlar bosqichma-bosqich kiritildi (≈500 ta). 2026-10-26 da
+  to'xtatildi — do'kon xodimlarining tizimni har kuni yuritishga vaqti yo'q edi.
 - Mijoz narxni so'rab yozmasdan saytda, botda yoki ilovada o'zi ko'radi va
   buyurtma beradi.
 - Buyurtma sotuvchi kun bo'yi o'tiradigan joyga — Telegram guruhiga — keladi;
@@ -65,4 +73,5 @@ sizning biznesingiz uchun ham qilinadi. Yozing: [@abdulmajid_sharipov](https://t
 ---
 
 *Manba: atoyo-e-commerce README va `docs/LOYIHA-HAQIDA.md` (2026-10-21), shu repodagi
-`docs/atoyo-e-commerce.md`. Oxirgi yangilanish: 2026-10-21*
+`docs/atoyo-e-commerce.md`, egasi loyihani ishga tushirib yig'gan demo (238 sahifa).
+Oxirgi yangilanish: 2026-12-10*
