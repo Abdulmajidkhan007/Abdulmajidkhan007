@@ -75,7 +75,7 @@ async function run(name, viewport, scheme) {
   // To'g'ri ariza: xizmatlar, jami va muammo bilan ketadi
   await f.locator("[name=email]").fill("jasur@gmail.com");
   await f.locator("button[type=submit]").click();
-  await page.waitForFunction(() => /Rahmat/.test(document.querySelector("#calc-form .status").textContent));
+  await page.waitForFunction(() => !document.querySelector("#calc-form .sent").hidden);
   const last = posts.at(-1);
   assert.equal(last.paket, "Internet-do'kon");
   assert.equal(last.jami, "≈ 8 mln so'm");

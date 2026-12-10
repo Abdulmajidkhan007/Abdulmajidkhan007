@@ -1,10 +1,9 @@
-# Suhbat
+# Gashtak (avval Suhbat)
 
 > O'zbek tilidagi messenjer — veb, desktop (macOS, Windows), Android va iOS uchun bitta hisob:
 > shaxsiy chat, guruh, kanal, 1:1 qo'ng'iroq. Telegram'ga bog'liq emas.
 
-**Repo:** https://github.com/Abdulmajidkhan007/suhbat · **Jonli (veb):** https://suhbatweb-production.up.railway.app
-**Yuklab olish:** https://github.com/Abdulmajidkhan007/suhbat/releases/latest (v0.6.0, 2026-10-29)
+**Repo:** `Abdulmajidkhan007/gashtak` (yopiq) · **Jonli (veb):** https://web.gashtak-app.uz · **Landing:** https://gashtak-app.uz
 **Holat:** 🚧 Qurilmoqda (beta)
 
 ---
@@ -61,12 +60,21 @@ data-only push; Web Push; mobilda media yuborish; Play Store / App Store; deskto
 **Ma'lum muammolar:** ko'p narsa haqiqiy telefonda va Railway'da to'liq sinalmagan
 (push, fonda ulanish, TURN orqali qo'ng'iroq); Railway UDP bermaydi — TURN faqat TCP.
 
+## 2026-12 holati
+
+- 2026-12-05 dan brend **Gashtak**, Android paket `uz.nafi.gashtak`. Server Railway'dan o'z serverga ko'chdi
+  (`gashtak-app.uz` landing, `web.` veb, `api.` API; auto-deploy, zaxira, 86 ta e2e test).
+- Merge bo'lgan: G1–G8 (nom, ikonka, CI/Play build, Play talablari kodda, landing, kanal havolalari,
+  qidirish va qadash, uzatish/jim/arxiv, mobil media va guruh boshqaruvi).
+- Hali yo'q: Play'ga yuklash (keystore, Firebase, testerlar kutilmoqda), o'z TURN serveri, E2EE;
+  mobil ilova haqiqiy qurilmada to'liq sinalmagan.
+
 ## Havolalar
 
-- Repo: https://github.com/Abdulmajidkhan007/suhbat
-- Veb: https://suhbatweb-production.up.railway.app
+- Repo: `Abdulmajidkhan007/gashtak` (yopiq, so'rasangiz ko'rsataman)
+- Veb: https://web.gashtak-app.uz · API: https://api.gashtak-app.uz
 - O'zgarishlar: repo `CHANGELOG.md`; reja va holat: repo `docs/REJA.md`
 
 ---
 
-*Oxirgi yangilanish: 2026-10-29*
+*Oxirgi yangilanish: 2026-12-08*
