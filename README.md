@@ -19,7 +19,7 @@
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **Hamyon** | Personal finance app: quick text entry (`kecha 27000ga taksi`), wallets, budgets, reports; uz/ru, dark/light | Vue 3 · TypeScript · NestJS · Prisma 7 · PostgreSQL · Docker · GitLab CI | [code](https://gitlab.com/AbdulmajidSharipov/hamyon) |
+| **Hamyon** | Personal finance app: quick text entry (`kecha 27000ga taksi`), wallets, budgets, reports; uz/ru, dark/light | Vue 3 · TypeScript · NestJS · Prisma 7 · PostgreSQL · Docker · GitLab CI | [code](https://github.com/Abdulmajidkhan007/hamyon) · [GitLab](https://gitlab.com/AbdulmajidSharipov/hamyon) |
 | **Gashtak** | Uzbek-language messenger: chats, groups, channels, voice calls; web, desktop, Android (beta) | NestJS · PostgreSQL · Socket.IO · WebRTC · React 19 · Electron · React Native | [live](https://web.gashtak-app.uz) · [case study](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/case-studies/gashtak.md) · private |
 | **Lahza** | Instagram-style social app: feed, stories, reels, direct messages, admin panel (in development) | React Native (bare CLI) · TanStack Query · Zustand · Firebase | [live](https://lumina-007app.web.app) · [case study](https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/case-studies/lahza.md) · private |
 | **A.L.I.A. CRM** | CRM for training centers — team project, I lead the frontend | React 19 · TypeScript · Vite 8 · Tailwind v4 · TanStack Query | [code](https://github.com/nurulloh-coder-dev/learning-center-front) |
