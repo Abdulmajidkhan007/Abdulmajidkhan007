@@ -9,6 +9,7 @@ kompyuter, kanal matnlari, post qoralamalari) — yopiq **`Abdulmajidkhan007/huj
 
 ## Tuzilish
 - `README.md` — profil: rezyume + loyihalar jadvali
+- `case-studies/<nom>.md` (+ `img/`) — yopiq mahsulot loyihalarining kodsiz case study'si (inglizcha)
 - `docs/<repo>.md` — har loyiha sahifasi (namuna `docs/SHABLON.md`)
 - `docs/KEYS-ATOYO.md` — keys. **Rezyume bu repoda yo'q** — eng oxirgisi `hujjatlar/rezyume/`,
   barqaror PDF — portfolio-3d «Rezyume yuklab olish»
@@ -26,19 +27,17 @@ kompyuter, kanal matnlari, post qoralamalari) — yopiq **`Abdulmajidkhan007/huj
   `https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs/<fayl>.md`
 - JS va ko'p HTML ishlamaydi: markdown jadval, badge, rasm, `<img align>`.
 - Qisqa va skanerlanadigan; batafsili `docs/` da.
-- Tarkib (2026-10-25, rezyume uslubi — darhonbek gist namunasi, o'zbekcha): ism (setext H1) →
-  H3 lavozim (Frontend Developer — darajasiz, 2026-11-17) · shahar → kontaktlar bir qatorda `|` bilan →
-  bir gap → buyurtma qatori → ISH TAJRIBASI → LOYIHALAR → STACK → TA'LIM → QO'SHIMCHA.
-  Bo'lim sarlavhalari katta harf, setext H2. Rezyume (`hujjatlar/rezyume/`, portfolio-3d PDF) bilan mos.
-- Loyihalar (2026-10-04 qarori, shu tartibda): atoyo-e-commerce (atoyo.uz), Organick_org,
-  telegram-bots (ochiq botlar username bilan), portfolio-3d, learning-center-front
-  (nurulloh-coder-dev, jamoaviy — men frontend), Lahza (avval lumina; repo `lahza`), rn-r-e-commerce,
-  Gashtak (avval suhbat; repo `gashtak`, 2026-10-30 qo'shildi), Memory Game (2026-12-08 qo'shildi),
-  uzbek-tg (2026-11-13 qo'shildi), go-uz. Lahza, Gashtak, Memory Game repolari yopiq → README'da 🔒,
-  repo/reliz havolasi qo'yilmaydi (tashqi ko'ruvchiga 404).
-  Lahza, Memory Game mobil, uzbek-tg va go-uz — bare React Native CLI, Expo emas.
-- Holat faqat: ✅ Ishlayapti · 🚧 Qurilmoqda · ❄️ Muzlatilgan. "Rejalashtirilgan" yo'q.
-  ✅ lar birinchi.
+- Tarkib (2026-12-10, **inglizcha** — xalqaro HR uchun): ism (H1) → 1 gap: lavozim · Uzbekistan · stack →
+  kontaktlar → Experience → **Featured projects** jadvali (nom · 1 gap · stack · havolalar) →
+  skrinshotlar → Stack → oxirida «Private projects: code available on request for hiring purposes.»
+- Loyihalar 2 turga bo'linadi. **Mahsulot** (Gashtak, Lahza, Memory Game, Organick, atoyo va
+  pul topishga mo'ljallangan boshqalar): repo yopiq, faqat jonli havola + skrinshot +
+  `case-studies/<nom>.md` (kodsiz: muammo → yechim → 3–4 qaror va NEGA → natija; biznes modeli,
+  narx, reja, ichki URL/IP, kod yozilmaydi). Yopiq repoga havola qo'yilmaydi (404).
+  **Ko'rgazma** (Hamyon, portfolio-3d, …): public, `LICENSE` — All rights reserved.
+  A.L.I.A. — jamoaviy loyiha, Nurullohning ochiq repo'siga havola qoladi.
+- README'ga shaxsiy ma'lumot (yosh, maktab yillari, manzil, telefon, maosh) yozilmaydi.
+- Holat matnda rostini: beta, in development, prototype, stopped. Tugallanmagan narsa "live" emas.
 - Stack'da versiya faqat hozirgi major bo'lsa (React 19, Next.js 16, Tailwind v4, Vite 8,
   Prisma 7); aks holda versiyasiz. `docs/` da aniq versiya — fakt sifatida.
 
