@@ -6,12 +6,12 @@
 
 ## Experience
 
-**Frontend team lead — A.L.I.A. Learning Center** (CRM for training centers, [alia.uz](https://alia.uz)) · Aug 2026 – present
+**Frontend team lead — A.L.I.A. Learning Center** (CRM for training centers, [alia.uz](https://alia.uz)) · Jun 2026 – present
 - Migrated the whole frontend from JSX to strict TypeScript; 128 of the repo's 440+ commits are mine.
 - Wrote the team's coding rules and docs, so every frontend developer follows the same structure.
 - Built two-step login, developer and super-admin panels, duplicate-phone checks and teacher KPI screens.
 
-**Freelance developer — web, mobile and Telegram bots** · Oct 2025 – present
+**Freelance developer — web, mobile and Telegram bots** · May 2025 – present
 - E-commerce platform for a plumbing store: website, Android app, desktop and in-store TV screen on one database (~500 products, used in the store until Oct 2026).
 - AI-assisted product entry: the admin uploads a photo and Gemini Vision returns a ready catalog card.
 
