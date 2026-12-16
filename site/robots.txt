@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /demo-atoyo.html
+Disallow: /atoyo-pauza/
+
+Sitemap: https://nafisoft.uz/sitemap.xml
