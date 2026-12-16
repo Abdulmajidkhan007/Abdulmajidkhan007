@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savollar: Telegram bot va sayt narxi, muddati, to'lov, server</title>
+<meta name="description" content="Telegram bot va do'kon sayti haqida ko'p so'raladigan savollar: narxi qancha, qancha vaqtda tayyor bo'ladi, to'lov qanday, buyurtma qayerga keladi.">
+<link rel="canonical" href="https://nafisoft.uz/savollar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:site_name" content="nafisoft.uz">
+<meta property="og:url" content="https://nafisoft.uz/savollar/">
+<meta property="og:title" content="Savollar: Telegram bot va sayt narxi, muddati, to'lov, server">
+<meta property="og:description" content="Telegram bot va do'kon sayti haqida ko'p so'raladigan savollar: narxi qancha, qancha vaqtda tayyor bo'ladi, to'lov qanday, buyurtma qayerga keladi.">
+<meta property="og:image" content="https://nafisoft.uz/img/atoyo-demo.webp">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<script>
+  // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
+  (function () {
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
+  })();
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Bosh sahifa",
+      "item": "https://nafisoft.uz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Savollar",
+      "item": "https://nafisoft.uz/savollar/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Narxi qancha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Taxminiy narxlar: oddiy Telegram bot ≈ 1,5 mln so'mdan, bir sahifali sayt ≈ 3 mln so'mdan, bot + ichki menyu ≈ 4,5 mln so'mdan, internet-do'kon ≈ 8 mln so'mdan. Aniq narx ishning hajmiga qarab — yozing, 1 kunda aniq taklif beraman."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "To'lov qanday?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Karta yoki naqd. Yarmi oldindan, yarmi topshirganda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bir nechta xizmatni birga olsam-chi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2 ta xizmat — −5%, 3 va undan ko'p — −10%. Narxlar sahifasidagi kalkulyatorda jami darhol ko'rinadi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Payme yoki Click orqali onlayn to'lov bo'ladimi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hozirgacha qilingan ishlarda onlayn to'lov ulanmagan — Atoyo'da ham buyurtma to'lovsiz qabul qilingan. Kerak bo'lsa, buni alohida kelishamiz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bepul demo nima?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Qo'qondagi Atoyo Santexnika do'koni uchun qilingan tizimning demosini ko'rsataman: katalog, savat, buyurtma va admin panel. Sizning do'koningizda qanday ishlashini shu demo ustida tushuntiraman. Demoni ko'rish uchun hech narsa to'lamaysiz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qancha vaqtda tayyor bo'ladi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oddiy bot ≈ 3–7 kun, bir sahifali sayt ≈ 5–10 kun, bot + ichki menyu ≈ 2–3 hafta, internet-do'kon ≈ 3–5 hafta. Aniq muddat kelishuvda yozma belgilanadi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Topshirgandan keyin muammo chiqsa-chi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doimiy xizmat bor: server va domen, ishlashini kuzatish, kichik o'zgarishlar. Oylik qo'llab-quvvatlash ≈ 500 ming so'm/oydan; aniq narx ishga qarab kelishiladi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Buyurtma qayerga keladi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Telegram'ingizga: o'zingizga yoki xodimlar guruhiga. Atoyo'da har buyurtma ostida «Qabul qilish», «Yetkazishda», «Yakunlandi» tugmalari bor edi — bosilsa, mijoz ham holatni ko'rardi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Narx va mahsulotni o'zim o'zgartira olamanmi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ha. Internet-do'kon va «Bot + ichki menyu» paketlarida admin panel bor: mahsulot, narx va buyurtmalarni o'zingiz boshqarasiz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Domen va server kimda turadi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Menda. Ularni o'zim ulayman va o'zim qarab turaman — siz har oy serverga pul to'lash, muddatini kuzatish bilan ovora bo'lmaysiz. Server va domen xarajati oylik xizmat to'loviga qo'shiladi."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Asosiy qismga o'tish</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+    <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
+      <ul>
+        <li><a href="/xizmatlar/">Xizmatlar</a></li>
+        <li><a href="/narxlar/">Narxlar</a></li>
+        <li><a href="/loyihalar/">Loyihalar</a></li>
+        <li><a href="/savollar/" aria-current="page">Savollar</a></li>
+        <li class="nav-cta"><a href="/boglanish/">Bog'lanish</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Kunduzgi / tungi ko'rinish">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menyuni ochish">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol>
+      <li><a href="/">Bosh sahifa</a></li>
+      <li><span aria-current="page">Savollar</span></li>
+    </ol></nav>
+    <h1>Ko'p so'raladigan savollar</h1>
+    <p>Narx, muddat, to'lov, server va buyurtma qayerga kelishi haqida. Javob topilmasa — <a href="/boglanish/?tur=savol">savol yuboring</a>.</p>
+  </div>
+  <section style="padding-top:24px">
+    <div class="wrap faq">
+      <div class="faq-group">
+        <h2>Narx va to'lov</h2>
+        <details>
+          <summary>Narxi qancha?</summary>
+          <p>Taxminiy narxlar: oddiy Telegram bot ≈ 1,5 mln so'mdan, bir sahifali sayt ≈ 3 mln so'mdan, bot + ichki menyu ≈ 4,5 mln so'mdan, internet-do'kon ≈ 8 mln so'mdan. Aniq narx ishning hajmiga qarab — yozing, 1 kunda aniq taklif beraman.</p>
+        </details>
+        <details>
+          <summary>To'lov qanday?</summary>
+          <p>Karta yoki naqd. Yarmi oldindan, yarmi topshirganda.</p>
+        </details>
+        <details>
+          <summary>Bir nechta xizmatni birga olsam-chi?</summary>
+          <p>2 ta xizmat — −5%, 3 va undan ko'p — −10%. Narxlar sahifasidagi kalkulyatorda jami darhol ko'rinadi.</p>
+        </details>
+        <details>
+          <summary>Payme yoki Click orqali onlayn to'lov bo'ladimi?</summary>
+          <p>Hozirgacha qilingan ishlarda onlayn to'lov ulanmagan — Atoyo'da ham buyurtma to'lovsiz qabul qilingan. Kerak bo'lsa, buni alohida kelishamiz.</p>
+        </details>
+      </div>
+      <div class="faq-group">
+        <h2>Ish jarayoni</h2>
+        <details>
+          <summary>Bepul demo nima?</summary>
+          <p>Qo'qondagi Atoyo Santexnika do'koni uchun qilingan tizimning demosini ko'rsataman: katalog, savat, buyurtma va admin panel. Sizning do'koningizda qanday ishlashini shu demo ustida tushuntiraman. Demoni ko'rish uchun hech narsa to'lamaysiz.</p>
+        </details>
+        <details>
+          <summary>Qancha vaqtda tayyor bo'ladi?</summary>
+          <p>Oddiy bot ≈ 3–7 kun, bir sahifali sayt ≈ 5–10 kun, bot + ichki menyu ≈ 2–3 hafta, internet-do'kon ≈ 3–5 hafta. Aniq muddat kelishuvda yozma belgilanadi.</p>
+        </details>
+        <details>
+          <summary>Topshirgandan keyin muammo chiqsa-chi?</summary>
+          <p>Doimiy xizmat bor: server va domen, ishlashini kuzatish, kichik o'zgarishlar. Oylik qo'llab-quvvatlash ≈ 500 ming so'm/oydan; aniq narx ishga qarab kelishiladi.</p>
+        </details>
+      </div>
+      <div class="faq-group">
+        <h2>Texnik savollar</h2>
+        <details>
+          <summary>Buyurtma qayerga keladi?</summary>
+          <p>Telegram'ingizga: o'zingizga yoki xodimlar guruhiga. Atoyo'da har buyurtma ostida «Qabul qilish», «Yetkazishda», «Yakunlandi» tugmalari bor edi — bosilsa, mijoz ham holatni ko'rardi.</p>
+        </details>
+        <details>
+          <summary>Narx va mahsulotni o'zim o'zgartira olamanmi?</summary>
+          <p>Ha. Internet-do'kon va «Bot + ichki menyu» paketlarida admin panel bor: mahsulot, narx va buyurtmalarni o'zingiz boshqarasiz.</p>
+        </details>
+        <details>
+          <summary>Domen va server kimda turadi?</summary>
+          <p>Menda. Ularni o'zim ulayman va o'zim qarab turaman — siz har oy serverga pul to'lash, muddatini kuzatish bilan ovora bo'lmaysiz. Server va domen xarajati oylik xizmat to'loviga qo'shiladi.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="cta-box">
+        <h2>Do'koningizda qanday ishlashini ko'ring</h2>
+        <p>Ishlab turgan demoni ko'rsataman va sizning do'koningizga nima kerakligini birga aniqlaymiz.</p>
+        <div class="actions">
+          <a class="btn btn-primary btn-lg" href="/boglanish/?tur=demo">Bepul demo so'rash</a>
+          <a class="btn btn-ghost btn-lg" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram'da yozish</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+        <p>Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot va admin panel.</p>
+      </div>
+      <nav aria-label="Sayt bo'limlari">
+        <p class="foot-title">Sahifalar</p>
+        <ul class="foot-links">
+          <li><a href="/xizmatlar/">Xizmatlar</a></li>
+          <li><a href="/narxlar/">Narxlar</a></li>
+          <li><a href="/loyihalar/">Loyihalar</a></li>
+          <li><a href="/savollar/">Savollar</a></li>
+          <li><a href="/boglanish/">Bog'lanish</a></li>
+        </ul>
+      </nav>
+      <div class="contacts">
+        <p class="foot-title">To'g'ridan-to'g'ri</p>
+        <ul class="ct-list">
+          <li><span class="ct-label">Yozish</span>
+            <a class="ct-link" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M21.5 4.3 2.9 11.5c-.9.3-.9 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.9.8 1.4.4l2.6-2.2 4.8 3.5c.6.4 1.3.1 1.5-.6L22.9 5.7c.2-.9-.6-1.7-1.4-1.4ZM9.2 14l8.5-5.3-6.6 6.6-.3 3L9.2 14Z"/></svg>Telegram</a></li>
+          <li><span class="ct-label">Yangiliklar</span>
+            <a class="ct-link" href="https://t.me/NafiSoftUz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Zm13.5 1a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4ZM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6Z"/></svg>Telegram kanal</a></li>
+          <li><span class="ct-label">Ishlarim</span>
+            <a class="ct-link" href="https://abdulmajid.uz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 9h-3a15.7 15.7 0 0 0-1.2-5.2A8 8 0 0 1 18.9 11ZM12 4c.8 1 1.9 3.4 2 7H10c.1-3.6 1.200-6 2-7ZM9.3 5.800A15.700 15.700 0 0 0 8.100 11h-3a8 8 0 0 1 4.200-5.200ZM5.100 13h3a15.700 15.700 0 0 0 1.200 5.200A8 8 0 0 1 5.100 13ZM12 20c-.8-1-1.900-3.400-2-7h4c-.1 3.600-1.200 6-2 7Zm2.700-1.800A15.700 15.700 0 0 0 15.900 13h3a8 8 0 0 1-4.200 5.200Z"/></svg>Portfolio</a></li>
+          <li><span class="ct-label">Kodlar</span>
+            <a class="ct-link" href="https://github.com/Abdulmajidkhan007" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.1.7-.2.7-.5v-1.800c-2.800.6-3.400-1.200-3.400-1.200-.5-1.200-1.100-1.500-1.100-1.500-.9-.6.1-.6.1-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.400 1.100 3 .8.1-.7.4-1.100.7-1.400-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.3-.4-1.300.1-2.700 0 0 .8-.3 2.800 1a9.600 9.600 0 0 1 5 0c1.900-1.300 2.800-1 2.800-1 .5 1.400.2 2.400.1 2.700.6.700 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.300.7.900.7 1.800v2.700c0 .3.200.6.700.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-copy">© Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, admin panel</p>
+  </div>
+</footer>
+</body>
+</html>
