@@ -1,4 +1,4 @@
-// Ariza formasi tekshiruvi. Brauzerdagi tekshiruv (site/index.html) bilan bir xil qoidalar:
+// Ariza formasi tekshiruvi. Brauzerdagi tekshiruv (site/assets/site.js) bilan bir xil qoidalar:
 // xabarlar ham bir xil, chunki worker rad etsa foydalanuvchi shuni maydon ostida ko'radi.
 // Endpoint: POST /  (xizmatlar sayti).
 

@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, landing</title>
-<meta name="description" content="Biznesingiz uchun Telegram bot, do'kon sayti va landing. Ishlarim: do'kon platformasi va Telegram botlar. Buyurtma: Telegram orqali">
-<meta property="og:title" content="Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, landing">
-<meta property="og:description" content="Telegram bot, do'kon sayti va landing. Ishlab turgan misollar bilan.">
+<title>Do'kon uchun buyurtma sayti va Telegram bot — Qo'qon, O'zbekiston</title>
+<meta name="description" content="Do'koningiz uchun buyurtma sayti va Telegram bot: katalog, savat, admin panel, buyurtma darhol Telegram'ga. Ishlab turgan loyihalar, narx 1,5 mln so'mdan.">
+<link rel="canonical" href="https://nafisoft.uz/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:site_name" content="nafisoft.uz">
+<meta property="og:url" content="https://nafisoft.uz/">
+<meta property="og:title" content="Do'kon uchun buyurtma sayti va Telegram bot — Qo'qon, O'zbekiston">
+<meta property="og:description" content="Do'koningiz uchun buyurtma sayti va Telegram bot: katalog, savat, admin panel, buyurtma darhol Telegram'ga. Ishlab turgan loyihalar, narx 1,5 mln so'mdan.">
+<meta property="og:image" content="https://nafisoft.uz/img/atoyo-bosh.webp">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#4f46e5">
-<!-- Ariza worker manzili (ariza-worker/ deploy bo'lgach): https://ariza-worker.<nom>.workers.dev. Bo'sh bo'lsa — zaxira: Telegram chati. -->
-<meta name="ariza-url" content="https://ariza-worker.abdulmajidkhan.workers.dev">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <script>
   // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
@@ -22,1147 +28,450 @@
     } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
   })();
 </script>
-<style>
-  :root {
-    color-scheme: light;
-    --bg: #ffffff;
-    --bg-soft: #f5f6fb;
-    --card: #ffffff;
-    --text: #14151a;
-    --muted: #5b5f6e;
-    --line: #e4e6ef;
-    --accent: #4f46e5;
-    --accent-ink: #ffffff;
-    --accent-soft: #eef0ff;
-    --ok: #15803d;
-    --err: #dc2626;
-    --radius: 14px;
-    --shadow: 0 1px 2px rgba(20, 21, 26, .05), 0 8px 24px rgba(20, 21, 26, .06);
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://nafisoft.uz/#service",
+  "name": "NafiSoft",
+  "alternateName": "Abdulmajid Sharipov",
+  "url": "https://nafisoft.uz/",
+  "description": "Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot, admin panel va Android ilova.",
+  "image": "https://nafisoft.uz/img/atoyo-bosh.webp",
+  "priceRange": "1,5 mln so'mdan",
+  "currenciesAccepted": "UZS",
+  "paymentAccepted": "Naqd, karta",
+  "areaServed": {
+    "@type": "Country",
+    "name": "O'zbekiston"
+  },
+  "availableLanguage": [
+    "uz"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Abdulmajid Sharipov",
+    "url": "https://abdulmajid.uz"
+  },
+  "sameAs": [
+    "https://t.me/NafiSoftUz",
+    "https://github.com/Abdulmajidkhan007",
+    "https://abdulmajid.uz"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "url": "https://t.me/abdulmajid_sharipov",
+    "availableLanguage": [
+      "uz"
+    ]
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Xizmatlar",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Oddiy Telegram bot",
+          "description": "Savollarga javob beradi, ariza yig'adi.",
+          "url": "https://nafisoft.uz/xizmatlar/#bot"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 1500000,
+          "priceCurrency": "UZS"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bot + ichki menyu (mini ilova)",
+          "description": "Restoran menyusi yoki katalog Telegram ichida: tanlaydi, savatga soladi, buyurtma beradi.",
+          "url": "https://nafisoft.uz/xizmatlar/#menyu"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 4500000,
+          "priceCurrency": "UZS"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bir sahifali sayt",
+          "description": "Biznesingiz haqida chiroyli sahifa: xizmatlar, narxlar, manzil, ariza formasi.",
+          "url": "https://nafisoft.uz/xizmatlar/#sayt"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 3000000,
+          "priceCurrency": "UZS"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Internet-do'kon",
+          "description": "Mahsulotlar, qidiruv, savat, buyurtma va o'zingiz boshqaradigan admin panel.",
+          "url": "https://nafisoft.uz/xizmatlar/#dokon"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 8000000,
+          "priceCurrency": "UZS"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Android ilova",
+          "description": "Do'kon yoki xizmatingiz uchun telefon ilovasi, Play Market'ga joylab beraman.",
+          "url": "https://nafisoft.uz/xizmatlar/#android"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 5000000,
+          "priceCurrency": "UZS"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Savdo va ombor hisobi",
+          "description": "Kirim-chiqim, qoldiq, kassa, hisobot — bitta joyda.",
+          "url": "https://nafisoft.uz/xizmatlar/#hisob"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 12000000,
+          "priceCurrency": "UZS"
+        }
+      }
+    ]
   }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      color-scheme: dark;
-      --bg: #0e0f14;
-      --bg-soft: #15171f;
-      --card: #191b24;
-      --text: #eceef5;
-      --muted: #a2a7b8;
-      --line: #2a2d3a;
-      --accent: #8b85ff;
-      --accent-ink: #0e0f14;
-      --accent-soft: #23234a;
-      --ok: #4ade80;
-      --err: #f87171;
-      --shadow: none;
-    }
-  }
-  :root[data-theme="dark"] {
-    color-scheme: dark;
-    --bg: #0e0f14;
-    --bg-soft: #15171f;
-    --card: #191b24;
-    --text: #eceef5;
-    --muted: #a2a7b8;
-    --line: #2a2d3a;
-    --accent: #8b85ff;
-    --accent-ink: #0e0f14;
-    --accent-soft: #23234a;
-    --ok: #4ade80;
-    --err: #f87171;
-    --shadow: none;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
-  body {
-    margin: 0;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--accent); }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
-  section { padding: 48px 0; }
-  @media (min-width: 720px) { section { padding: 64px 0; } }
-  section.soft { background: var(--bg-soft); }
-  h1, h2, h3 { line-height: 1.2; margin: 0; }
-  h2 { font-size: clamp(1.5rem, 4vw, 2rem); margin-bottom: 8px; }
-  .lead { color: var(--muted); margin: 0 0 28px; max-width: 640px; }
-
-  /* Header */
-  header {
-    position: sticky; top: 0; z-index: 10;
-    background: color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--line);
-  }
-  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; }
-  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text); text-decoration: none; }
-  .logo-mark {
-    width: 32px; height: 32px; border-radius: 8px; background: var(--accent); color: var(--accent-ink);
-    display: grid; place-items: center; font-weight: 800;
-  }
-  nav { display: flex; align-items: center; gap: 18px; }
-  nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
-  nav a:hover { color: var(--text); }
-  @media (max-width: 720px) { nav .hide-sm { display: none; } }
-  .theme-btn {
-    width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line);
-    background: var(--card); color: var(--text); cursor: pointer; display: grid; place-items: center;
-  }
-  .theme-btn svg { width: 18px; height: 18px; }
-  .theme-btn .moon { display: none; }
-  :root[data-theme="dark"] .theme-btn .sun { display: none; }
-  :root[data-theme="dark"] .theme-btn .moon { display: block; }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .theme-btn .sun { display: none; }
-    :root:not([data-theme="light"]) .theme-btn .moon { display: block; }
-  }
-
-  /* Buttons */
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 1rem;
-    text-decoration: none; border: 1px solid transparent; cursor: pointer;
-  }
-  .btn-primary { background: var(--accent); color: var(--accent-ink); }
-  .btn-primary:hover { filter: brightness(1.08); }
-  .btn-ghost { border-color: var(--line); color: var(--text); background: var(--card); }
-  .btn-ghost:hover { border-color: var(--accent); }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-
-  /* Hero */
-  .hero { padding: 48px 0; }
-  @media (min-width: 720px) { .hero { padding: 72px 0 64px; } }
-  .hero h1 { font-size: clamp(1.9rem, 6vw, 3.1rem); letter-spacing: -.02em; max-width: 820px; }
-  .hero h1 span { color: var(--accent); }
-  .hero p { font-size: 1.1rem; color: var(--muted); max-width: 640px; margin: 18px 0 28px; }
-  .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-  .proof { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 32px; color: var(--muted); font-size: .95rem; }
-  .proof b { color: var(--text); }
-
-  /* Cards */
-  .grid { display: grid; gap: 16px; }
-  .grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
-  .grid-3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
-  .card {
-    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 22px; box-shadow: var(--shadow);
-  }
-  .card h3 { font-size: 1.2rem; margin: 12px 0 6px; }
-  .icon {
-    width: 44px; height: 44px; border-radius: 12px; background: var(--accent-soft); color: var(--accent);
-    display: grid; place-items: center;
-  }
-  .icon svg { width: 24px; height: 24px; }
-  ul.list { list-style: none; padding: 0; margin: 0; }
-  ul.list li { padding: 4px 0 4px 22px; position: relative; color: var(--muted); }
-  ul.list li::before {
-    content: ""; position: absolute; left: 4px; top: 12px; width: 7px; height: 7px;
-    border-radius: 50%; background: var(--accent);
-  }
-
-  /* Paketlar — accordion */
-  .acc { display: grid; gap: 10px; }
-  .acc-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
-  .acc-item.open { border-color: var(--accent); }
-  .acc-head { margin: 0; font-size: inherit; }
-  .acc-btn {
-    width: 100%; display: grid; grid-template-columns: 44px 1fr auto 36px; align-items: center; gap: 4px 16px;
-    padding: 14px 16px; background: none; border: 0; border-radius: var(--radius); cursor: pointer;
-    font: inherit; color: inherit; text-align: left;
-  }
-  .acc-btn:hover .acc-name { color: var(--accent); }
-  .acc-btn .icon { grid-row: 1 / span 2; font-size: 1.4rem; }
-  .acc-name { font-weight: 700; font-size: 1.08rem; grid-column: 2; }
-  .acc-sub { color: var(--muted); font-weight: 400; font-size: .95rem; grid-column: 2; grid-row: 2; }
-  .acc-price { grid-column: 3; grid-row: 1 / span 2; font-weight: 700; white-space: nowrap; text-align: right; }
-  .acc-price small { display: block; font-weight: 500; color: var(--muted); font-size: .8rem; }
-  .acc-plus {
-    grid-column: 4; grid-row: 1 / span 2; width: 36px; height: 36px; border-radius: 50%;
-    background: var(--accent-soft); color: var(--accent); display: grid; place-items: center;
-    font-size: 1.5rem; line-height: 1; transition: transform .25s ease;
-  }
-  .acc-item.open .acc-plus { transform: rotate(45deg); }
-  .acc-panel { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .3s ease; }
-  .js .acc-panel { grid-template-rows: 0fr; }
-  .js .acc-item.open .acc-panel { grid-template-rows: 1fr; }
-  .acc-panel > div { overflow: hidden; min-height: 0; }
-  .js .acc-item:not(.open) .acc-panel > div { visibility: hidden; transition: visibility 0s .3s; }
-  .acc-body { padding: 4px 20px 20px 76px; display: grid; gap: 14px; }
-  .acc-body h4 { margin: 0 0 4px; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
-  .acc-body p { margin: 0; color: var(--muted); }
-  .acc-meta { display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 12px 14px; border-radius: 10px; background: var(--bg-soft); font-size: .95rem; }
-  .acc-meta span { color: var(--muted); }
-  .acc-meta b { color: var(--text); }
-  .acc-body .btn { justify-self: start; }
-  .acc-note { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); color: var(--text); font-size: .95rem; }
-  .acc-foot { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; color: var(--muted); font-size: .95rem; }
-  .acc-foot p { margin: 0; }
-  @media (prefers-reduced-motion: reduce) { .acc-plus, .acc-panel { transition: none; } }
-  @media (max-width: 639px) {
-    .acc-btn { grid-template-columns: 40px 1fr 36px; padding: 12px; gap: 2px 12px; }
-    .acc-btn .icon { width: 40px; height: 40px; grid-row: 1 / span 3; }
-    .acc-price { grid-column: 2; grid-row: 3; text-align: left; font-size: .95rem; }
-    .acc-price small { display: inline; margin-left: 6px; }
-    .acc-plus { grid-column: 3; grid-row: 1 / span 3; }
-    .acc-body { padding: 4px 16px 18px; }
-  }
-
-  /* Ishlarim */
-  .works { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); grid-auto-rows: 1fr; }
-  .work { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
-  .work-thumb { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; background: var(--bg-soft); border-bottom: 1px solid var(--line); }
-  .work-thumb.ph { display: grid; place-items: center; font-size: 2.8rem; color: #fff; }
-  .ph-kids { background: linear-gradient(135deg, #be185d, #ea580c); }
-  .ph-bot { background: linear-gradient(135deg, #4338ca, #0e7490); }
-  .ph-org { background: linear-gradient(135deg, #15803d, #65a30d); }
-  .work-body { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 20px; flex: 1; }
-  .work-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; }
-  .work h3 { margin: 0; font-size: 1.15rem; }
-  .badge { font-size: .78rem; font-weight: 600; padding: 3px 10px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
-  .badge.ok { background: color-mix(in srgb, var(--ok) 16%, transparent); color: var(--ok); }
-  .work p { margin: 0; color: var(--muted); }
-  .work .work-note { font-size: .88rem; }
-  .work-tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
-  .work-tags li { font-size: .8rem; padding: 2px 9px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
-  .work-links { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; gap: 8px; }
-  .work-links .btn { padding: 9px 16px; font-size: .95rem; }
-
-  #keys { border-top: 1px solid var(--line); }
-
-  /* Keys */
-  .case { display: grid; gap: 16px; }
-  @media (min-width: 860px) { .case { grid-template-columns: 1fr 1fr; } }
-  .case .tag {
-    display: inline-block; font-size: .8rem; font-weight: 600; padding: 3px 10px; border-radius: 99px;
-    background: var(--accent-soft); color: var(--accent); margin: 0 6px 6px 0;
-  }
-  .case p { color: var(--muted); margin: 8px 0 0; }
-  .live { color: var(--ok); font-weight: 600; font-size: .9rem; }
-  .done { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-  .done li { display: grid; grid-template-columns: 28px 1fr; gap: 8px; color: var(--muted); }
-  .done li b { color: var(--text); }
-  .case .live { margin: 16px 0 10px; }
-  .honest { margin-top: 14px; font-size: .9rem; color: var(--muted); }
-  .bots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 10px 16px; margin-top: 8px; }
-  .bots a { text-decoration: none; font-weight: 600; overflow-wrap: anywhere; }
-  .bots span { display: block; color: var(--muted); font-size: .9rem; font-weight: 400; }
-
-  /* Steps */
-  ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 14px;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
-  ol.steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line);
-    border-radius: var(--radius); padding: 18px 18px 18px 64px; position: relative; }
-  ol.steps li::before {
-    content: counter(s); position: absolute; left: 18px; top: 16px; width: 32px; height: 32px;
-    border-radius: 50%; background: var(--accent); color: var(--accent-ink);
-    display: grid; place-items: center; font-weight: 700;
-  }
-  ol.steps b { display: block; }
-  ol.steps span { color: var(--muted); font-size: .95rem; }
-
-  /* FAQ */
-  details { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; }
-  details + details { margin-top: 10px; }
-  summary { cursor: pointer; font-weight: 600; }
-  details p { color: var(--muted); margin: 10px 0 0; }
-
-  /* Form */
-  form { display: grid; gap: 20px; }
-  label { font-weight: 600; font-size: .95rem; display: grid; gap: 6px; }
-  input, select, textarea {
-    font: inherit; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line);
-    background: var(--bg); color: var(--text); width: 100%;
-  }
-  input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-  textarea { min-height: 110px; resize: vertical; }
-  .row-2 { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
-  .note { color: var(--muted); font-size: .9rem; margin: 0; }
-  .status { font-weight: 600; color: var(--ok); margin: 0; min-height: 1.5em; }
-  .status.err { color: var(--err); }
-  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-
-  /* Pastdan chiqadigan oyna (Telegram'dagi fayl ko'rish oynasiga o'xshash) */
-  .sheet {
-    position: fixed; inset: auto 0 0 0; margin: 0 auto; padding: 0; border: 0;
-    width: 100%; max-width: 720px; max-height: 90dvh; border-radius: 20px 20px 0 0;
-    background: var(--bg); color: var(--text); display: none; flex-direction: column;
-    box-shadow: 0 -8px 32px rgba(0, 0, 0, .35);
-  }
-  .sheet[open] { display: flex; animation: sheet-up .25s ease-out; }
-  .sheet::backdrop { background: rgba(0, 0, 0, .55); }
-  @keyframes sheet-up { from { transform: translateY(100%); } to { transform: none; } }
-  @media (prefers-reduced-motion: reduce) { .sheet[open] { animation: none; } }
-  .sheet-handle { width: 40px; height: 4px; border-radius: 99px; background: var(--line); margin: 10px auto 4px; flex: none; }
-  .sheet-body { overflow-y: auto; padding: 8px 20px 24px; overscroll-behavior: contain; }
-  .sheet-body h1 { font-size: 1.6rem; margin: 8px 0; }
-  .sheet-body h2 { font-size: 1.15rem; margin: 24px 0 8px; }
-  .sheet-body p, .sheet-body li { color: var(--muted); }
-  .sheet-body ul.done { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-  .sheet-body ul.done li { display: grid; grid-template-columns: 28px 1fr; gap: 8px; }
-  .sheet-body ul.done b { color: var(--text); }
-  .sheet-body .back { display: none; }
-  .sheet-body .live { color: var(--ok); font-weight: 600; }
-  .sheet-body .note { padding: 12px 14px; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--line); font-size: .95rem; }
-  .sheet-body .cta {
-    display: block; text-align: center; margin-top: 24px; padding: 14px 20px; border-radius: 10px;
-    background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none;
-  }
-  .sheet-bar {
-    flex: none; display: flex; align-items: center; gap: 12px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-    border-top: 1px solid var(--line); background: var(--bg-soft);
-  }
-  .sheet-close {
-    width: 40px; height: 40px; border-radius: 50%; border: 0; background: transparent; color: var(--text);
-    font-size: 1.2rem; cursor: pointer; flex: none;
-  }
-  .sheet-title { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-  /* Narx kalkulyatori */
-  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .pk-grid { display: grid; gap: 24px; align-items: start; }
-  .pk-list { min-width: 0; }
-  @media (min-width: 1024px) {
-    .pk-grid { grid-template-columns: minmax(0, 1fr) 380px; }
-    .calc { position: sticky; top: 76px; max-height: calc(100dvh - 92px); overflow-y: auto; }
-  }
-  @media (max-width: 1023px) { .pk-list { margin-bottom: 0; } }
-  .calc h3 { margin: 0 0 6px; font-size: 1.2rem; }
-  .calc fieldset { border: 0; padding: 0; margin: 12px 0 0; min-width: 0; display: grid; gap: 6px; }
-  .chk { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 10px; padding: 9px 12px;
-    border: 1px solid var(--line); border-radius: 10px; cursor: pointer; font-weight: 500; background: var(--bg); }
-  .chk:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
-  .chk input { width: 18px; height: 18px; padding: 0; accent-color: var(--accent); }
-  .chk b { color: var(--muted); font-weight: 600; }
-  .calc-unit { margin-top: 8px; }
-  .sum { margin: 14px 0 4px; display: grid; gap: 6px; }
-  .sum div { display: flex; justify-content: space-between; gap: 12px; }
-  .sum div[hidden] { display: none; }
-  .sum dt { color: var(--muted); }
-  .sum dd { margin: 0; font-weight: 600; }
-  .sum-total { padding-top: 8px; border-top: 1px solid var(--line); font-size: 1.15rem; }
-  .sum-total dt { color: var(--text); font-weight: 700; }
-  .sum-total dd { color: var(--accent); font-weight: 800; }
-  .calc form { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
-  .acc-btns { display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn[aria-pressed="true"] { background: var(--ok); color: #fff; }
-  :root[data-theme="dark"] .btn[aria-pressed="true"] { color: #0e0f14; }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn[aria-pressed="true"] { color: #0e0f14; } }
-  label small { font-weight: 400; color: var(--muted); }
-  .req { color: var(--err); margin-left: 2px; }
-  .fld-err { display: flex; align-items: center; gap: 6px; }
-  input[aria-invalid="true"], textarea[aria-invalid="true"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(--err) 18%, transparent); }
-  .ariza-form .btn { min-height: 48px; }
-  .btn[disabled] { opacity: .75; cursor: progress; }
-  .btn .spin {
-    width: 18px; height: 18px; border-radius: 50%; flex: none;
-    border: 2px solid currentColor; border-right-color: transparent; animation: spin .7s linear infinite;
-  }
-  .btn .spin[hidden] { display: none; }
-  @keyframes spin { to { transform: rotate(360deg); } }
-  @media (prefers-reduced-motion: reduce) { .btn .spin { animation-duration: 2s; } }
-  .sent {
-    display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px; border-radius: 12px;
-    border: 1px solid var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--card));
-  }
-  .sent[hidden] { display: none; }
-  .sent svg { width: 26px; height: 26px; flex: none; color: var(--ok); }
-  .sent b { display: block; color: var(--ok); font-size: 1.05rem; }
-  .sent span { color: var(--text); font-weight: 400; }
-  .fld-err { color: var(--err); font-weight: 500; font-size: .85rem; min-height: 0; }
-  .fld-err:empty { display: none; }
-  input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: var(--err); }
-  .status a { color: inherit; }
-
-  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .95rem; }
-  footer .wrap { display: flex; flex-wrap: wrap; gap: 20px 28px; justify-content: space-between; align-items: flex-start; }
-  .ct-title { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; margin-bottom: 8px; }
-  .contacts { width: 100%; max-width: 380px; }
-  .ct-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); overflow: hidden; }
-  .ct-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-left: 16px; }
-  .ct-list li + li { border-top: 1px solid var(--line); }
-  .ct-label { color: var(--muted); }
-  .ct-link {
-    display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px;
-    color: var(--text); font-weight: 600; text-decoration: none; transition: background .15s, color .15s;
-  }
-  .ct-link svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
-  .ct-link:hover { color: var(--accent); background: var(--accent-soft); }
-  .ct-link:focus-visible { outline-offset: -2px; background: var(--accent-soft); }
-  @media (max-width: 560px) { .contacts { max-width: none; } }
-</style>
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "nafisoft.uz",
+  "url": "https://nafisoft.uz/",
+  "inLanguage": "uz"
+}
+</script>
 </head>
-<body>
-
-<header>
+<body data-page="home">
+<a class="skip" href="#main">Asosiy qismga o'tish</a>
+<header class="site-header">
   <div class="wrap">
-    <a class="logo" href="#"><span class="logo-mark">A</span> Abdulmajid</a>
-    <nav>
-      <a class="hide-sm" href="#paketlar">Paketlar</a>
-      <a class="hide-sm" href="#ishlar">Ishlarim</a>
-      <a class="hide-sm" href="#keys">Keys</a>
-      <a class="hide-sm" href="#tartib">Ish tartibi</a>
-      <a href="#ariza">Ariza</a>
-      <button class="theme-btn" id="theme-btn" type="button" aria-label="Kunduzgi / tungi ko'rinish">
+    <a class="logo" href="/" aria-current="page"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+    <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
+      <ul>
+        <li><a href="/xizmatlar/">Xizmatlar</a></li>
+        <li><a href="/narxlar/">Narxlar</a></li>
+        <li><a href="/loyihalar/">Loyihalar</a></li>
+        <li><a href="/savollar/">Savollar</a></li>
+        <li class="nav-cta"><a href="/boglanish/">Ariza qoldirish</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Kunduzgi / tungi ko'rinish">
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
-    </nav>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menyuni ochish">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
-<main>
-  <section class="hero">
+<main id="main">
+<section class="hero">
     <div class="wrap">
-      <h1>Biznesingizni <span>avtomatlashtiraman</span></h1>
-      <p>Biznesingizga kerakli dasturni xohishingizga qarab qilib beraman: CRM tizim, buyurtma sayti,
-        landing, portfolio sayt, Telegram bot, Android ilova va boshqalar.</p>
+      <span class="eyebrow">Do'konlar uchun · sayt + Telegram bot</span>
+      <h1>Do'koningiz uchun <span>buyurtma sayti va Telegram bot</span></h1>
+      <p class="hero-text">Mijoz katalogni ko'radi, narxni o'zi biladi va buyurtma beradi — buyurtma darhol Telegram'ingizga keladi.
+        Ishlab turgan loyihalarimni ko'ring — yoqqanini do'koningizga moslab qilaman.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#paketlar">Paketni tanlash</a>
-        <a class="btn btn-ghost" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram'da yozish</a>
+        <a class="btn btn-primary btn-lg" href="/boglanish/">Ariza qoldirish</a>
+        <a class="btn btn-ghost btn-lg" href="/loyihalar/">Ishlab turgan loyihalar</a>
       </div>
-      <div class="proof">
-        <span><b>atoyo</b> — do'kon platformasi (2026-oktabrgacha ishladi)</span>
-        <span><b>9 ta</b> botim Telegram'da</span>
-        <span><b>2 hafta</b> bepul moslash</span>
-      </div>
+      <ul class="trust">
+        <li><span><b>Atoyo Santexnika</b> — Qo'qondagi do'konda 2026-oktabrgacha ishlagan tizim</span></li>
+        <li><span><b>16 dan ortiq Telegram bot</b> — bir qismini ochib, o'zingiz sinab ko'rasiz</span></li>
+        <li><span><b>1 kunda narx va muddat</b> — vazifangizni ko'rib chiqib, aniq aytaman</span></li>
+      </ul>
+      <figure class="shot">
+        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <img src="/img/atoyo-bosh.webp" width="800" height="450" fetchpriority="high" decoding="async" alt="Atoyo Santexnika saytining bosh sahifasi: katalog toifalari va bosh banner">
+        <figcaption>Haqiqiy ish: Atoyo Santexnika sayti (namuna ma'lumotlar bilan). <a href="/demo-atoyo.html" target="_blank" rel="noopener">Ochib ko'rish →</a></figcaption>
+      </figure>
     </div>
   </section>
 
-  <section id="paketlar" class="soft">
+  <section class="soft" id="nega">
+    <div class="wrap">
+      <h2>Savdo Telegram'da bo'lsa, tanish muammolar</h2>
+      <p class="lead">Atoyo do'konida ham shunday edi — tizim aynan shularni hal qilish uchun qilingan.</p>
+      <div class="pains">
+        <div class="pain"><span class="was">Oldin</span><h3>«Narxi qancha?» — kun bo'yi</h3><p>Mijoz narxni bilish uchun yozadi, sotuvchi bir xil savolga qayta-qayta javob beradi.</p></div>
+        <div class="pain"><span class="was">Oldin</span><h3>Buyurtma qo'lda yoziladi</h3><p>Daftar yoki chatda yo'qoladi, kim nima buyurtma qilgani chalkashib ketadi.</p></div>
+        <div class="pain"><span class="was">Oldin</span><h3>Kanalda eski narx qoladi</h3><p>Narx o'zgaradi, lekin eski post turaveradi — mijoz bilan tushunmovchilik.</p></div>
+      </div>
+      <p class="solution"><b>Yechim:</b> mijoz narxni katalogda o'zi ko'radi, buyurtma o'zi Telegram'ga tushadi, narx bir joyda o'zgaradi.</p>
+    </div>
+  </section>
+
+  <section id="xizmatlar">
     <div class="wrap">
       <h2>Nima qilib beraman</h2>
-      <p class="acc-note">Narx va muddat taxminiy (o'rtacha). Aniq narx va muddat biznesingizdagi muammo, loyihaning hajmi va holatiga qarab o'zgarishi mumkin — yozing, 1 kunda aniq taklif beraman.</p>
-      <div class="pk-grid">
-      <div class="pk-list">
-      <div class="acc">
-      <article class="acc-item">
-        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b1" aria-expanded="false" aria-controls="acc-p1">
+      <p class="lead">Do'kondan boshlab, kerak bo'lsa ilova va ombor hisobigacha.</p>
+      <div class="grid grid-3">
+        <article class="card svc">
           <span class="icon" aria-hidden="true">💬</span>
-          <span class="acc-name">Oddiy Telegram bot</span>
-          <span class="acc-sub">Savollarga javob beradi, ariza yig'adi.</span>
-          <span class="acc-price">≈ 1,5 mln so'm<small>dan</small></span>
-          <span class="acc-plus" aria-hidden="true">+</span>
-        </button></h3>
-        <div class="acc-panel" id="acc-p1" role="region" aria-labelledby="acc-b1"><div><div class="acc-body">
-          <div><h4>Nima qilinadi</h4><ul class="list">
-                <li>Mijoz savol beradi — bot darhol javob beradi</li>
-                <li>Ariza va buyurtma sizning Telegram'ingizga tushadi</li>
-                <li>Mijozlar ro'yxati botning o'zida saqlanadi</li>
-                <li>Botni ishga tushirib, qanday ishlatishni o'rgataman</li>
-          </ul></div>
-          <div><h4>Kimga mos</h4><p>Do'kon, kafe, o'quv markaz, go'zallik saloni, xizmat ko'rsatish.</p></div>
-          
-          <div class="acc-meta"><div><b>Muddat:</b> <span>≈ 3–7 kun</span></div><div><b>Narx:</b> <span>≈ 1,5 mln so'mdan</span></div></div>
-          <button class="btn btn-primary" type="button" data-svc="bot" aria-pressed="false">Tanlash</button>
-        </div></div></div>
-      </article>
-      <article class="acc-item">
-        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b2" aria-expanded="false" aria-controls="acc-p2">
+          <h3>Oddiy Telegram bot</h3>
+          <p>Savollarga javob beradi, ariza yig'adi.</p>
+          <p class="price">≈ 1,5 mln so'm<small>dan · 3–7 kun</small></p>
+          <a class="more" href="/xizmatlar/#bot">Batafsil →</a>
+        </article>
+        <article class="card svc">
           <span class="icon" aria-hidden="true">🍽</span>
-          <span class="acc-name">Bot + ichki menyu (mini ilova)</span>
-          <span class="acc-sub">Restoran menyusi yoki katalog Telegram ichida: tanlaydi, savatga soladi, buyurtma beradi.</span>
-          <span class="acc-price">≈ 4,5 mln so'm<small>dan</small></span>
-          <span class="acc-plus" aria-hidden="true">+</span>
-        </button></h3>
-        <div class="acc-panel" id="acc-p2" role="region" aria-labelledby="acc-b2"><div><div class="acc-body">
-          <div><h4>Nima qilinadi</h4><ul class="list">
-                <li>Telegram ichida chiroyli menyu yoki katalog ochiladi</li>
-                <li>Mijoz tanlaydi, savatga soladi, buyurtma beradi</li>
-                <li>Buyurtma sizga va xodimlaringizga darhol keladi</li>
-                <li>Narx va taomlarni o'zingiz o'zgartira olasiz</li>
-          </ul></div>
-          <div><h4>Kimga mos</h4><p>Restoran, kafe, yetkazib berish, kichik do'kon.</p></div>
-          
-          <div class="acc-meta"><div><b>Muddat:</b> <span>≈ 2–3 hafta</span></div><div><b>Narx:</b> <span>≈ 4,5 mln so'mdan</span></div></div>
-          <button class="btn btn-primary" type="button" data-svc="menu" aria-pressed="false">Tanlash</button>
-        </div></div></div>
-      </article>
-      <article class="acc-item">
-        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b3" aria-expanded="false" aria-controls="acc-p3">
+          <h3>Bot + ichki menyu (mini ilova)</h3>
+          <p>Restoran menyusi yoki katalog Telegram ichida: tanlaydi, savatga soladi, buyurtma beradi.</p>
+          <p class="price">≈ 4,5 mln so'm<small>dan · 2–3 hafta</small></p>
+          <a class="more" href="/xizmatlar/#menyu">Batafsil →</a>
+        </article>
+        <article class="card svc">
           <span class="icon" aria-hidden="true">🌐</span>
-          <span class="acc-name">Bir sahifali sayt</span>
-          <span class="acc-sub">Biznesingiz haqida chiroyli sahifa: xizmatlar, narxlar, manzil, ariza formasi.</span>
-          <span class="acc-price">≈ 3 mln so'm<small>dan</small></span>
-          <span class="acc-plus" aria-hidden="true">+</span>
-        </button></h3>
-        <div class="acc-panel" id="acc-p3" role="region" aria-labelledby="acc-b3"><div><div class="acc-body">
-          <div><h4>Nima qilinadi</h4><ul class="list">
-                <li>Telefonda ham, kompyuterda ham yaxshi ko'rinadi</li>
-                <li>Xizmatlar, narxlar, manzil va xarita</li>
-                <li>Ariza formasi — xabar Telegram'ingizga keladi</li>
-                <li>Google'da topilishi uchun sozlab beraman</li>
-          </ul></div>
-          <div><h4>Kimga mos</h4><p>Yangi biznes, xizmat ko'rsatuvchilar, o'quv markaz, usta va mutaxassislar.</p></div>
-          
-          <div class="acc-meta"><div><b>Muddat:</b> <span>≈ 5–10 kun</span></div><div><b>Narx:</b> <span>≈ 3 mln so'mdan</span></div></div>
-          <button class="btn btn-primary" type="button" data-svc="sayt" aria-pressed="false">Tanlash</button>
-        </div></div></div>
-      </article>
-      <article class="acc-item">
-        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b4" aria-expanded="false" aria-controls="acc-p4">
+          <h3>Bir sahifali sayt</h3>
+          <p>Biznesingiz haqida chiroyli sahifa: xizmatlar, narxlar, manzil, ariza formasi.</p>
+          <p class="price">≈ 3 mln so'm<small>dan · 5–10 kun</small></p>
+          <a class="more" href="/xizmatlar/#sayt">Batafsil →</a>
+        </article>
+        <article class="card svc">
           <span class="icon" aria-hidden="true">🛍</span>
-          <span class="acc-name">Internet-do'kon</span>
-          <span class="acc-sub">Mahsulotlar, qidiruv, savat, buyurtma va o'zingiz boshqaradigan admin panel.</span>
-          <span class="acc-price">≈ 8 mln so'm<small>dan</small></span>
-          <span class="acc-plus" aria-hidden="true">+</span>
-        </button></h3>
-        <div class="acc-panel" id="acc-p4" role="region" aria-labelledby="acc-b4"><div><div class="acc-body">
-          <div><h4>Nima qilinadi</h4><ul class="list">
-                <li>Mahsulotlar katalogi, qidiruv va savat</li>
-                <li>Buyurtma Telegram'ingizga ham tushadi</li>
-                <li>Admin panel: mahsulot va narxni o'zingiz o'zgartirasiz</li>
-                <li>Domenga joylab, ishga tushirib beraman</li>
-          </ul></div>
-          <div><h4>Kimga mos</h4><p>Mahsuloti ko'p do'konlar: kiyim, oziq-ovqat, uy-ro'zg'or buyumlari.</p></div>
-          
-          <div class="acc-meta"><div><b>Muddat:</b> <span>≈ 3–5 hafta</span></div><div><b>Narx:</b> <span>≈ 8 mln so'mdan</span></div></div>
-          <button class="btn btn-primary" type="button" data-svc="dokon" aria-pressed="false">Tanlash</button>
-        </div></div></div>
-      </article>
-      <article class="acc-item">
-        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b5" aria-expanded="false" aria-controls="acc-p5">
+          <h3>Internet-do'kon</h3>
+          <p>Mahsulotlar, qidiruv, savat, buyurtma va o'zingiz boshqaradigan admin panel.</p>
+          <p class="price">≈ 8 mln so'm<small>dan · 3–5 hafta</small></p>
+          <a class="more" href="/xizmatlar/#dokon">Batafsil →</a>
+        </article>
+        <article class="card svc">
           <span class="icon" aria-hidden="true">📱</span>
-          <span class="acc-name">Android ilova</span>
-          <span class="acc-sub">Do'kon yoki xizmatingiz uchun telefon ilovasi, Play Market'ga joylab beraman.</span>
-          <span class="acc-price">≈ 5 mln so'm<small>dan</small></span>
-          <span class="acc-plus" aria-hidden="true">+</span>
-        </button></h3>
-        <div class="acc-panel" id="acc-p5" role="region" aria-labelledby="acc-b5"><div><div class="acc-body">
-          <div><h4>Nima qilinadi</h4><ul class="list">
-                <li>Katalog, savat, buyurtma</li>
-                <li>Yangiliklar haqida telefonga xabar (bildirishnoma)</li>
-                <li>Saytingiz va Telegram bilan bitta ma'lumotlar bazasida</li>
-                <li>Play Market'ga joylab beraman</li>
-          </ul></div>
-          <div><h4>Kimga mos</h4><p>Doimiy mijozi bor do'kon, yetkazib berish va xizmat ko'rsatuvchilar.</p></div>
-          
-          <div class="acc-meta"><div><b>Muddat:</b> <span>≈ 3–6 hafta</span></div><div><b>Narx:</b> <span>≈ 5 mln so'mdan</span></div></div>
-          <button class="btn btn-primary" type="button" data-svc="android" aria-pressed="false">Tanlash</button>
-        </div></div></div>
-      </article>
-      <article class="acc-item">
-        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b6" aria-expanded="false" aria-controls="acc-p6">
+          <h3>Android ilova</h3>
+          <p>Do'kon yoki xizmatingiz uchun telefon ilovasi, Play Market'ga joylab beraman.</p>
+          <p class="price">≈ 5 mln so'm<small>dan · 3–6 hafta</small></p>
+          <a class="more" href="/xizmatlar/#android">Batafsil →</a>
+        </article>
+        <article class="card svc">
           <span class="icon" aria-hidden="true">📊</span>
-          <span class="acc-name">Savdo va ombor hisobi</span>
-          <span class="acc-sub">Kirim-chiqim, qoldiq, kassa, hisobot — bitta joyda.</span>
-          <span class="acc-price">≈ 12 mln so'm<small>dan</small></span>
-          <span class="acc-plus" aria-hidden="true">+</span>
-        </button></h3>
-        <div class="acc-panel" id="acc-p6" role="region" aria-labelledby="acc-b6"><div><div class="acc-body">
-          <div><h4>Nima qilinadi</h4><ul class="list">
-                <li>Tovar kirimi va chiqimi, ombordagi qoldiq</li>
-                <li>Kassa va kunlik savdo hisoboti</li>
-                <li>Qaysi tovar ko'p sotilayotgani, qaysi biri qolib ketgani</li>
-                <li>Daftar va Excel o'rniga bitta tizim</li>
-          </ul></div>
-          <div><h4>Kimga mos</h4><p>Ombori va kassasi bor do'konlar, ulgurji savdo.</p></div>
-          
-          <div class="acc-meta"><div><b>Muddat:</b> <span>≈ 1–2 oy</span></div><div><b>Narx:</b> <span>≈ 12 mln so'mdan</span></div></div>
-          <button class="btn btn-primary" type="button" data-svc="hisob" aria-pressed="false">Tanlash</button>
-        </div></div></div>
-      </article>
-      <article class="acc-item">
-        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b7" aria-expanded="false" aria-controls="acc-p7">
-          <span class="icon" aria-hidden="true">➕</span>
-          <span class="acc-name">Qo'shimchalar</span>
-          <span class="acc-sub">Asosiy ishga qo'shib olinadigan imkoniyatlar.</span>
-          <span class="acc-price">+2 mln so'm<small>dan</small></span>
-          <span class="acc-plus" aria-hidden="true">+</span>
-        </button></h3>
-        <div class="acc-panel" id="acc-p7" role="region" aria-labelledby="acc-b7"><div><div class="acc-body">
-          <div><h4>Nimalar qo'shish mumkin</h4><ul class="list">
-                <li>AI yordamida mahsulot kiritish — <b>+2 mln so'm</b></li>
-                <li>Do'kon TV ekrani — <b>+2 mln so'm</b></li>
-                <li>Telefon ilovasi (saytga qo'shimcha) — <b>+5 mln so'm</b></li>
-                <li>Oylik qo'llab-quvvatlash — <b>500 ming so'm/oy</b></li>
-          </ul></div>
-          <div><h4>Kimga mos</h4><p>Yuqoridagi paketlardan birini tanlagan har bir mijoz.</p></div>
-          <div class="acc-btns"><button class="btn btn-primary" type="button" data-svc="ai" aria-pressed="false">AI bilan kiritishni tanlash</button><button class="btn btn-primary" type="button" data-svc="tv" aria-pressed="false">TV ekranni tanlash</button></div>
-        </div></div></div>
-      </article>
-      </div>
-      </div>
-      <aside class="calc card" id="kalkulyator" aria-labelledby="calc-h">
-        <h3 id="calc-h">Narx kalkulyatori</h3>
-        <p class="note">Kerakli xizmatlarni belgilang — taxminiy narx pastda ko'rinadi.</p>
-        <fieldset class="calc-list">
-          <legend class="sr">Xizmatlar</legend>
-          <label class="chk"><input type="checkbox" name="svc" value="bot" data-price="1500" data-name="Oddiy Telegram bot"><span>Oddiy Telegram bot</span><b>1,5</b></label>
-          <label class="chk"><input type="checkbox" name="svc" value="menu" data-price="4500" data-name="Bot + ichki menyu"><span>Bot + ichki menyu</span><b>4,5</b></label>
-          <label class="chk"><input type="checkbox" name="svc" value="sayt" data-price="3000" data-name="Bir sahifali sayt"><span>Bir sahifali sayt</span><b>3</b></label>
-          <label class="chk"><input type="checkbox" name="svc" value="dokon" data-price="8000" data-name="Internet-do'kon"><span>Internet-do'kon</span><b>8</b></label>
-          <label class="chk"><input type="checkbox" name="svc" value="android" data-price="5000" data-name="Android ilova"><span>Android ilova</span><b>5</b></label>
-          <label class="chk"><input type="checkbox" name="svc" value="hisob" data-price="12000" data-name="Savdo va ombor hisobi"><span>Savdo va ombor hisobi</span><b>12</b></label>
-          <label class="chk"><input type="checkbox" name="svc" value="ai" data-price="2000" data-name="AI bilan mahsulot kiritish"><span>AI bilan mahsulot kiritish</span><b>2</b></label>
-          <label class="chk"><input type="checkbox" name="svc" value="tv" data-price="2000" data-name="Do'kon TV ekrani"><span>Do'kon TV ekrani</span><b>2</b></label>
-        </fieldset>
-        <p class="note calc-unit">Narxlar — mln so'm, taxminiy.</p>
-        <dl class="sum" aria-live="polite">
-          <div><dt>Jami</dt><dd id="calc-sum">0</dd></div>
-          <div id="calc-disc-row" hidden><dt id="calc-disc-label">Chegirma</dt><dd id="calc-disc">0</dd></div>
-          <div class="sum-total"><dt>Yakuniy</dt><dd id="calc-total">≈ 0 mln so'm</dd></div>
-        </dl>
-        <p class="note">2 ta xizmat — −5%, 3 va undan ko'p — −10%.</p>
-        <form id="calc-form" class="ariza-form" novalidate>
-          <label><span>Muammongiz nima?<span class="req" aria-hidden="true">*</span></span>
-            <textarea name="tavsif" maxlength="800" required placeholder="Masalan: do'konimga buyurtma qabul qiladigan bot kerak"></textarea>
-            <span class="fld-err" data-err="tavsif"></span>
-          </label>
-          <label><span>Ismingiz<span class="req" aria-hidden="true">*</span></span>
-            <input name="ism" autocomplete="name" required maxlength="60" placeholder="Masalan: Jasur">
-            <span class="fld-err" data-err="ism"></span>
-          </label>
-          <label><span>Telefon<span class="req" aria-hidden="true">*</span></span>
-            <input name="tel" type="tel" autocomplete="tel" required maxlength="20" placeholder="+998 90 123 45 67">
-            <span class="fld-err" data-err="tel"></span>
-          </label>
-          <div class="row-2">
-            <label><span>Email <small>(ixtiyoriy)</small></span>
-              <input name="email" type="email" autocomplete="email" maxlength="254" placeholder="nom@gmail.com">
-              <span class="fld-err" data-err="email"></span>
-            </label>
-            <label><span>Telegram <small>(ixtiyoriy)</small></span>
-              <input name="telegram" autocomplete="off" maxlength="33" placeholder="@username">
-              <span class="fld-err" data-err="telegram"></span>
-            </label>
-          </div>
-          <input class="hp" name="sayt" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="sent" hidden role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><div><b>Arizangiz yuborildi</b><span>Tez orada bog'lanaman.</span></div></div>
-          <button class="btn btn-primary" type="submit"><span class="spin" hidden aria-hidden="true"></span><span class="btn-text">Ariza yuborish</span></button>
-          <p class="status" role="status" aria-live="polite"></p>
-        </form>
-      </aside>
-      </div>
-      <div class="acc-foot">
-        <p>Server va domen to'lovi — mijoz hisobidan.</p>
-        <a class="btn btn-primary" href="#ariza">Ariza qoldirish</a>
+          <h3>Savdo va ombor hisobi</h3>
+          <p>Kirim-chiqim, qoldiq, kassa, hisobot — bitta joyda.</p>
+          <p class="price">≈ 12 mln so'm<small>dan · 1–2 oy</small></p>
+          <a class="more" href="/xizmatlar/#hisob">Batafsil →</a>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="ishlar">
+  <section class="soft" id="qanday-ishlaydi">
     <div class="wrap">
-      <h2>Ishlarim</h2>
-      <p class="lead">Ochib ko'rish mumkin bo'lganlari. Har kartada holati rost yozilgan.</p>
-      <div class="works">
-
-        <article class="card work">
-          <img class="work-thumb" src="img/atoyo-demo.webp" width="800" height="450" loading="lazy" alt="Atoyo Santexnika demo sahifasi: katalog toifalari va bosh banner">
-          <div class="work-body">
-            <div class="work-head"><h3>Atoyo Santexnika</h3><span class="badge">Demo</span></div>
-            <p>Qo'qondagi santexnika do'koni uchun: mijoz narx so'rab yozmasin — katalog, buyurtma va admin panel bir joyda.</p>
-            <p class="work-note">Do'kon to'xtatgan (2026-10-26) — shu sababli jonli sayt emas, demo ochiladi.</p>
-            <ul class="work-tags" aria-label="Texnologiyalar"><li>Next.js 16</li><li>Firebase</li><li>Telegram bot</li><li>Android</li></ul>
-            <div class="work-links"><a class="btn btn-primary" href="demo-atoyo.html" target="_blank" rel="noopener">Demo</a></div>
-          </div>
-        </article>
-
-        <article class="card work">
-          <div class="work-thumb ph ph-kids" aria-hidden="true">👕</div>
-          <div class="work-body">
-            <div class="work-head"><h3>KidsWear</h3><span class="badge">Qurilmoqda</span></div>
-            <p>Bolalar kiyimi do'koni uchun: veb sayt va Android ilova bitta kod bazasida, buyurtma real vaqtda ko'rinadi.</p>
-            <p class="work-note">Demo katalog; to'lov sinov rejimida (Payme/Click hali ulanmagan).</p>
-            <ul class="work-tags" aria-label="Texnologiyalar"><li>React 19</li><li>MUI</li><li>React Native</li><li>Firebase</li></ul>
-            <div class="work-links"><a class="btn btn-primary" href="https://kids-wear-007.web.app" target="_blank" rel="noopener">Ochish</a></div>
-          </div>
-        </article>
-
-        <article class="card work">
-          <div class="work-thumb ph ph-bot" aria-hidden="true">🤖</div>
-          <div class="work-body">
-            <div class="work-head"><h3>Katalog-bot</h3><span class="badge ok">Atoyo uchun</span></div>
-            <p>Do'kon admini uchun: mahsulot rasmini tashlaydi — bot tayyor katalog kartasini yozib beradi.</p>
-            <p class="work-note">Ichki bot, ommaga ochiq emas — namunani so'rab ko'ring.</p>
-            <ul class="work-tags" aria-label="Texnologiyalar"><li>Python</li><li>Gemini Vision</li><li>Telegram</li></ul>
-            <div class="work-links"><a class="btn btn-ghost" href="#ariza" data-ask="Katalog-bot (rasmdan katalog kartasi) bilan tanishmoqchiman.">So'rang</a></div>
-          </div>
-        </article>
-
-        <article class="card work">
-          <img class="work-thumb" src="img/portfolio-ocean.webp" width="1280" height="720" loading="lazy" alt="3D Lab: okean va orol, suvda eshkakli qayiq">
-          <div class="work-body">
-            <div class="work-head"><h3>Portfolio 3D</h3><span class="badge ok">Ishlayapti</span></div>
-            <p>Ish beruvchi uchun: kimligim va ishlarim bir joyda; ichida qayiqni o'zingiz boshqaradigan 3D sahna (/ocean).</p>
-            <p class="work-note">Aloqa formasi arizani to'g'ridan-to'g'ri Telegram'ga yuboradi.</p>
-            <ul class="work-tags" aria-label="Texnologiyalar"><li>React 19</li><li>Three.js</li><li>GSAP</li><li>Vite 8</li></ul>
-            <div class="work-links">
-              <a class="btn btn-primary" href="https://abdulmajid.uz" target="_blank" rel="noopener">Ochish</a>
-              <a class="btn btn-ghost" href="https://abdulmajid.uz/ocean" target="_blank" rel="noopener">3D Lab</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card work">
-          <div class="work-thumb ph ph-org" aria-hidden="true">🥬</div>
-          <div class="work-body">
-            <div class="work-head"><h3>Organick</h3><span class="badge ok">Ishlayapti</span></div>
-            <p>Kichik oziq-ovqat do'koni uchun: uch tilli katalog, savat, buyurtma va admin panel; buyurtma Telegram'ga tushadi.</p>
-            <p class="work-note">Onlayn to'lov hali yo'q.</p>
-            <ul class="work-tags" aria-label="Texnologiyalar"><li>React 19</li><li>Tailwind v4</li><li>Vite 8</li><li>Firebase</li></ul>
-            <div class="work-links"><a class="btn btn-primary" href="https://organick-e1c5a.web.app" target="_blank" rel="noopener">Ochish</a></div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="keys">
-    <div class="wrap">
-      <h2>Misol: Atoyo Santexnika</h2>
-      <p class="lead">Qo'qondagi santexnika do'koni.</p>
-      <div class="case">
-        <div class="card">
-          <span class="tag">Oldin</span>
-          <p>Mijozlar narxni so'rab yozardi, sotuvchi kun bo'yi javob berardi. Buyurtmalar qo'lda yozilardi,
-            kanalda eski narxlar qolib ketardi.</p>
-          <span class="tag" style="margin-top:18px">Hozir</span>
-          <p>Qo'qondagi do'konda 2026-yil oktabrgacha ishladi; hozir to'xtatilgan: do'kon xodimlarining butun tizimni boshqarishga vaqti yo'q.
-            Mijoz narxni o'zi ko'radi, buyurtma do'konning Telegram guruhiga tushadi.</p>
-          <!-- egasi to'ldiradi: natija raqamlari (oylik buyurtma, tashrifchi, tejalgan vaqt) -->
-          <p class="live">⏸ Sayt to'xtatilgan (2026-10-26) · repo private</p>
-          <div class="chips">
-            <a href="keys-atoyo.html" data-sheet>Batafsil →</a>
-          </div>
-        </div>
-        <div class="card">
-          <span class="tag">Nima qildim</span>
-          <ul class="done">
-            <li><span>🌐</span><span><b>Sayt</b> — katalog, qidiruv, buyurtma</span></li>
-            <li><span>📥</span><span><b>Buyurtmalar guruhga</b> — bitta tugma bilan qabul qilinadi</span></li>
-            <li><span>🤖</span><span><b>Telegram bot</b> — botdan ham buyurtma berish mumkin</span></li>
-            <li><span>📢</span><span><b>Kanal</b> — yangi mahsulot o'zi e'lon qilinadi</span></li>
-            <li><span>📱</span><span><b>Android ilova</b></span></li>
-            <li><span>🛠</span><span><b>Admin panel</b> — mahsulot, narx, buyurtmalar</span></li>
+      <div class="feature">
+        <div>
+          <p class="kicker">Buyurtma</p>
+          <h2>Buyurtma darhol Telegram'ga keladi</h2>
+          <p>Har buyurtma sizga yoki xodimlar guruhiga tushadi: kim, nima, qancha va telefon raqami.
+            Ostida tugmalar — «Qabul qilish», «Yetkazishda», «Yakunlandi». Bosilsa, mijoz ham holatni ko'radi.</p>
+          <ul class="list">
+            <li>Saytdan ham, botdan ham buyurtma bir joyga keladi</li>
+            <li>Ro'yxatdan o'tmasdan buyurtma berish mumkin</li>
           </ul>
-          <p class="honest">Onlayn to'lov (Payme, Click) hali ulanmagan.</p>
+        </div>
+        <div class="tg-mock" role="img" aria-label="Sxema: Telegram guruhiga kelgan buyurtma xabari va holat tugmalari">
+          <div class="tg-head"><span class="tg-ava" aria-hidden="true">B</span><div><b>Do'kon buyurtmalari</b><span>guruh · bot</span></div></div>
+          <div class="tg-msg">
+            <p><b>🛒 Yangi buyurtma</b></p>
+            <p class="muted">Mijoz: Namuna · +998 00 000 00 00</p>
+            <p>Sharli kran 1/2 — 2 dona</p>
+            <p>PPR quvur 20mm — 10 dona</p>
+            <p><b>Jami: namuna summa</b></p>
+          </div>
+          <div class="tg-keys" aria-hidden="true"><span>Qabul qilish</span><span>Yetkazishda</span><span>Yakunlandi</span></div>
+          <p class="tg-note">Sxema (namuna ma'lumot). Tugmalar Atoyo'dagi bilan bir xil.</p>
         </div>
       </div>
 
-      <h3 id="botlar" style="margin:40px 0 6px">Telegram'dagi botlarim</h3>
-      <p class="lead" style="margin-bottom:14px">Ochib ko'rishingiz mumkin.</p>
-      <div class="bots">
-        <a href="https://t.me/KillSpam_007_Bot" target="_blank" rel="noopener">@KillSpam_007_Bot<span>Guruhni spamdan tozalaydi</span></a>
-        <a href="https://t.me/COUNTLIST_BOT" target="_blank" rel="noopener">@COUNTLIST_BOT<span>Xarajatlar hisobi</span></a>
-        <a href="https://t.me/SavolJavob_007_bot" target="_blank" rel="noopener">@SavolJavob_007_bot<span>IT testlar</span></a>
-        <a href="https://t.me/Anonim_007_bot" target="_blank" rel="noopener">@Anonim_007_bot<span>Anonim savol-javob</span></a>
-        <a href="https://t.me/Uzb_saver_007_bot" target="_blank" rel="noopener">@Uzb_saver_007_bot<span>Video va musiqa yuklaydi</span></a>
-        <a href="https://t.me/Tekshiruvchi_07_bot" target="_blank" rel="noopener">@Tekshiruvchi_07_bot<span>Faylni virusga tekshiradi</span></a>
-        <a href="https://t.me/IDFINDER007BOT" target="_blank" rel="noopener">@IDFINDER007BOT<span>ID topadi</span></a>
-        <a href="https://t.me/arxiv_topadi_bot" target="_blank" rel="noopener">@arxiv_topadi_bot<span>O'chgan xabarlar bo'yicha yordam</span></a>
+      <div class="feature flip">
+        <div>
+          <p class="kicker">Katalog</p>
+          <h2>Mijoz narxni o'zi ko'radi</h2>
+          <p>Toifalar, qidiruv, filtr va savat. Mahsulot ko'p bo'lsa ham tez topiladi — Atoyo sayti 10 000 dan ortiq mahsulotga mo'ljallab qilingan.</p>
+          <ul class="list">
+            <li>Telefonda ham, kompyuterda ham qulay</li>
+            <li>Xohlasangiz — Telegram ichida ham katalog (mini ilova)</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="/img/atoyo-katalog.webp" width="960" height="540" loading="lazy" decoding="async" alt="Atoyo katalog sahifasi: toifalar, qidiruv va mahsulot kartalari">
+          <figcaption>Atoyo katalogi — haqiqiy sayt renderi, ma'lumotlar namuna.</figcaption>
+        </figure>
+      </div>
+
+      <div class="feature">
+        <div>
+          <p class="kicker">Admin panel</p>
+          <h2>Narx va buyurtmani o'zingiz boshqarasiz</h2>
+          <p>Mahsulot, narx, qoldiq va buyurtmalar bir joyda. Narx bir marta o'zgartiriladi — sayt, bot, ilova va kanalda bir xil bo'ladi.</p>
+          <ul class="list">
+            <li>Buyurtma holatlari: kutilmoqda, qabul qilindi, yetkazilmoqda, yakunlandi</li>
+            <li>Katalogni Excel'dan yuklash</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="/img/atoyo-buyurtmalar.webp" width="960" height="540" loading="lazy" decoding="async" alt="Atoyo admin paneli: buyurtmalar ro'yxati va holat tugmalari">
+          <figcaption>Atoyo admin paneli, buyurtmalar bo'limi — namuna ma'lumotlar.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <section id="tartib" class="soft">
+  <section id="tartib">
     <div class="wrap">
-      <h2>Qanday ishlaymiz</h2>
+      <h2>4 qadamda ishga tushamiz</h2>
+      <p class="lead">Har qadam oldindan aytiladi — kutilmagan narx yoki muddat yo'q.</p>
       <ol class="steps">
-        <li><b>Kelishamiz</b><span>Nima qilinadi, muddat va narx — yozma</span></li>
-        <li><b>50% oldindan</b><span>Shundan keyin boshlayman</span></li>
-        <li><b>Ko'rsatib boraman</b><span>Har bosqichda ko'rib turasiz</span></li>
-        <li><b>Topshiraman</b><span>Qolgan 50% shu yerda</span></li>
-        <li><b>2 hafta bepul</b><span>Ishlatib ko'rasiz: noqulay joy yoki o'zgartirish, qo'shish kerak bo'lsa — qilib beraman</span></li>
-        <li><b>Doimiy xizmat</b><span>Server va domen menda turadi, ishlashini kuzataman. Oylik to'lov — ishga qarab kelishiladi</span></li>
+        <li><b>Loyihalarni ko'rasiz</b><span>Ishlab turgan loyihalarni ochib ko'rasiz, yoqqanini va nima kerakligini aytasiz</span></li>
+        <li><b>Kelishamiz</b><span>Nima qilinadi, muddat va narx — yozma. 50% oldindan</span></li>
+        <li><b>Qilaman, ko'rsatib boraman</b><span>Har bosqichda natijani ko'rib turasiz</span></li>
+        <li><b>Ishga tushiraman</b><span>Domenga joylab, qanday ishlatishni o'rgataman. Qolgan 50% shu yerda</span></li>
       </ol>
     </div>
   </section>
 
-  <section>
+  <section class="soft" id="paketlar">
     <div class="wrap">
-      <h2>Savollar</h2>
+      <h2>Narxlar</h2>
+      <p class="lead">Taxminiy, o'rtacha narx. Aniq narx loyihaning hajmiga qarab — vazifangizni ko'rib chiqib, 1 kun ichida aniq narx va muddatni aytaman.</p>
+      <div class="prices">
+        <div class="price-card">
+          <b>Oddiy Telegram bot</b>
+          <span class="sum-big">≈ 1,5 mln <small>so'mdan</small></span>
+          <span>Muddat: ≈ 3–7 kun</span>
+        </div>
+        <div class="price-card">
+          <b>Bir sahifali sayt</b>
+          <span class="sum-big">≈ 3 mln <small>so'mdan</small></span>
+          <span>Muddat: ≈ 5–10 kun</span>
+        </div>
+        <div class="price-card">
+          <b>Bot + ichki menyu (mini ilova)</b>
+          <span class="sum-big">≈ 4,5 mln <small>so'mdan</small></span>
+          <span>Muddat: ≈ 2–3 hafta</span>
+        </div>
+        <div class="price-card hl"><span class="tag-hl">Do'kon uchun</span>
+          <b>Internet-do'kon</b>
+          <span class="sum-big">≈ 8 mln <small>so'mdan</small></span>
+          <span>Muddat: ≈ 3–5 hafta</span>
+        </div>
+      </div>
+      <div class="section-foot">
+        <a class="btn btn-primary" href="/narxlar/">Barcha narxlar va kalkulyator</a>
+        <p>Server va domen to'lovi — mijoz hisobidan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="savollar">
+    <div class="wrap">
+      <h2>Ko'p so'raladigan savollar</h2>
+      <div class="faq">
       <details>
         <summary>Narxi qancha?</summary>
-        <p>Ishga qarab. Nima kerakligini yozing, aytaman.</p>
+        <p>Taxminiy narxlar: oddiy Telegram bot ≈ 1,5 mln so'mdan, bir sahifali sayt ≈ 3 mln so'mdan, bot + ichki menyu ≈ 4,5 mln so'mdan, internet-do'kon ≈ 8 mln so'mdan. Aniq narx ishning hajmiga qarab — vazifangizni ko'rib chiqib, 1 kun ichida aniq narx va muddatni aytaman.</p>
       </details>
       <details>
-        <summary>Domen va server kimda turadi?</summary>
-        <p>Menda. Ularni o'zim ulayman va o'zim qarab turaman — siz har oy serverga pul to'lash, muddatini
-          kuzatish bilan ovora bo'lmaysiz. Server va domen xarajati oylik xizmat to'loviga qo'shiladi.</p>
+        <summary>Qancha vaqtda tayyor bo'ladi?</summary>
+        <p>Oddiy bot ≈ 3–7 kun, bir sahifali sayt ≈ 5–10 kun, bot + ichki menyu ≈ 2–3 hafta, internet-do'kon ≈ 3–5 hafta. Aniq muddat kelishuvda yozma belgilanadi.</p>
+      </details>
+      <details>
+        <summary>Ishingizni oldin ko'rsam bo'ladimi?</summary>
+        <p>Ha. <a href="/loyihalar/">Loyihalar</a> sahifasida ishlab turgan loyihalar bor — ochib ko'ring, yoqqanini aytsangiz, shunga o'xshashini sizning biznesingizga moslab qilaman.</p>
+      </details>
+      <details>
+        <summary>Buyurtma qayerga keladi?</summary>
+        <p>Telegram'ingizga: o'zingizga yoki xodimlar guruhiga. Atoyo'da har buyurtma ostida «Qabul qilish», «Yetkazishda», «Yakunlandi» tugmalari bor edi — bosilsa, mijoz ham holatni ko'rardi.</p>
       </details>
       <details>
         <summary>To'lov qanday?</summary>
         <p>Karta yoki naqd. Yarmi oldindan, yarmi topshirganda.</p>
       </details>
       <details>
-        <summary>Keyin muammo chiqsa-chi?</summary>
-        <p>2 hafta bepul: ishlatib ko'rib, noqulay joylarni aytasiz — o'zgartiraman, kerakli narsani qo'shaman. Keyin — doimiy xizmat: server va domen, kuzatish, kichik o'zgarishlar. Narxi ishga qarab kelishiladi.</p>
+        <summary>Domen va server kimda turadi?</summary>
+        <p>Menda. Ularni o'zim ulayman va o'zim qarab turaman — siz har oy serverga pul to'lash, muddatini kuzatish bilan ovora bo'lmaysiz. Server va domen xarajati oylik xizmat to'loviga qo'shiladi.</p>
       </details>
+      </div>
+      <p class="section-foot"><a href="/savollar/">Barcha savollar →</a></p>
     </div>
   </section>
 
-  <section id="ariza" class="soft">
+  <section id="ariza">
     <div class="wrap">
-      <h2>Ariza</h2>
-      <p class="lead">Ism, telefon va xabarni yozing — ariza menga darhol keladi.</p>
-      <div class="card">
-        <form id="ariza-form" class="ariza-form" novalidate>
-          <div class="row-2">
-            <label><span>Ismingiz<span class="req" aria-hidden="true">*</span></span>
-              <input name="ism" autocomplete="name" required maxlength="60" placeholder="Masalan: Jasur">
-              <span class="fld-err" data-err="ism"></span>
-            </label>
-            <label><span>Telefon<span class="req" aria-hidden="true">*</span></span>
-              <input name="tel" type="tel" autocomplete="tel" required maxlength="20" placeholder="+998 90 123 45 67">
-              <span class="fld-err" data-err="tel"></span>
-            </label>
-          </div>
-          <div class="row-2">
-            <label><span>Email <small>(ixtiyoriy)</small></span>
-              <input name="email" type="email" autocomplete="email" maxlength="254" placeholder="nom@gmail.com">
-              <span class="fld-err" data-err="email"></span>
-            </label>
-            <label><span>Telegram <small>(ixtiyoriy)</small></span>
-              <input name="telegram" autocomplete="off" maxlength="33" placeholder="@username">
-              <span class="fld-err" data-err="telegram"></span>
-            </label>
-          </div>
-          <label><span>Nima kerak? <small>(ixtiyoriy)</small></span>
-            <select name="paket" id="paket">
-              <option value="">Tanlang</option>
-              <option>Oddiy Telegram bot</option>
-              <option>Bot + ichki menyu (mini ilova)</option>
-              <option>Bir sahifali sayt</option>
-              <option>Internet-do'kon</option>
-              <option>Android ilova</option>
-              <option>Savdo va ombor hisobi</option>
-              <option>Qo'shimchalar</option>
-              <option>Bilmayman, maslahat kerak</option>
-            </select>
-          </label>
-          <label><span>Xabar<span class="req" aria-hidden="true">*</span></span>
-            <textarea name="tavsif" maxlength="800" required placeholder="Masalan: kiyim do'konimga buyurtma qabul qiladigan bot kerak"></textarea>
-            <span class="fld-err" data-err="tavsif"></span>
-          </label>
-          <input class="hp" name="sayt" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="sent" hidden role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><div><b>Arizangiz yuborildi</b><span>Tez orada bog'lanaman.</span></div></div>
-          <button class="btn btn-primary" type="submit"><span class="spin" hidden aria-hidden="true"></span><span class="btn-text">Ariza yuborish</span></button>
-          <p class="note">Arizangiz to'g'ridan-to'g'ri menga keladi.</p>
-          <p class="status" role="status" aria-live="polite"></p>
-        </form>
+      <div class="cta-box">
+        <h2>Do'koningizga ham shunday tizim kerakmi?</h2>
+        <p>Ishlab turgan loyihalarni ko'ring, yoqqanini tanlang — sizning biznesingizga moslab qilaman.</p>
+        <div class="actions">
+          <a class="btn btn-primary btn-lg" href="/boglanish/">Ariza qoldirish</a>
+          <a class="btn btn-ghost btn-lg" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram'da yozish</a>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
-  <div class="sheet-handle" aria-hidden="true"></div>
-  <div class="sheet-body" id="sheet-body"></div>
-  <div class="sheet-bar">
-    <button type="button" class="sheet-close" id="sheet-close" aria-label="Yopish">✕</button>
-    <span class="sheet-title" id="sheet-title"></span>
-  </div>
-</dialog>
-
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <span class="foot-copy">© Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, landing</span>
-    <div class="contacts">
-      <h2 class="ct-title">To'g'ridan-to'g'ri</h2>
-      <ul class="ct-list">
-        <li><span class="ct-label">Yozish</span>
-          <a class="ct-link" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M21.5 4.3 2.9 11.5c-.9.3-.9 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.9.8 1.4.4l2.6-2.2 4.8 3.5c.6.4 1.3.1 1.5-.6L22.9 5.7c.2-.9-.6-1.7-1.4-1.4ZM9.2 14l8.5-5.3-6.6 6.6-.3 3L9.2 14Z"/></svg>Telegram</a></li>
-        <li><span class="ct-label">Yangiliklar</span>
-          <a class="ct-link" href="https://t.me/NafiSoftUz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Zm13.5 1a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4ZM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6Z"/></svg>Telegram kanal</a></li>
-        <li><span class="ct-label">Ishlarim</span>
-          <a class="ct-link" href="https://abdulmajid.uz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 9h-3a15.7 15.7 0 0 0-1.2-5.2A8 8 0 0 1 18.9 11ZM12 4c.8 1 1.9 3.4 2 7H10c.1-3.6 1.200-6 2-7ZM9.3 5.800A15.700 15.700 0 0 0 8.100 11h-3a8 8 0 0 1 4.200-5.200ZM5.100 13h3a15.700 15.700 0 0 0 1.200 5.200A8 8 0 0 1 5.100 13ZM12 20c-.8-1-1.900-3.400-2-7h4c-.1 3.600-1.200 6-2 7Zm2.700-1.800A15.700 15.700 0 0 0 15.900 13h3a8 8 0 0 1-4.200 5.200Z"/></svg>Portfolio</a></li>
-        <li><span class="ct-label">Kodlar</span>
-          <a class="ct-link" href="https://github.com/Abdulmajidkhan007" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.1.7-.2.7-.5v-1.800c-2.800.6-3.400-1.200-3.400-1.200-.5-1.200-1.100-1.500-1.100-1.500-.9-.6.1-.6.1-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.400 1.100 3 .8.1-.7.4-1.100.7-1.400-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.3-.4-1.300.1-2.700 0 0 .8-.3 2.800 1a9.600 9.600 0 0 1 5 0c1.900-1.300 2.800-1 2.800-1 .5 1.400.2 2.400.1 2.700.6.700 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.300.7.900.7 1.800v2.700c0 .3.200.6.700.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a></li>
-      </ul>
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+        <p>Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot va admin panel.</p>
+      </div>
+      <nav aria-label="Sayt bo'limlari">
+        <p class="foot-title">Sahifalar</p>
+        <ul class="foot-links">
+          <li><a href="/xizmatlar/">Xizmatlar</a></li>
+          <li><a href="/narxlar/">Narxlar</a></li>
+          <li><a href="/loyihalar/">Loyihalar</a></li>
+          <li><a href="/savollar/">Savollar</a></li>
+          <li><a href="/boglanish/">Bog'lanish</a></li>
+        </ul>
+      </nav>
+      <div class="contacts">
+        <p class="foot-title">To'g'ridan-to'g'ri</p>
+        <ul class="ct-list">
+          <li><span class="ct-label">Yozish</span>
+            <a class="ct-link" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M21.5 4.3 2.9 11.5c-.9.3-.9 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.9.8 1.4.4l2.6-2.2 4.8 3.5c.6.4 1.3.1 1.5-.6L22.9 5.7c.2-.9-.6-1.7-1.4-1.4ZM9.2 14l8.5-5.3-6.6 6.6-.3 3L9.2 14Z"/></svg>Telegram</a></li>
+          <li><span class="ct-label">Yangiliklar</span>
+            <a class="ct-link" href="https://t.me/NafiSoftUz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Zm13.5 1a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4ZM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6Z"/></svg>Telegram kanal</a></li>
+          <li><span class="ct-label">Ishlarim</span>
+            <a class="ct-link" href="https://abdulmajid.uz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 9h-3a15.7 15.7 0 0 0-1.2-5.2A8 8 0 0 1 18.9 11ZM12 4c.8 1 1.9 3.4 2 7H10c.1-3.6 1.200-6 2-7ZM9.3 5.800A15.700 15.700 0 0 0 8.100 11h-3a8 8 0 0 1 4.200-5.200ZM5.100 13h3a15.700 15.700 0 0 0 1.200 5.200A8 8 0 0 1 5.100 13ZM12 20c-.8-1-1.900-3.400-2-7h4c-.1 3.600-1.200 6-2 7Zm2.700-1.800A15.700 15.700 0 0 0 15.900 13h3a8 8 0 0 1-4.200 5.200Z"/></svg>Portfolio</a></li>
+          <li><span class="ct-label">Kodlar</span>
+            <a class="ct-link" href="https://github.com/Abdulmajidkhan007" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.1.7-.2.7-.5v-1.800c-2.800.6-3.400-1.200-3.400-1.200-.5-1.200-1.100-1.500-1.100-1.500-.9-.6.1-.6.1-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.400 1.100 3 .8.1-.7.4-1.100.7-1.400-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.3-.4-1.300.1-2.700 0 0 .8-.3 2.800 1a9.600 9.600 0 0 1 5 0c1.900-1.300 2.800-1 2.800-1 .5 1.400.2 2.400.1 2.700.6.700 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.300.7.900.7 1.800v2.700c0 .3.200.6.700.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a></li>
+        </ul>
+      </div>
     </div>
+    <p class="foot-copy">© Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, admin panel</p>
   </div>
 </footer>
-
-<script>
-  // "Batafsil" — sahifani tark etmasdan pastdan chiqadigan oynada ochiladi.
-  // Kontent keys-atoyo.html dan olinadi; olinmasa oddiy havola sifatida ochiladi.
-  (function () {
-    var sheet = document.getElementById("sheet");
-    var body = document.getElementById("sheet-body");
-    var title = document.getElementById("sheet-title");
-    if (typeof sheet.showModal !== "function") return;
-
-    function close() { sheet.close(); }
-    document.getElementById("sheet-close").addEventListener("click", close);
-    sheet.addEventListener("click", function (e) { if (e.target === sheet) close(); });
-    sheet.addEventListener("close", function () { document.body.style.overflow = ""; });
-
-    document.querySelectorAll("a[data-sheet]").forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        e.preventDefault();
-        var url = a.getAttribute("href");
-        fetch(url)
-          .then(function (res) {
-            if (!res.ok) throw new Error("status " + res.status);
-            return res.text();
-          })
-          .then(function (html) {
-            var doc = new DOMParser().parseFromString(html, "text/html");
-            var article = doc.querySelector("article");
-            if (!article) throw new Error("article yo'q");
-            body.replaceChildren.apply(body, Array.prototype.slice.call(article.childNodes));
-            var h1 = body.querySelector("h1");
-            title.textContent = h1 ? h1.textContent : "";
-            body.scrollTop = 0;
-            document.body.style.overflow = "hidden";
-            sheet.showModal();
-          })
-          .catch(function () { window.location.href = url; });
-      });
-    });
-  })();
-
-  // Kunduzgi / tungi ko'rinish: tanlov localStorage'da, bo'lmasa tizim temasi.
-  (function () {
-    var root = document.documentElement;
-    var btn = document.getElementById("theme-btn");
-    btn.addEventListener("click", function () {
-      var current = root.getAttribute("data-theme") ||
-        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-      var next = current === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("tema", next); } catch (e) { /* saqlanmasa ham ishlaydi */ }
-    });
-  })();
-
-  // Paketlar accordion: JS bo'lmasa hammasi ochiq va o'qiladi.
-  document.querySelectorAll(".acc-btn").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var open = btn.getAttribute("aria-expanded") !== "true";
-      btn.setAttribute("aria-expanded", String(open));
-      btn.closest(".acc-item").classList.toggle("open", open);
-    });
-  });
-
-  // Narx kalkulyatori. Narxlar ming so'mda (butun son) — kasr xatosi bo'lmasin.
-  var calc = (function () {
-    var boxes = Array.prototype.slice.call(document.querySelectorAll("#kalkulyator input[name=svc]"));
-    var sumEl = document.getElementById("calc-sum");
-    var discRow = document.getElementById("calc-disc-row");
-    var discLabel = document.getElementById("calc-disc-label");
-    var discEl = document.getElementById("calc-disc");
-    var totalEl = document.getElementById("calc-total");
-
-    function mln(ming) {
-      return String(Math.round(ming) / 1000).replace(".", ",");
-    }
-    function selected() { return boxes.filter(function (b) { return b.checked; }); }
-    function compute() {
-      var list = selected();
-      var sum = list.reduce(function (t, b) { return t + Number(b.dataset.price); }, 0);
-      var pct = list.length >= 3 ? 10 : list.length === 2 ? 5 : 0;
-      var disc = Math.round(sum * pct / 100);
-      return { list: list, sum: sum, pct: pct, disc: disc, total: sum - disc };
-    }
-    function render() {
-      var c = compute();
-      sumEl.textContent = mln(c.sum) + " mln so'm";
-      discRow.hidden = c.pct === 0;
-      discLabel.textContent = "Chegirma (−" + c.pct + "%, " + c.list.length + " ta xizmat)";
-      discEl.textContent = "−" + mln(c.disc) + " mln so'm";
-      totalEl.textContent = "≈ " + mln(c.total) + " mln so'm";
-      document.querySelectorAll("[data-svc]").forEach(function (btn) {
-        var on = boxes.some(function (b) { return b.value === btn.dataset.svc && b.checked; });
-        btn.setAttribute("aria-pressed", String(on));
-        if (btn.dataset.label === undefined) btn.dataset.label = btn.textContent;
-        btn.textContent = on ? "✓ Tanlandi" : btn.dataset.label;
-      });
-    }
-    boxes.forEach(function (b) { b.addEventListener("change", render); });
-
-    // Accordion'dagi "Tanlash": kalkulyatorda xizmatni belgilaydi (qayta bosilsa — olib tashlaydi).
-    document.querySelectorAll("[data-svc]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var box = boxes.filter(function (b) { return b.value === btn.dataset.svc; })[0];
-        if (!box) return;
-        box.checked = !box.checked;
-        render();
-        // Planshet/telefonda kalkulyator ro'yxat ostida — belgilanganini ko'rsatamiz.
-        if (box.checked && window.matchMedia("(max-width: 1023px)").matches) {
-          document.getElementById("kalkulyator").scrollIntoView({ behavior: "smooth", block: "start" });
-        }
-      });
-    });
-    render();
-    return {
-      reset: function () { boxes.forEach(function (b) { b.checked = false; }); render(); },
-      summary: function () {
-        var c = compute();
-        return {
-          names: c.list.map(function (b) { return b.dataset.name; }).join(", "),
-          count: c.list.length,
-          jami: "≈ " + mln(c.total) + " mln so'm" + (c.pct ? " (chegirma −" + c.pct + "%)" : "")
-        };
-      }
-    };
-  })();
-
-  // Ariza formalari (asosiy va kalkulyator). Tekshiruv ariza-worker/src/validate.ts bilan bir xil.
-  // Ariza meta[name=ariza-url] manzilidagi Cloudflare Worker'ga ketadi, u bot orqali guruhga tashlaydi
-  // (bot tokeni saytda yo'q). Faqat Worker'ga ulanib bo'lmasa — zaxira: Telegram chati tayyor matn bilan.
-  (function () {
-    var USERNAME = "abdulmajid_sharipov";
-    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-    var TELEGRAM_RE = /^@?[A-Za-z][A-Za-z0-9_]{4,31}$/;
-
-    function normalizePhone(raw) {
-      if (/[^\d\s()+-]/.test(raw)) return null;
-      var digits = raw.replace(/\D/g, "");
-      if (!/^998\d{9}$/.test(digits)) return null;
-      if (raw.indexOf("+") !== -1 && raw.trim().charAt(0) !== "+") return null;
-      return "+" + digits;
-    }
-
-    // Maydon -> xato matni (bo'sh obyekt — hammasi to'g'ri).
-    function validate(v) {
-      var e = {};
-      if (!v.ism) e.ism = "Ismni kiriting";
-      if (!v.tel) e.tel = "Telefon raqamini kiriting";
-      else if (!normalizePhone(v.tel)) e.tel = "Telefon +998 va 9 raqamdan iborat bo'lsin";
-      if (v.email && (v.email.length > 254 || !EMAIL_RE.test(v.email))) e.email = "Email manzil noto'g'ri";
-      if (v.telegram && !TELEGRAM_RE.test(v.telegram)) e.telegram = "Telegram username noto'g'ri (@ bilan, 5–32 belgi: harf, raqam, _)";
-      if (!v.tavsif) e.tavsif = "Xabarni kiriting";
-      else if (v.tavsif.length < 5) e.tavsif = "Xabar kamida 5 belgi bo'lsin";
-      return e;
-    }
-
-    function showErrors(form, errors) {
-      var first = null;
-      form.querySelectorAll("[data-err]").forEach(function (span) {
-        var name = span.dataset.err;
-        var input = form.elements[name];
-        var msg = errors[name] || "";
-        span.textContent = msg;
-        if (input) {
-          if (msg) {
-            input.setAttribute("aria-invalid", "true");
-            if (!span.id) span.id = form.id + "-err-" + name;
-            input.setAttribute("aria-describedby", span.id);
-            if (!first) first = input;
-          } else {
-            input.removeAttribute("aria-invalid");
-            input.removeAttribute("aria-describedby");
-          }
-        }
-      });
-      if (first) first.focus();
-    }
-
-    function fallbackText(v, extra) {
-      return "Assalomu alaykum! Saytingizdan ariza:\n" +
-        "Ism: " + v.ism + "\nTelefon: " + v.tel +
-        (v.email ? "\nEmail: " + v.email : "") +
-        (v.telegram ? "\nTelegram: " + v.telegram : "") +
-        (extra.paket ? "\nXizmat: " + extra.paket : "") +
-        (extra.jami ? "\nJami: " + extra.jami : "") +
-        "\nXabar: " + v.tavsif;
-    }
-
-    function setup(form, getExtra) {
-      var status = form.querySelector(".status");
-      var btn = form.querySelector("button[type=submit]");
-      var spin = btn.querySelector(".spin");
-      var btnText = btn.querySelector(".btn-text");
-      var sent = form.querySelector(".sent");
-      function busy(on) {
-        btn.disabled = on; spin.hidden = !on;
-        btn.setAttribute("aria-busy", String(on));
-        btnText.textContent = on ? "Yuborilmoqda..." : "Ariza yuborish";
-      }
-      form.addEventListener("input", function () { sent.hidden = true; });
-      function say(text, err) { status.textContent = text; status.classList.toggle("err", !!err); }
-
-      form.addEventListener("submit", function (ev) {
-        ev.preventDefault();
-        var d = new FormData(form);
-        var v = {
-          ism: String(d.get("ism") || "").trim(),
-          tel: String(d.get("tel") || "").trim(),
-          email: String(d.get("email") || "").trim(),
-          telegram: String(d.get("telegram") || "").trim(),
-          tavsif: String(d.get("tavsif") || "").trim()
-        };
-        var errors = validate(v);
-        var extra = getExtra(d);
-        if (extra.error) say(extra.error, true); else say("", false);
-        showErrors(form, errors);
-        if (Object.keys(errors).length || extra.error) return;
-
-        var url = (document.querySelector("meta[name=ariza-url]") || {}).content || "";
-
-        function openTelegram(reason) {
-          var text = fallbackText(v, extra);
-          var link = "https://t.me/" + USERNAME + "?text=" + encodeURIComponent(text);
-          if (navigator.clipboard) navigator.clipboard.writeText(text).catch(function () {});
-          status.classList.add("err");
-          status.textContent = reason + " Zaxira: Telegram chati ochilmoqda — xabar tayyor, \"Yuborish\" ni bosing. ";
-          var a = document.createElement("a");
-          a.href = link; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Ochilmasa — shu yerni bosing";
-          status.appendChild(a);
-          setTimeout(function () { window.open(link, "_blank", "noopener"); }, 1500);
-        }
-
-        if (!url) { openTelegram("Ariza serveri hozircha ulanmagan."); return; }
-
-        sent.hidden = true;
-        busy(true);
-        say("", false);
-        fetch(url, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            ism: v.ism, tel: v.tel, email: v.email, telegram: v.telegram, tavsif: v.tavsif,
-            paket: extra.paket || "", jami: extra.jami || "", sayt: String(d.get("sayt") || "")
-          })
-        })
-          .then(function (res) {
-            return res.json().catch(function () { return {}; }).then(function (data) { return { res: res, data: data }; });
-          })
-          .then(function (r) {
-            if (r.res.ok) {
-              form.reset();
-              showErrors(form, {});
-              if (extra.onSent) extra.onSent();
-              say("", false);
-              sent.hidden = false;
-            } else if (r.res.status === 400 && r.data && r.data.field) {
-              // Worker rad etdi (masalan, email domeni MX yozuvisiz) — foydalanuvchi to'g'rilaydi.
-              var er = {}; er[r.data.field] = r.data.error;
-              showErrors(form, er);
-              say("", false);
-            } else if (r.res.status === 429) {
-              openTelegram("Juda ko'p urinish bo'ldi, keyinroq qayta urining.");
-            } else {
-              openTelegram("Arizani yuborib bo'lmadi.");
-            }
-          })
-          .catch(function () { openTelegram("Ariza serveriga ulanib bo'lmadi."); })
-          .finally(function () { busy(false); });
-      });
-    }
-
-    var main = document.getElementById("ariza-form");
-    setup(main, function (d) { return { paket: String(d.get("paket") || "") }; });
-
-    var cf = document.getElementById("calc-form");
-    setup(cf, function () {
-      var s = calc.summary();
-      if (!s.count) return { error: "Kamida bitta xizmatni belgilang." };
-      return { paket: s.names, jami: s.jami, onSent: calc.reset };
-    });
-  })();
-
-  // «So'rang» tugmasi: formani ochib, xabar maydonini tayyor matn bilan to'ldiradi (bo'sh bo'lsa).
-  document.querySelectorAll("[data-ask]").forEach(function (a) {
-    a.addEventListener("click", function () {
-      var ta = document.querySelector("#ariza-form textarea[name=tavsif]");
-      if (ta && !ta.value.trim()) ta.value = a.dataset.ask || "";
-    });
-  });
-</script>
 </body>
 </html>

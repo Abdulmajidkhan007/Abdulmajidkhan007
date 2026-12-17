@@ -17,8 +17,11 @@ kompyuter, kanal matnlari, post qoralamalari) — yopiq **`Abdulmajidkhan007/huj
 - `hujjatlar` repoda: `docs/REJA.md`, `docs/ISH-HISOBOTI.md`, `docs/SESSIYALAR.md`,
   `docs/KANALLAR.md`, `docs/MUQOVA-XATI.md`, `docs/KOMPYUTER.md`, `docs/MIJOZ-*.md`,
   `posts/YYYY-MM-DD-<repo>-<mavzu>.md` (har post alohida fayl)
-- `site/index.html` — xizmatlar sayti (GitHub Pages, `.github/workflows/pages.yml`);
-  `site/keys-atoyo.html` — keys sahifasi. Ariza formasi `ARIZA_URL` ga (`ariza-worker/`,
+- `site/` — xizmatlar sayti nafisoft.uz (GitHub Pages, `.github/workflows/pages.yml`), ko'p sahifali statik HTML:
+  `index.html` (bosh), `xizmatlar/`, `narxlar/` (paketlar + kalkulyator), `loyihalar/`, `savollar/` (FAQPage),
+  `boglanish/` (forma: Demo/Buyurtma/Savol); umumiy `assets/site.css` va `assets/site.js`; header/footer
+  hamma sahifada bir xil (`tests/site.mjs` tekshiradi); `robots.txt`, `sitemap.xml`, `llms.txt` (AI agentlar uchun) — yangi sahifa qo'shilsa yangilanadi.
+  `site/keys-atoyo.html` — keys sahifasi. Ariza formalari (`narxlar/`, `boglanish/`, `ariza-url` meta) `ARIZA_URL` ga (`ariza-worker/`,
   Cloudflare Worker — token GitHub Secrets → `.github/workflows/ariza-worker.yml` → Worker secret) yuboradi; URL bo'sh/xato bo'lsa
   Telegram chatini tayyor matn bilan ochadi
 

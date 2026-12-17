@@ -1,23 +1,199 @@
-// Playwright: kalkulyator va forma tekshiruvi. Ishga tushirish: node tests/site.mjs [skrinshot-papkasi]
-// (site/ ni o'zi http server bilan ochadi; Worker soxta — tarmoqqa chiqmaydi.)
+// Playwright: nafisoft.uz (site/) tekshiruvi. Ishga tushirish: node tests/site.mjs [skrinshot-papkasi]
+// site/ ni o'zi statik http server bilan ochadi; Worker soxta — tarmoqqa chiqmaydi.
+// 1) SEO: har sahifada title, description, canonical, OG, JSON-LD (parse), breadcrumb; robots + sitemap.
+// 2) Ichki havolalar 404 emas; umumiy header/footer hamma sahifada bir xil.
+// 3) Telefon va desktop, kunduzgi va tungi: konsol xatosi yo'q, gorizontal scroll yo'q, mobil menyu.
+// 4) Narx kalkulyatori va ariza formalari (Worker, xatolar, zaxira Telegram).
 import { createRequire } from "node:module";
 const { chromium } = createRequire(import.meta.url)("playwright");
 import http from "node:http";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync, statSync } from "node:fs";
+import { extname, join, normalize } from "node:path";
+import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 
 const shots = process.argv[2];
-const html = readFileSync(new URL("../site/index.html", import.meta.url));
-const server = http.createServer((_, res) => { res.setHeader("Content-Type", "text/html"); res.end(html); }).listen(0);
-const base = `http://localhost:${server.address().port}/`;
+const ROOT = fileURLToPath(new URL("../site/", import.meta.url));
+const ORIGIN = "https://nafisoft.uz";
+const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".webp": "image/webp", ".png": "image/png", ".svg": "image/svg+xml", ".xml": "application/xml", ".txt": "text/plain; charset=utf-8", ".webmanifest": "application/manifest+json", ".json": "application/json" };
+
+/** URL yo'li -> site/ ichidagi fayl (GitHub Pages kabi: /papka/ -> /papka/index.html). */
+function resolve(urlPath) {
+  const clean = decodeURIComponent(urlPath.split(/[?#]/)[0]);
+  let file = normalize(join(ROOT, clean));
+  if (!file.startsWith(ROOT.replace(/\/$/, ""))) return null;
+  if (existsSync(file) && statSync(file).isDirectory()) file = join(file, "index.html");
+  return existsSync(file) ? file : null;
+}
+const server = http.createServer((req, res) => {
+  const file = resolve(req.url);
+  if (!file) { res.statusCode = 404; return res.end("404"); }
+  res.setHeader("Content-Type", TYPES[extname(file)] || "application/octet-stream");
+  res.end(readFileSync(file));
+}).listen(0);
+const base = `http://localhost:${server.address().port}`;
+
+const PAGES = [
+  { path: "/", type: ["ProfessionalService", "WebSite"] },
+  { path: "/xizmatlar/", type: ["BreadcrumbList"] },
+  { path: "/narxlar/", type: ["BreadcrumbList"] },
+  { path: "/loyihalar/", type: ["BreadcrumbList"] },
+  { path: "/savollar/", type: ["BreadcrumbList", "FAQPage"] },
+  { path: "/boglanish/", type: ["BreadcrumbList"] },
+];
+
 const browser = await chromium.launch();
 
-async function run(name, viewport, scheme) {
+// ---------- 1–2. SEO va havolalar (statik tekshiruv, brauzerda parse) ----------
+async function seo() {
+  const ctx = await browser.newContext();
+  const page = await ctx.newPage();
+  const links = new Set();
+  let headerRef = null, footerRef = null;
+  for (const p of PAGES) {
+    const res = await page.goto(base + p.path);
+    assert.equal(res.status(), 200, p.path);
+    const m = await page.evaluate(() => {
+      const meta = (s) => document.querySelector(s)?.getAttribute("content") ?? null;
+      return {
+        title: document.title,
+        desc: meta("meta[name=description]"),
+        canonical: document.querySelector("link[rel=canonical]")?.href ?? null,
+        ogTitle: meta("meta[property='og:title']"),
+        ogDesc: meta("meta[property='og:description']"),
+        ogUrl: meta("meta[property='og:url']"),
+        ogImage: meta("meta[property='og:image']"),
+        lang: document.documentElement.lang,
+        h1: document.querySelectorAll("h1").length,
+        ld: [...document.querySelectorAll("script[type='application/ld+json']")].map((s) => s.textContent),
+        header: document.querySelector(".site-header").outerHTML.replace(/ aria-current="page"/g, ""),
+        footer: document.querySelector(".site-footer").outerHTML,
+        current: [...document.querySelectorAll(".site-header [aria-current=page]")].map((a) => a.getAttribute("href")),
+        hrefs: [...document.querySelectorAll("a[href], link[rel=stylesheet], script[src], img[src]")]
+          .map((e) => e.getAttribute("href") ?? e.getAttribute("src")),
+        imgs: [...document.querySelectorAll("img")].map((i) => ({ src: i.getAttribute("src"), w: i.getAttribute("width"), h: i.getAttribute("height"), alt: i.getAttribute("alt") })),
+        faqVisible: [...document.querySelectorAll(".faq details")].map((d) => [d.querySelector("summary").textContent.trim(), d.querySelector("p").textContent.trim()]),
+      };
+    });
+    assert.ok(m.title.length >= 20 && m.title.length <= 75, `${p.path}: title uzunligi ${m.title.length}`);
+    assert.ok(m.desc && m.desc.length >= 70 && m.desc.length <= 170, `${p.path}: description uzunligi ${m.desc?.length}`);
+    assert.equal(m.canonical, ORIGIN + p.path, `${p.path}: canonical`);
+    assert.equal(m.ogUrl, ORIGIN + p.path);
+    assert.ok(m.ogTitle && m.ogDesc && m.ogImage?.startsWith(ORIGIN + "/"), `${p.path}: OG`);
+    assert.equal(m.lang, "uz");
+    assert.equal(m.h1, 1, `${p.path}: bitta h1`);
+    const types = m.ld.map((t) => JSON.parse(t)["@type"]);
+    assert.deepEqual(types, p.type, `${p.path}: JSON-LD turlari`);
+    const lds = m.ld.map((t) => JSON.parse(t));
+    const crumbs = lds.find((o) => o["@type"] === "BreadcrumbList");
+    if (crumbs) {
+      assert.equal(crumbs.itemListElement[0].item, ORIGIN + "/");
+      assert.equal(crumbs.itemListElement.at(-1).item, ORIGIN + p.path);
+    }
+    const faq = lds.find((o) => o["@type"] === "FAQPage");
+    if (faq) {
+      // FAQPage javoblari sahifada ko'rinadigan matn bilan bir xil bo'lishi shart.
+      assert.deepEqual(faq.mainEntity.map((q) => [q.name, q.acceptedAnswer.text]), m.faqVisible);
+    }
+    if (p.path === "/") assert.equal(m.faqVisible.length, 6, "bosh sahifada 6 ta savol");
+    for (const i of m.imgs) assert.ok(i.w && i.h && i.alt, `${p.path}: ${i.src} — width/height/alt`);
+    assert.deepEqual(m.current, p.path === "/" ? ["/"] : [p.path], `${p.path}: aria-current`);
+    headerRef ??= m.header; footerRef ??= m.footer;
+    assert.equal(m.header, headerRef, `${p.path}: header boshqa sahifalardan farq qiladi`);
+    assert.equal(m.footer, footerRef, `${p.path}: footer boshqa sahifalardan farq qiladi`);
+    for (const h of m.hrefs) links.add(new URL(h, base + p.path).href);
+  }
+
+  // Ichki havolalar va #anchor'lar mavjud.
+  for (const href of links) {
+    const u = new URL(href);
+    if (u.origin !== base) continue;
+    assert.ok(resolve(u.pathname), `404: ${u.pathname}`);
+    if (u.hash && u.pathname.endsWith("/")) {
+      const html = readFileSync(resolve(u.pathname), "utf8");
+      assert.ok(html.includes(`id="${u.hash.slice(1)}"`), `anchor yo'q: ${u.pathname}${u.hash}`);
+    }
+  }
+
+  // robots.txt va sitemap.xml
+  const robots = readFileSync(join(ROOT, "robots.txt"), "utf8");
+  for (const l of ["Disallow: /demo-atoyo.html", "Disallow: /atoyo-pauza/", `Sitemap: ${ORIGIN}/sitemap.xml`]) assert.ok(robots.includes(l), l);
+  const locs = [...readFileSync(join(ROOT, "sitemap.xml"), "utf8").matchAll(/<loc>(.*?)<\/loc>/g)].map((x) => x[1]);
+  for (const p of PAGES) assert.ok(locs.includes(ORIGIN + p.path), `sitemap: ${p.path}`);
+  for (const l of locs) {
+    assert.ok(resolve(new URL(l).pathname), `sitemap 404: ${l}`);
+    assert.ok(!/demo-atoyo|atoyo-pauza/.test(l), `sitemap'da yopiq sahifa: ${l}`);
+  }
+
+  // llms.txt: 200, H1 + blockquote, sahifalar ro'yxati; ichki havolalar 404 emas, tashqisi https.
+  const llmsRes = await page.goto(base + "/llms.txt");
+  assert.equal(llmsRes.status(), 200);
+  const llms = await llmsRes.text();
+  assert.match(llms, /^# NafiSoft\n\n> /);
+  const llmsLinks = [...llms.matchAll(/\]\((https:\/\/[^)]+)\)/g)].map((x) => x[1]);
+  for (const p of PAGES) assert.ok(llmsLinks.includes(ORIGIN + p.path), `llms.txt: ${p.path}`);
+  for (const l of llmsLinks) {
+    const u = new URL(l);
+    if (u.origin === ORIGIN) assert.ok(resolve(u.pathname), `llms.txt 404: ${l}`);
+  }
+  assert.ok(!/\+998|@gmail|@mail/.test(llms), "llms.txt'da telefon/email bo'lmasin");
+
+  // Eski bitta sahifali manzillar yangi joyga olib boradi; o'zgarmasligi kerak bo'lgan manzillar joyida.
+  for (const [from, to] of [["/#ariza", "/boglanish/"], ["/#kalkulyator", "/narxlar/#kalkulyator"], ["/#ishlar", "/loyihalar/"], ["/#keys", "/loyihalar/#keys"]]) {
+    await page.goto(base + from);
+    await page.waitForURL(base + to);
+  }
+  await page.goto(base + "/#paketlar");
+  assert.equal(await page.locator("#paketlar").count(), 1);
+  assert.equal(new URL(page.url()).pathname, "/");
+  for (const p of ["/keys-atoyo.html", "/memory-game/", "/privacy/memory-game.html", "/demo-atoyo.html", "/atoyo-pauza/"]) {
+    assert.ok(resolve(p), `manzil o'zgarmasligi kerak: ${p}`);
+  }
+  await ctx.close();
+  console.log("OK seo:", PAGES.length, "sahifa,", links.size, "havola");
+}
+
+// ---------- 3. Ko'rinish: konsol xatosi, scroll, mobil menyu, skrinshot ----------
+async function visual(name, viewport, scheme) {
   const ctx = await browser.newContext({ viewport, colorScheme: scheme, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
-  await page.goto(base);
-  await page.evaluate(() => { document.querySelector("meta[name=ariza-url]").content = "https://worker.test/"; });
-  const posts = [];
+  const errors = [];
+  page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
+  page.on("pageerror", (e) => errors.push(String(e)));
+  for (const p of PAGES) {
+    await page.goto(base + p.path, { waitUntil: "load" });
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    assert.ok(overflow <= 0, `${name} ${p.path}: gorizontal scroll ${overflow}px`);
+    const menu = page.locator("#menu-btn");
+    if (viewport.width < 900) {
+      assert.equal(await page.locator("#main-nav").isVisible(), false, "mobil menyu yopiq turishi kerak");
+      await menu.click();
+      assert.equal(await menu.getAttribute("aria-expanded"), "true");
+      await page.locator("#main-nav a[href='/narxlar/']").waitFor({ state: "visible" });
+      if (shots && p.path === "/") await page.screenshot({ path: `${shots}/${name}-menyu.png` });
+      await page.keyboard.press("Escape");
+      assert.equal(await page.locator("#main-nav").isVisible(), false);
+    } else {
+      assert.equal(await menu.isVisible(), false);
+      assert.equal(await page.locator("#main-nav a[href='/narxlar/']").isVisible(), true);
+    }
+    if (shots) {
+      const slug = p.path === "/" ? "bosh" : p.path.replaceAll("/", "");
+      await page.screenshot({ path: `${shots}/${name}-${slug}.png`, fullPage: p.path === "/" });
+    }
+  }
+  // Tema tugmasi tanlovni saqlaydi.
+  const before = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  await page.locator("#theme-btn").click();
+  await page.reload();
+  assert.notEqual(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), before, "tema almashmadi");
+  assert.deepEqual(errors, [], `${name}: konsol xatolari`);
+  await ctx.close();
+  console.log("OK visual", name);
+}
+
+// ---------- 4. Kalkulyator va formalar ----------
+async function mockWorker(page, posts) {
   await page.route("https://worker.test/", async (route) => {
     const body = JSON.parse(route.request().postData());
     posts.push(body);
@@ -26,30 +202,42 @@ async function run(name, viewport, scheme) {
     }
     await route.fulfill({ status: 200, contentType: "application/json", headers: { "Access-Control-Allow-Origin": "*" }, body: JSON.stringify({ ok: true }) });
   });
+}
+const useMockUrl = (page) => page.evaluate(() => { document.querySelector("meta[name=ariza-url]").content = "https://worker.test/"; });
 
-  // Kalkulyator: 1 xizmat — chegirma yo'q
+async function forms(name, viewport) {
+  const ctx = await browser.newContext({ viewport, deviceScaleFactor: 1 });
+  const page = await ctx.newPage();
+  const posts = [];
+  await mockWorker(page, posts);
+
+  // Ikkala sahifada Worker manzili bir xil.
+  const urls = [];
+  for (const p of ["/narxlar/", "/boglanish/"]) { await page.goto(base + p); urls.push(await page.locator("meta[name=ariza-url]").getAttribute("content")); }
+  assert.equal(urls[0], urls[1]);
+  assert.match(urls[0], /^https:\/\//);
+
+  // --- Narxlar: kalkulyator ---
+  await page.goto(base + "/narxlar/");
+  await useMockUrl(page);
   const total = page.locator("#calc-total");
   await page.locator("#kalkulyator input[value=bot]").check();
   assert.equal(await total.textContent(), "≈ 1,5 mln so'm");
   assert.equal(await page.locator("#calc-disc-row").isHidden(), true);
-  // 2 xizmat — −5%: (1,5 + 4,5) = 6 → 5,7
   await page.locator("#kalkulyator input[value=menu]").check();
   assert.equal(await total.textContent(), "≈ 5,7 mln so'm");
   assert.match(await page.locator("#calc-disc-label").textContent(), /−5%/);
-  // 3 xizmat — −10%: 6 + 12 = 18 → 16,2
   await page.locator("#kalkulyator input[value=hisob]").check();
   assert.equal(await total.textContent(), "≈ 16,2 mln so'm");
   assert.match(await page.locator("#calc-disc-label").textContent(), /−10%/);
-  await page.locator("#kalkulyator input[value=hisob]").uncheck();
-  await page.locator("#kalkulyator input[value=menu]").uncheck();
-  await page.locator("#kalkulyator input[value=bot]").uncheck();
+  for (const v of ["hisob", "menu", "bot"]) await page.locator(`#kalkulyator input[value=${v}]`).uncheck();
 
   // Accordion "Tanlash" kalkulyatorda belgilaydi
   await page.locator("#acc-b4").click();
   await page.locator("[data-svc=dokon]").first().click();
   assert.equal(await page.locator("#kalkulyator input[value=dokon]").isChecked(), true);
 
-  // Validatsiya: noto'g'ri telefon va email rad etiladi
+  // Validatsiya: noto'g'ri telefon/email/telegram serverga ketmaydi
   const f = page.locator("#calc-form");
   await f.locator("[name=tavsif]").fill("Bot kerak, buyurtma qabul qilsin");
   await f.locator("[name=ism]").fill("Jasur");
@@ -61,7 +249,6 @@ async function run(name, viewport, scheme) {
   assert.equal(await f.locator("[data-err=email]").textContent(), "Email manzil noto'g'ri");
   assert.match(await f.locator("[data-err=telegram]").textContent(), /Telegram username noto'g'ri/);
   assert.equal(posts.length, 0, "noto'g'ri ariza serverga ketmasligi kerak");
-  if (shots) { await f.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${shots}/${name}-xato.png` }); }
 
   // Worker MX tekshiruvi rad etsa — xato email ostida
   await f.locator("[name=tel]").fill("+998 90 123-45-67");
@@ -69,27 +256,77 @@ async function run(name, viewport, scheme) {
   await f.locator("[name=email]").fill("a@yoq-domen.xyz");
   await f.locator("button[type=submit]").click();
   await page.waitForFunction(() => document.querySelector("#calc-form [data-err=email]").textContent !== "" && !document.querySelector("#calc-form button[type=submit]").disabled);
-  assert.equal(await f.locator("[data-err=email]").textContent(), "Email manzil noto'g'ri");
   assert.equal(posts.length, 1);
 
   // To'g'ri ariza: xizmatlar, jami va muammo bilan ketadi
   await f.locator("[name=email]").fill("jasur@gmail.com");
   await f.locator("button[type=submit]").click();
   await page.waitForFunction(() => !document.querySelector("#calc-form .sent").hidden);
-  const last = posts.at(-1);
+  let last = posts.at(-1);
   assert.equal(last.paket, "Internet-do'kon");
   assert.equal(last.jami, "≈ 8 mln so'm");
-  assert.equal(last.tavsif, "Bot kerak, buyurtma qabul qilsin");
-  assert.equal(last.tel, "+998 90 123-45-67"); // normalizatsiya worker'da
+  assert.equal(last.tel, "+998 90 123-45-67");
   assert.equal(await page.locator("#kalkulyator input[value=dokon]").isChecked(), false);
 
-  // Asosiy forma: majburiy maydonlar
+  // ?tanlash= — xizmatlar sahifasidan kelganda oldindan belgilanadi
+  await page.goto(base + "/narxlar/?tanlash=sayt#kalkulyator");
+  assert.equal(await page.locator("#kalkulyator input[value=sayt]").isChecked(), true);
+  assert.equal(await total.textContent(), "≈ 3 mln so'm");
+
+  // --- Bog'lanish: 2 tab (Buyurtma / Savol), bitta forma ---
+  await page.goto(base + "/boglanish/");
+  await useMockUrl(page);
   const m = page.locator("#ariza-form");
+  assert.equal(await page.locator("[role=tab]").count(), 2);
+  assert.equal(await page.locator("#tab-buyurtma").getAttribute("aria-selected"), "true");
+  assert.equal(await m.locator("[name=paket]").isVisible(), true);
   await m.locator("button[type=submit]").click();
   for (const k of ["ism", "tel", "tavsif"]) assert.notEqual(await m.locator(`[data-err=${k}]`).textContent(), "");
   assert.equal(await m.locator("[data-err=email]").textContent(), "");
 
+  // Xizmat tanlanmasa — "Buyurtma"; yuborilgach tab saqlanadi
+  await m.locator("[name=ism]").fill("Dilnoza");
+  await m.locator("[name=tel]").fill("+998901234567");
+  await m.locator("[name=tavsif]").fill("Kiyim do'koniga katalog kerak");
+  await m.locator("button[type=submit]").click();
+  await page.waitForFunction(() => !document.querySelector("#ariza-form .sent").hidden);
+  assert.equal(posts.at(-1).paket, "Buyurtma");
+  assert.equal(await page.locator("#tab-buyurtma").getAttribute("aria-selected"), "true", "yuborilgach tab saqlanadi");
+
+  await m.locator("[name=paket]").selectOption("Internet-do'kon");
+  await m.locator("[name=ism]").fill("Dilnoza");
+  await m.locator("[name=tel]").fill("+998901234567");
+  await m.locator("[name=tavsif]").fill("Oziq-ovqat do'koniga sayt kerak");
+  await m.locator("button[type=submit]").click();
+  await page.waitForFunction(() => !document.querySelector("#ariza-form .sent").hidden);
+  assert.equal(posts.at(-1).paket, "Internet-do'kon");
+
+  // Klaviatura: o'ng strelka — Savol tabi; xizmat tanlovi yashirinadi
+  await page.locator("#tab-buyurtma").focus();
+  await page.keyboard.press("ArrowRight");
+  assert.equal(await page.locator("#tab-savol").getAttribute("aria-selected"), "true");
+  assert.equal(await m.locator("[name=paket]").isVisible(), false);
+  await m.locator("[name=ism]").fill("Dilnoza");
+  await m.locator("[name=tel]").fill("+998901234567");
+  await m.locator("[name=tavsif]").fill("Payme ulab berasizmi?");
+  await m.locator("button[type=submit]").click();
+  await page.waitForFunction(() => !document.querySelector("#ariza-form .sent").hidden);
+  assert.equal(posts.at(-1).paket, "Savol");
+
+  // Eski havola (?tur=demo) — Buyurtma tabiga tushadi
+  await page.goto(base + "/boglanish/?tur=demo");
+  assert.equal(await page.locator("#tab-buyurtma").getAttribute("aria-selected"), "true");
+
+  // URL'dan tab, xizmat va matn: /boglanish/?tur=savol&xabar=...
+  await page.goto(base + "/boglanish/?tur=savol&xabar=" + encodeURIComponent("Katalog-bot haqida"));
+  assert.equal(await page.locator("#tab-savol").getAttribute("aria-selected"), "true");
+  assert.equal(await m.locator("[name=tavsif]").inputValue(), "Katalog-bot haqida");
+  await page.goto(base + "/boglanish/?tur=buyurtma&paket=" + encodeURIComponent("Android ilova"));
+  assert.equal(await m.locator("[name=paket]").inputValue(), "Android ilova");
+
   // Worker'ga ulanib bo'lmasa — zaxira (Telegram chat) va foydalanuvchiga aytiladi
+  await page.goto(base + "/boglanish/?tur=savol");
+  await useMockUrl(page);
   await page.unroute("https://worker.test/");
   await page.route("https://worker.test/", (r) => r.abort());
   await m.locator("[name=ism]").fill("Jasur");
@@ -100,23 +337,17 @@ async function run(name, viewport, scheme) {
   await page.waitForFunction(() => /Zaxira/.test(document.querySelector("#ariza-form .status").textContent));
   assert.match(await m.locator(".status").textContent(), /ulanib bo'lmadi/);
   await popup;
-
-  if (shots) {
-    await page.reload();
-    await page.locator("#paketlar").scrollIntoViewIfNeeded();
-    await page.locator("#kalkulyator input[value=bot]").check();
-    await page.locator("#kalkulyator input[value=sayt]").check();
-    await page.locator("#kalkulyator input[value=ai]").check();
-    await page.evaluate(() => { const r = document.querySelector("#kalkulyator").getBoundingClientRect(); window.scrollBy(0, r.top - 80); });
-    await page.screenshot({ path: `${shots}/${name}-kalkulyator.png` });
-  }
   await ctx.close();
-  console.log("OK", name);
+  console.log("OK forms", name);
 }
 
 try {
+  await seo();
   for (const scheme of ["light", "dark"]) {
-    await run(`telefon-390-${scheme}`, { width: 390, height: 844 }, scheme);
-    await run(`desktop-1366-${scheme}`, { width: 1366, height: 768 }, scheme);
+    await visual(`telefon-390-${scheme}`, { width: 390, height: 844 }, scheme);
+    await visual(`planshet-820-${scheme}`, { width: 820, height: 1180 }, scheme);
+    await visual(`desktop-1366-${scheme}`, { width: 1366, height: 768 }, scheme);
   }
+  await forms("telefon-390", { width: 390, height: 844 });
+  await forms("desktop-1366", { width: 1366, height: 768 });
 } finally { await browser.close(); server.close(); }

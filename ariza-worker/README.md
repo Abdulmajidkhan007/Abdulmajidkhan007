@@ -22,7 +22,7 @@ Har xabar sarlavhasi qayerdan kelganini ko'rsatadi: `📥 Yangi ariza — <sayt 
 3. **GitHub:** repo → Settings → Secrets and variables → Actions → New repository secret:
    `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
 4. Actions → **Ariza worker (Cloudflare)** → Run workflow. Log oxirida manzil chiqadi:
-   `https://ariza-worker.<nom>.workers.dev` — uni `site/index.html` dagi `ARIZA_URL` ga yozing.
+   `https://ariza-worker.<nom>.workers.dev` — uni `site/narxlar/index.html` va `site/boglanish/index.html` dagi `ariza-url` meta tegiga yozing.
 
 Token yangilansa — secret'ni almashtirib, workflow'ni qayta ishga tushirish kifoya.
 
@@ -43,7 +43,7 @@ Token yangilansa — secret'ni almashtirib, workflow'ni qayta ishga tushirish ki
    ```
 
    Oxirida manzil chiqadi: `https://ariza-worker.<nom>.workers.dev`
-5. Shu manzilni `site/index.html` dagi `ARIZA_URL` ga yozing (yoki menga yuboring).
+5. Shu manzilni `site/narxlar/index.html` va `site/boglanish/index.html` dagi `ariza-url` meta tegiga yozing (yoki menga yuboring).
 
 ## Ariza holati tugmalari (ixtiyoriy)
 
