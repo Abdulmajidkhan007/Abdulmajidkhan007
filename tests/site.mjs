@@ -260,30 +260,26 @@ async function forms(name, viewport) {
   assert.equal(await page.locator("#kalkulyator input[value=sayt]").isChecked(), true);
   assert.equal(await total.textContent(), "≈ 3 mln so'm");
 
-  // --- Bog'lanish: 3 tab, bitta forma ---
+  // --- Bog'lanish: 2 tab (Buyurtma / Savol), bitta forma ---
   await page.goto(base + "/boglanish/");
   await useMockUrl(page);
   const m = page.locator("#ariza-form");
-  assert.equal(await page.locator("#tab-demo").getAttribute("aria-selected"), "true");
-  assert.equal(await m.locator("[name=paket]").isVisible(), false, "Demo tabda xizmat tanlovi yo'q");
+  assert.equal(await page.locator("[role=tab]").count(), 2);
+  assert.equal(await page.locator("#tab-buyurtma").getAttribute("aria-selected"), "true");
+  assert.equal(await m.locator("[name=paket]").isVisible(), true);
   await m.locator("button[type=submit]").click();
   for (const k of ["ism", "tel", "tavsif"]) assert.notEqual(await m.locator(`[data-err=${k}]`).textContent(), "");
   assert.equal(await m.locator("[data-err=email]").textContent(), "");
 
+  // Xizmat tanlanmasa — "Buyurtma"; yuborilgach tab saqlanadi
   await m.locator("[name=ism]").fill("Dilnoza");
   await m.locator("[name=tel]").fill("+998901234567");
-  await m.locator("[name=tavsif]").fill("Kiyim do'koni, demo ko'rmoqchiman");
+  await m.locator("[name=tavsif]").fill("Kiyim do'koniga katalog kerak");
   await m.locator("button[type=submit]").click();
   await page.waitForFunction(() => !document.querySelector("#ariza-form .sent").hidden);
-  last = posts.at(-1);
-  assert.equal(last.paket, "Bepul demo");
-  assert.equal(await page.locator("#tab-demo").getAttribute("aria-selected"), "true", "yuborilgach tab saqlanadi");
+  assert.equal(posts.at(-1).paket, "Buyurtma");
+  assert.equal(await page.locator("#tab-buyurtma").getAttribute("aria-selected"), "true", "yuborilgach tab saqlanadi");
 
-  // Klaviatura: o'ng strelka — keyingi tab
-  await page.locator("#tab-demo").focus();
-  await page.keyboard.press("ArrowRight");
-  assert.equal(await page.locator("#tab-buyurtma").getAttribute("aria-selected"), "true");
-  assert.equal(await m.locator("[name=paket]").isVisible(), true);
   await m.locator("[name=paket]").selectOption("Internet-do'kon");
   await m.locator("[name=ism]").fill("Dilnoza");
   await m.locator("[name=tel]").fill("+998901234567");
@@ -291,6 +287,22 @@ async function forms(name, viewport) {
   await m.locator("button[type=submit]").click();
   await page.waitForFunction(() => !document.querySelector("#ariza-form .sent").hidden);
   assert.equal(posts.at(-1).paket, "Internet-do'kon");
+
+  // Klaviatura: o'ng strelka — Savol tabi; xizmat tanlovi yashirinadi
+  await page.locator("#tab-buyurtma").focus();
+  await page.keyboard.press("ArrowRight");
+  assert.equal(await page.locator("#tab-savol").getAttribute("aria-selected"), "true");
+  assert.equal(await m.locator("[name=paket]").isVisible(), false);
+  await m.locator("[name=ism]").fill("Dilnoza");
+  await m.locator("[name=tel]").fill("+998901234567");
+  await m.locator("[name=tavsif]").fill("Payme ulab berasizmi?");
+  await m.locator("button[type=submit]").click();
+  await page.waitForFunction(() => !document.querySelector("#ariza-form .sent").hidden);
+  assert.equal(posts.at(-1).paket, "Savol");
+
+  // Eski havola (?tur=demo) — Buyurtma tabiga tushadi
+  await page.goto(base + "/boglanish/?tur=demo");
+  assert.equal(await page.locator("#tab-buyurtma").getAttribute("aria-selected"), "true");
 
   // URL'dan tab, xizmat va matn: /boglanish/?tur=savol&xabar=...
   await page.goto(base + "/boglanish/?tur=savol&xabar=" + encodeURIComponent("Katalog-bot haqida"));

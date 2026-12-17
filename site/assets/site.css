@@ -441,7 +441,7 @@ input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: var(--
 /* Bog'lanish: tablar */
 .contact-grid { display: grid; gap: 24px; align-items: start; }
 @media (min-width: 960px) { .contact-grid { grid-template-columns: minmax(0, 1fr) 340px; } }
-.tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 12px; background: var(--bg-soft); border: 1px solid var(--line); margin-bottom: 20px; }
+.tabs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; padding: 4px; border-radius: 12px; background: var(--bg-soft); border: 1px solid var(--line); margin-bottom: 20px; }
 .tab {
   font: inherit; font-weight: 600; padding: 10px 8px; min-height: 44px; border-radius: 9px; border: 0; cursor: pointer;
   background: transparent; color: var(--muted);

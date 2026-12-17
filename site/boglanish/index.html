@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bog'lanish: bepul demo, buyurtma yoki savol — Telegram bot va sayt</title>
-<meta name="description" content="Bepul demo so'rang, buyurtma bering yoki savol yuboring: ariza to'g'ridan-to'g'ri Telegram'ga keladi. Do'kon uchun buyurtma sayti va Telegram bot.">
+<title>Bog'lanish: buyurtma yoki savol — Telegram bot va do'kon sayti</title>
+<meta name="description" content="Buyurtma bering yoki savol yuboring: ariza to'g'ridan-to'g'ri Telegram'ga keladi. Do'kon uchun buyurtma sayti, Telegram bot va admin panel.">
 <link rel="canonical" href="https://nafisoft.uz/boglanish/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uz_UZ">
 <meta property="og:site_name" content="nafisoft.uz">
 <meta property="og:url" content="https://nafisoft.uz/boglanish/">
-<meta property="og:title" content="Bog'lanish: bepul demo, buyurtma yoki savol — Telegram bot va sayt">
-<meta property="og:description" content="Bepul demo so'rang, buyurtma bering yoki savol yuboring: ariza to'g'ridan-to'g'ri Telegram'ga keladi. Do'kon uchun buyurtma sayti va Telegram bot.">
-<meta property="og:image" content="https://nafisoft.uz/img/atoyo-demo.webp">
+<meta property="og:title" content="Bog'lanish: buyurtma yoki savol — Telegram bot va do'kon sayti">
+<meta property="og:description" content="Buyurtma bering yoki savol yuboring: ariza to'g'ridan-to'g'ri Telegram'ga keladi. Do'kon uchun buyurtma sayti, Telegram bot va admin panel.">
+<meta property="og:image" content="https://nafisoft.uz/img/atoyo-bosh.webp">
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="450">
 <meta name="twitter:card" content="summary_large_image">
@@ -64,7 +64,7 @@
         <li><a href="/narxlar/">Narxlar</a></li>
         <li><a href="/loyihalar/">Loyihalar</a></li>
         <li><a href="/savollar/">Savollar</a></li>
-        <li class="nav-cta"><a href="/boglanish/" aria-current="page">Bog'lanish</a></li>
+        <li class="nav-cta"><a href="/boglanish/" aria-current="page">Ariza qoldirish</a></li>
       </ul>
     </nav>
     <div class="head-tools">
@@ -86,22 +86,20 @@
       <li><a href="/">Bosh sahifa</a></li>
       <li><span aria-current="page">Bog'lanish</span></li>
     </ol></nav>
-    <h1>Bog'lanish: bepul demo, buyurtma yoki savol</h1>
+    <h1>Bog'lanish: buyurtma yoki savol</h1>
     <p>Formani to'ldiring — ariza to'g'ridan-to'g'ri menga keladi. Telegram'da yozish ham mumkin.</p>
   </div>
   <section id="ariza" style="padding-top:24px">
     <div class="wrap contact-grid">
       <div class="card">
         <div class="tabs" role="tablist" aria-label="Ariza turi">
-          <button class="tab" type="button" role="tab" id="tab-demo" data-tab="demo" aria-selected="true" aria-controls="ariza-form">Demo</button>
-          <button class="tab" type="button" role="tab" id="tab-buyurtma" data-tab="buyurtma" aria-selected="false" aria-controls="ariza-form" tabindex="-1">Buyurtma</button>
+          <button class="tab" type="button" role="tab" id="tab-buyurtma" data-tab="buyurtma" aria-selected="true" aria-controls="ariza-form">Buyurtma</button>
           <button class="tab" type="button" role="tab" id="tab-savol" data-tab="savol" aria-selected="false" aria-controls="ariza-form" tabindex="-1">Savol</button>
         </div>
         <form id="ariza-form" class="ariza-form" role="tabpanel" aria-label="Ariza formasi" novalidate>
-          <p class="tab-intro" data-intro="demo">Ishlab turgan demoni ko'rsataman va do'koningizga qanday bo'lishini aytaman.</p>
-          <p class="tab-intro" data-intro="buyurtma" hidden>Nima kerakligini yozing — Vazifangizni ko'rib chiqib, 1 kun ichida aniq narx va muddatni aytaman.</p>
+          <p class="tab-intro" data-intro="buyurtma">Nima kerakligini yozing. Vazifangizni ko'rib chiqib, 1 kun ichida aniq narx va muddatni aytaman.</p>
           <p class="tab-intro" data-intro="savol" hidden>Savolingizni yozing — javob beraman.</p>
-          <input type="hidden" name="tur" value="demo">
+          <input type="hidden" name="tur" value="buyurtma">
           <div class="row-2">
             <label><span>Ismingiz<span class="req" aria-hidden="true">*</span></span>
               <input name="ism" autocomplete="name" required maxlength="60" placeholder="Masalan: Jasur">
@@ -122,7 +120,7 @@
               <span class="fld-err" data-err="telegram"></span>
             </label>
           </div>
-          <label data-only="buyurtma" hidden><span>Qaysi xizmat? <small>(ixtiyoriy)</small></span>
+          <label data-only="buyurtma"><span>Qaysi xizmat? <small>(ixtiyoriy)</small></span>
             <select name="paket" id="paket">
               <option value="">Tanlang</option>
               <option>Oddiy Telegram bot</option>
@@ -135,8 +133,8 @@
               <option>Bilmayman, maslahat kerak</option>
             </select>
           </label>
-          <label><span><span data-tavsif-label>Biznesingiz haqida qisqacha</span><span class="req" aria-hidden="true">*</span></span>
-            <textarea name="tavsif" maxlength="800" required placeholder="Masalan: kiyim do'koni, buyurtmalar hozir Telegram'da qo'lda yoziladi"></textarea>
+          <label><span><span data-tavsif-label>Nima kerak?</span><span class="req" aria-hidden="true">*</span></span>
+            <textarea name="tavsif" maxlength="800" required placeholder="Masalan: oziq-ovqat do'konimga katalog va buyurtma sayti kerak"></textarea>
             <span class="fld-err" data-err="tavsif"></span>
           </label>
           <input class="hp" name="sayt" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -157,7 +155,7 @@
         <ol class="steps" style="grid-template-columns:1fr">
           <li><b>Ariza menga keladi</b><span>Telegram orqali darhol</span></li>
           <li><b>Bog'lanaman</b><span>Telefon yoki Telegram orqali</span></li>
-          <li><b>Demo yoki taklif</b><span>Narx va muddat — yozma</span></li>
+          <li><b>Aniq taklif</b><span>Narx va muddat — yozma</span></li>
         </ol>
       </aside>
     </div>

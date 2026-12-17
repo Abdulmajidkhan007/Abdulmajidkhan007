@@ -158,14 +158,14 @@
     };
   })();
 
-  // Bog'lanish: bitta forma, 3 tab (Demo / Buyurtma / Savol). ?tur=demo|buyurtma|savol&xabar=...
+  // Bog'lanish: bitta forma, 2 tab (Buyurtma / Savol). ?tur=buyurtma|savol&paket=...&xabar=...
+  // Noma'lum yoki eski ?tur= qiymati — Buyurtma tabi.
   var contactTabs = (function () {
     var form = $("#ariza-form");
     var tabs = $$("[role=tab]", form ? form.parentNode : document);
     if (!form || !tabs.length) return null;
     var tur = form.elements.tur;
     var TEXT = {
-      demo: { label: "Biznesingiz haqida qisqacha", ph: "Masalan: kiyim do'koni, 200 ga yaqin mahsulot, buyurtmalar hozir Telegram'da qo'lda yoziladi", btn: "Demo so'rash" },
       buyurtma: { label: "Nima kerak?", ph: "Masalan: oziq-ovqat do'konimga katalog va buyurtma sayti kerak", btn: "Ariza yuborish" },
       savol: { label: "Savolingiz", ph: "Masalan: tayyor saytimga Telegram bot ulasa bo'ladimi?", btn: "Savol yuborish" }
     };
@@ -174,7 +174,7 @@
     var btnText = $("button[type=submit] .btn-text", form);
 
     function select(name, focus) {
-      if (!TEXT[name]) name = "demo";
+      if (!TEXT[name]) name = "buyurtma";
       tabs.forEach(function (t) {
         var on = t.dataset.tab === name;
         t.setAttribute("aria-selected", String(on));
@@ -199,16 +199,15 @@
       });
     });
     var q = new URLSearchParams(location.search);
-    select(q.get("tur") || "demo", false);
+    select(q.get("tur") || "buyurtma", false);
     var xabar = q.get("xabar");
     if (xabar && !ta.value.trim()) ta.value = xabar.slice(0, 800);
     var paket = q.get("paket");
     if (paket && form.elements.paket) form.elements.paket.value = paket;
     return {
       extra: function (d) {
-        var t = tur.value;
-        if (t === "buyurtma") return { paket: String(d.get("paket") || "") || "Buyurtma" };
-        return { paket: t === "savol" ? "Savol" : "Bepul demo" };
+        if (tur.value === "savol") return { paket: "Savol" };
+        return { paket: String(d.get("paket") || "") || "Buyurtma" };
       },
       current: function () { return tur.value; },
       reselect: function () { select(tur.value, false); }
