@@ -112,7 +112,7 @@ egasi loyihani ishga tushirib yig'gan demo (238 sahifa, kompyuter va telefon ko'
 - Sozlamalar: TV ekran, 3D rejim, AI limitlari, email, Android yangilanishi, sahifa matnlari
 
 **Hali yo'q edi:**
-- Onlayn to'lov (Payme, Click)
+- Jonli onlayn to'lov: Payme/Click integratsiyasi kodda tayyor, merchant kaliti ulanmagan — jonli to'lov ishlamagan (egasi ma'lumoti)
 
 ## Bog'liq loyihalar
 
@@ -150,4 +150,4 @@ kelishuv bilan.
 **Saboq:** xarajat kelishuvi ishdan oldin yozma bo'lishi kerak; Firebase'da
 budjet ogohlantirishi (budget alert) boshidan qo'yilishi shart.
 
-*Oxirgi yangilanish: 2026-12-10 (demo bo'yicha funksiyalar ro'yxati)*
+*Oxirgi yangilanish: 2026-12-17 (Payme/Click holati — egasi ma'lumoti)*

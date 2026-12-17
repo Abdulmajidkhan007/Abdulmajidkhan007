@@ -45,7 +45,7 @@ Qo'shimcha: optom mijozlar alohida narxni ko'radi (tannarx va optom narx oddiy
 mijozga hech qachon chiqmaydi), kartaga o'tkazma + chek yuklash, promokodlar, yetkazib berish hududlari va o'rnatib
 berish xizmati, blog, Telegram stikerlari (AI bilan yasash ham).
 
-**Hali yo'q (rostini):** onlayn to'lov (Payme, Click) ulanish jarayonida;
+**Hali yo'q (rostini):** jonli onlayn to'lov — Payme/Click integratsiyasi kodda tayyor, merchant kaliti ulanmagan — jonli to'lov ishlamagan (egasi ma'lumoti);
 katalog hozir to'ldirilmoqda — hamma mahsulot hali kiritilmagan; ilova Play
 Market'da emas, to'g'ridan-to'g'ri tarqatiladi.
 
@@ -74,4 +74,4 @@ sizning biznesingiz uchun ham qilinadi. Yozing: [@abdulmajid_sharipov](https://t
 
 *Manba: atoyo-e-commerce README va `docs/LOYIHA-HAQIDA.md` (2026-10-21), shu repodagi
 `docs/atoyo-e-commerce.md`, egasi loyihani ishga tushirib yig'gan demo (238 sahifa).
-Oxirgi yangilanish: 2026-12-10*
+Oxirgi yangilanish: 2026-12-17*

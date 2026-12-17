@@ -15,7 +15,7 @@ import assert from "node:assert/strict";
 const shots = process.argv[2];
 const ROOT = fileURLToPath(new URL("../site/", import.meta.url));
 const ORIGIN = "https://nafisoft.uz";
-const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".webp": "image/webp", ".png": "image/png", ".svg": "image/svg+xml", ".xml": "application/xml", ".txt": "text/plain", ".webmanifest": "application/manifest+json", ".json": "application/json" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".webp": "image/webp", ".png": "image/png", ".svg": "image/svg+xml", ".xml": "application/xml", ".txt": "text/plain; charset=utf-8", ".webmanifest": "application/manifest+json", ".json": "application/json" };
 
 /** URL yo'li -> site/ ichidagi fayl (GitHub Pages kabi: /papka/ -> /papka/index.html). */
 function resolve(urlPath) {
@@ -124,6 +124,19 @@ async function seo() {
     assert.ok(resolve(new URL(l).pathname), `sitemap 404: ${l}`);
     assert.ok(!/demo-atoyo|atoyo-pauza/.test(l), `sitemap'da yopiq sahifa: ${l}`);
   }
+
+  // llms.txt: 200, H1 + blockquote, sahifalar ro'yxati; ichki havolalar 404 emas, tashqisi https.
+  const llmsRes = await page.goto(base + "/llms.txt");
+  assert.equal(llmsRes.status(), 200);
+  const llms = await llmsRes.text();
+  assert.match(llms, /^# NafiSoft\n\n> /);
+  const llmsLinks = [...llms.matchAll(/\]\((https:\/\/[^)]+)\)/g)].map((x) => x[1]);
+  for (const p of PAGES) assert.ok(llmsLinks.includes(ORIGIN + p.path), `llms.txt: ${p.path}`);
+  for (const l of llmsLinks) {
+    const u = new URL(l);
+    if (u.origin === ORIGIN) assert.ok(resolve(u.pathname), `llms.txt 404: ${l}`);
+  }
+  assert.ok(!/\+998|@gmail|@mail/.test(llms), "llms.txt'da telefon/email bo'lmasin");
 
   // Eski bitta sahifali manzillar yangi joyga olib boradi; o'zgarmasligi kerak bo'lgan manzillar joyida.
   for (const [from, to] of [["/#ariza", "/boglanish/"], ["/#kalkulyator", "/narxlar/#kalkulyator"], ["/#ishlar", "/loyihalar/"], ["/#keys", "/loyihalar/#keys"]]) {
