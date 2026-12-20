@@ -28,6 +28,7 @@
 | **Memory Game** | Memory game: web (PWA) and Android on one shared game engine; leaderboard, 3 languages | React 19 · React Native · Fastify · PostgreSQL | [live](https://nafisoft.uz/memory-game/) · private |
 | **telegram-bots** | 16 Telegram bots in one monorepo, started with one command; currently stopped | Node · Python · TypeScript · Gemini API | [code](https://github.com/Abdulmajidkhan007/telegram-bots) |
 | **uzbek-tg** | Third-party Telegram client for Android (prototype) | React Native (bare CLI) · TDLib · TypeScript | [code](https://github.com/Abdulmajidkhan007/uzbek-tg) |
+| **Katalog-bot** | Telegram catalog bot for shops: admin posts a product (photo + text) to a group, customers order with one tap, operators confirm and deliver; used for Atoyo; currently stopped | TypeScript · grammY · Zod | private |
 
 <p>
   <img src="https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/raw/main/case-studies/img/gashtak-landing.png" height="220" alt="Gashtak landing">
