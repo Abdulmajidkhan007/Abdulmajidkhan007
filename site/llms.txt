@@ -7,7 +7,7 @@
 - [Bosh sahifa](https://nafisoft.uz/): do'kon uchun buyurtma sayti va Telegram bot — muammo, xizmatlar, buyurtma/katalog/admin panel, 4 qadam, qisqa narxlar, savollar
 - [Xizmatlar](https://nafisoft.uz/xizmatlar/): Telegram bot, bot + ichki menyu, bir sahifali sayt, internet-do'kon, Android ilova, savdo va ombor hisobi — nima qilinadi, kimga mos, muddat, narx
 - [Narxlar](https://nafisoft.uz/narxlar/): paketlar narxi va muddati, narx kalkulyatori (2 xizmat −5%, 3+ −10%), taqqoslash jadvali, to'lov shartlari (50% oldindan, 50% topshirganda)
-- [Loyihalar](https://nafisoft.uz/loyihalar/): ishlab turgan loyihalar va ochiq Telegram botlar, har birining holati rost yozilgan
+- [Loyihalar](https://nafisoft.uz/loyihalar/): ishlab turgan loyihalar, har birining holati rost yozilgan
 - [Savollar](https://nafisoft.uz/savollar/): narx, muddat, to'lov, server, Payme/Click, buyurtma qayerga kelishi haqida savol-javoblar
 - [Bog'lanish](https://nafisoft.uz/boglanish/): ariza formasi (Buyurtma yoki Savol), ariza to'g'ridan-to'g'ri Telegram'ga keladi
 
