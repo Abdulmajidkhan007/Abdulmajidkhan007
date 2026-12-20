@@ -16,5 +16,5 @@
 - [Atoyo Santexnika — keys](https://nafisoft.uz/keys-atoyo.html): Qo'qondagi santexnika do'koni uchun sayt, Telegram bot, kanal, Android ilova va admin panel; 2026-10-26 da to'xtatilgan
 - [Organick](https://organick-e1c5a.web.app): oziq-ovqat do'koni — uch tilli katalog, savat, buyurtma, admin panel; buyurtma Telegram'ga tushadi
 - [KidsWear](https://kids-wear-007.web.app): bolalar kiyimi do'koni — veb sayt va Android ilova; qurilmoqda, to'lov sinov rejimida
-- [Memory Game](https://nafisoft.uz/memory-game/): xotira o'yini — veb (PWA) va Android, reyting jadvali, 3 til
+- [Memory Game](https://memory.nafisoft.uz/): xotira o'yini — veb (PWA) va Android, reyting jadvali, 3 til
 - [Portfolio 3D](https://abdulmajid.uz): muallifning portfoliosi, 3D sahna bilan

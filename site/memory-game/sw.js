@@ -1,1 +1,11 @@
-if(!self.define){let e,i={};const n=(n,r)=>(n=new URL(n+".js",r).href,i[n]||new Promise(i=>{if("document"in self){const e=document.createElement("script");e.src=n,e.onload=i,document.head.appendChild(e)}else e=n,importScripts(n),i()}).then(()=>{let e=i[n];if(!e)throw new Error(`Module ${n} didn’t register its module`);return e}));self.define=(r,s)=>{const c=e||("document"in self?document.currentScript.src:"")||location.href;if(i[c])return;let a={};const d=e=>n(e,c),o={module:{uri:c},exports:a,require:d};i[c]=Promise.all(r.map(e=>o[e]||d(e))).then(e=>(s(...e),a))}}define(["./workbox-9c191d2f"],function(e){"use strict";self.skipWaiting(),e.clientsClaim(),e.precacheAndRoute([{url:"registerSW.js",revision:"35bae4a2674ac37629af5c55336b9b95"},{url:"pwa-maskable-512.png",revision:"266d0a597d10333bd1ec64610cc0b534"},{url:"pwa-512.png",revision:"ca00921dc16abec8bd71374183a06770"},{url:"pwa-192.png",revision:"df9c188b7eb1d60e4d28397c6441f300"},{url:"preview.png",revision:"bc17f53fe39d8ca190d381f29214762a"},{url:"index.html",revision:"c05ee631b2e1d8a04990cf6f3dccfe58"},{url:"favicon.svg",revision:"7e840862161341271697daa99a40d76b"},{url:"apple-touch-icon.png",revision:"151a2e556c4705f16414a5d9c854ce36"},{url:"assets/index-CA8ns4Mx.js",revision:null},{url:"assets/index-Bqh69z2b.css",revision:null},{url:"apple-touch-icon.png",revision:"151a2e556c4705f16414a5d9c854ce36"},{url:"favicon.svg",revision:"7e840862161341271697daa99a40d76b"},{url:"pwa-192.png",revision:"df9c188b7eb1d60e4d28397c6441f300"},{url:"pwa-512.png",revision:"ca00921dc16abec8bd71374183a06770"},{url:"pwa-maskable-512.png",revision:"266d0a597d10333bd1ec64610cc0b534"},{url:"manifest.webmanifest",revision:"11303b19d6d098fe33478e7b727fde90"}],{}),e.cleanupOutdatedCaches(),e.registerRoute(new e.NavigationRoute(e.createHandlerBoundToURL("index.html"),{denylist:[/^\/api\//]}))});
+// Old Memory Game PWA moved to https://memory.nafisoft.uz/ — this worker clears its caches and removes itself.
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.map((k) => caches.delete(k)));
+    await self.registration.unregister();
+    const clients = await self.clients.matchAll({ type: 'window' });
+    clients.forEach((c) => c.navigate('https://memory.nafisoft.uz/'));
+  })());
+});

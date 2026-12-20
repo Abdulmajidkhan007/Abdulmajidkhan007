@@ -367,7 +367,7 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 .done li b { color: var(--text); }
 .honest { margin-top: 14px; font-size: .9rem; color: var(--muted); }
 .bots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 10px 16px; margin-top: 8px; }
-.bots a { text-decoration: none; font-weight: 600; overflow-wrap: anywhere; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.bots a, .bots div { text-decoration: none; font-weight: 600; overflow-wrap: anywhere; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
 .bots a:hover { border-color: var(--accent); }
 .bots span { display: block; color: var(--muted); font-size: .9rem; font-weight: 400; }
 
