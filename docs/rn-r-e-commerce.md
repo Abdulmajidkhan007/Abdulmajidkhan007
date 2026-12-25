@@ -2,7 +2,7 @@
 
 > KidsWear — bolalar kiyimi do'koni: React veb va React Native (bare CLI) Android ilova, bitta monorepoda.
 
-**Repo:** 🔒 yopiq (private, 2026-11) · **Jonli:** https://kids-wear-007.web.app · **Holat:** 🚧 Qurilmoqda
+**Repo:** 🔒 yopiq (private, 2026-11) · **Jonli:** https://kidswear.nafisoft.uz · **Holat:** 🚧 Qurilmoqda
 
 ---
 
@@ -155,7 +155,7 @@ Vebda emulyatorda 13/13 oqim sinalgan; jonli bazada va telefonda sinalmagan.
 ## Havolalar
 
 - Repo: 🔒 yopiq (private) — so'rasangiz ko'rsataman
-- Jonli sayt: https://kids-wear-007.web.app (Spark: demo katalog, test to'lov)
+- Jonli sayt: https://kidswear.nafisoft.uz (katalog hali to'ldirilmoqda)
 - Repo ichidagi to'liq tavsif: `docs/LOYIHA-HAQIDA.md`; funksiyalar xaritasi: `docs/FUNKSIYALAR.md`; fazalar: `docs/FAZALAR.md`
 
 ---

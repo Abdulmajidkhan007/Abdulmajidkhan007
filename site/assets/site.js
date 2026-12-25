@@ -298,8 +298,10 @@
           telegram: String(d.get("telegram") || "").trim(),
           tavsif: String(d.get("tavsif") || "").trim()
         };
-        var errors = validate(v);
         var extra = getExtra(d);
+        // So'rovnoma: xabar bitta maydondan emas, javoblardan yig'iladi.
+        if (typeof extra.tavsif === "string") v.tavsif = extra.tavsif;
+        var errors = validate(v);
         if (extra.error) say(extra.error, true); else say("", false);
         showErrors(form, errors);
         if (Object.keys(errors).length || extra.error) return;
@@ -323,7 +325,7 @@
         sent.hidden = true;
         busy(true);
         say("", false);
-        fetch(url, {
+        fetch(extra.yol ? url.replace(/\/$/, "") + extra.yol : url, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
@@ -366,6 +368,78 @@
         // form.reset() yashirin "tur" ni ham tozalaydi — tabni saqlab qolamiz.
         x.onSent = function () { main.elements.tur.value = tab; contactTabs.reselect(); };
         return x;
+      });
+    }
+
+    // So'rovnoma (/sorovnoma/): javoblar matnga yig'ilib, Worker'ning /sorovnoma yo'liga ketadi.
+    var sf = $("#sorov-form");
+    if (sf) {
+      var KEY = "sorovnoma-1";
+      var MAX = 3000; // ariza-worker/src/validate.ts: SOROVNOMA_TAVSIF
+      var list = $("#sv-list");
+      var extraCount = 0;
+
+      var addItem = function () {
+        var item = $("#sv-tpl").content.firstElementChild.cloneNode(true);
+        var n = "y" + extraCount++;
+        $("[data-nom]", item).name = n + "-nom";
+        $("[data-izoh]", item).name = n + "-izoh";
+        $$("input[type=radio]", item).forEach(function (r) { r.name = n; });
+        list.appendChild(item);
+        return item;
+      };
+
+      // Ism, telefon va honeypot saqlanmaydi.
+      var save = function () {
+        var o = {};
+        new FormData(sf).forEach(function (val, k) { if (val && !/^(ism|tel|sayt)$/.test(k)) o[k] = val; });
+        try { localStorage.setItem(KEY, JSON.stringify({ q: extraCount, v: o })); } catch (e) { /* saqlash yopiq */ }
+      };
+      try {
+        var old = JSON.parse(localStorage.getItem(KEY) || "null");
+        if (old) {
+          for (var i = 0; i < Math.min(old.q, 20); i++) addItem();
+          Object.keys(old.v).forEach(function (k) { if (sf.elements[k]) sf.elements[k].value = old.v[k]; });
+        }
+      } catch (e) { /* buzuq yozuv — bo'sh forma */ }
+      sf.addEventListener("input", save);
+      $("#sv-add").addEventListener("click", function () { $("[data-nom]", addItem()).focus(); });
+
+      var javoblar = function (d) {
+        var val = function (k) { return String(d.get(k) || "").trim(); };
+        var out = [];
+        var holat = $$("[data-savol]", sf).filter(function (t) { return val(t.name); })
+          .map(function (t) { return "• " + t.dataset.savol + " " + val(t.name); });
+        if (holat.length) out.push("HOZIRGI HOLAT\n" + holat.join("\n"));
+        var guruh = { "Kerak": [], "Keyin": [], "Kerak emas": [], "Belgilanmagan": [] };
+        $$(".sv-item", list).forEach(function (item) {
+          var tanlov = $("input[type=radio]:checked", item);
+          var izoh = $("[data-izoh]", item).value.trim();
+          var nom = item.dataset.kerak || $("[data-nom]", item).value.trim();
+          if (nom && (tanlov || izoh || !item.dataset.kerak)) {
+            guruh[tanlov ? tanlov.value : "Belgilanmagan"].push("• " + nom + (izoh ? ": " + izoh : ""));
+          }
+        });
+        Object.keys(guruh).forEach(function (g) { if (guruh[g].length) out.push(g.toUpperCase() + "\n" + guruh[g].join("\n")); });
+        if (val("umumiy")) out.push("IZOH\n" + val("umumiy"));
+        return out.join("\n\n");
+      };
+
+      setup(sf, function (d) {
+        var matn = javoblar(d);
+        var biznes = String(d.get("biznes") || "").trim();
+        return {
+          yol: "/sorovnoma",
+          tavsif: matn,
+          paket: "So'rovnoma" + (biznes ? " — " + biznes : ""),
+          error: !matn ? "Kamida bitta savolga javob bering."
+            : matn.length > MAX ? "Javoblar juda uzun (" + matn.length + " / " + MAX + " belgi). Biroz qisqartiring." : "",
+          onSent: function () {
+            $$(".sv-item:not([data-kerak])", list).forEach(function (el) { el.remove(); });
+            extraCount = 0;
+            try { localStorage.removeItem(KEY); } catch (e) { /* saqlash yopiq */ }
+          }
+        };
       });
     }
 

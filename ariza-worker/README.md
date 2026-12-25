@@ -8,6 +8,7 @@ Har xabar sarlavhasi qayerdan kelganini ko'rsatadi: `📥 Yangi ariza — <sayt 
 |---|---|---|
 | `POST /` | xizmatlar sayti | `ism`, `tel`, `tavsif` |
 | `POST /contact` | portfolio | `name`, `phone`, `message` |
+| `POST /sorovnoma` | nafisoft.uz/sorovnoma (matn 3000 belgigacha) | `ism`, `tel`, `tavsif` |
 | `POST /ariza` | boshqa saytlar (umumiy) | `ism`, `tel` |
 | `POST /tg` | Telegram webhook (ariza holati tugmalari) | — (secret header) |
 

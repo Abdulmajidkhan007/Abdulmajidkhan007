@@ -1,7 +1,7 @@
 # Lahza — Instagram-style social app
 
 > Private repository: code is not public. Available on request for hiring purposes.
-> Live web app: [lumina-007app.web.app](https://lumina-007app.web.app) · Status: **in development** (Android APK available, not on Play Store yet)
+> Live web app: [lahza-app.uz](https://lahza-app.uz) · Status: **in development** (Android APK available, not on Play Store yet)
 
 <img src="img/lahza-feed.jpg" width="260" alt="Feed screen">
 

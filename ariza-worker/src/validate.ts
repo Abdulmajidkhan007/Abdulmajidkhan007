@@ -1,6 +1,6 @@
 // Ariza formasi tekshiruvi. Brauzerdagi tekshiruv (site/assets/site.js) bilan bir xil qoidalar:
 // xabarlar ham bir xil, chunki worker rad etsa foydalanuvchi shuni maydon ostida ko'radi.
-// Endpoint: POST /  (xizmatlar sayti).
+// Endpoint: POST /  (xizmatlar sayti) va POST /sorovnoma (javoblar uzun — SOROVNOMA_TAVSIF gacha).
 
 import { clean, EMAIL_RE, isRecord, type Parsed, TELEGRAM_RE, withAt } from "./common.ts";
 
@@ -26,6 +26,9 @@ export type ParseResult = Parsed<Ariza, ArizaField>;
 
 export const LIMITS = { ism: 60, email: 254, paket: 300, jami: 60, tavsif: 800, tavsifMin: 5 } as const;
 
+/** So'rovnoma matni: Telegram xabari 4096 belgidan oshmasin (ism, telefon va sarlavhaga joy qoladi). */
+export const SOROVNOMA_TAVSIF = 3000;
+
 /** "+998 90 123-45-67", "998901234567" → "+998901234567"; noto'g'ri bo'lsa null. */
 export function normalizePhone(raw: string): string | null {
   if (/[^\d\s()+-]/.test(raw)) return null;
@@ -36,14 +39,14 @@ export function normalizePhone(raw: string): string | null {
   return `+${digits}`;
 }
 
-export function parseAriza(body: unknown): ParseResult {
+export function parseAriza(body: unknown, tavsifMax: number = LIMITS.tavsif): ParseResult {
   if (!isRecord(body)) return { ok: false, error: "invalid" };
   const b = body;
   const ism = clean(b.ism, LIMITS.ism + 1);
   const telRaw = clean(b.tel, 40);
   const email = clean(b.email, LIMITS.email + 1);
   const telegramRaw = clean(b.telegram, 60);
-  const tavsif = clean(b.tavsif, LIMITS.tavsif + 1);
+  const tavsif = clean(b.tavsif, tavsifMax + 1);
 
   if (!ism) return { ok: false, error: "Ismni kiriting", field: "ism" };
   if (ism.length > LIMITS.ism) return { ok: false, error: `Ism ${LIMITS.ism} belgidan uzun`, field: "ism" };
@@ -59,7 +62,7 @@ export function parseAriza(body: unknown): ParseResult {
   const telegram = withAt(telegramRaw);
   if (!tavsif) return { ok: false, error: "Xabarni kiriting", field: "tavsif" };
   if (tavsif.length < LIMITS.tavsifMin) return { ok: false, error: `Xabar kamida ${LIMITS.tavsifMin} belgi bo'lsin`, field: "tavsif" };
-  if (tavsif.length > LIMITS.tavsif) return { ok: false, error: `Xabar ${LIMITS.tavsif} belgidan uzun`, field: "tavsif" };
+  if (tavsif.length > tavsifMax) return { ok: false, error: `Xabar ${tavsifMax} belgidan uzun`, field: "tavsif" };
 
   return {
     ok: true,

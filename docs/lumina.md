@@ -2,7 +2,7 @@
 
 > Instagram uslubidagi social ilova — bare React Native CLI va TypeScript.
 
-**Repo:** `Abdulmajidkhan007/lahza` (yopiq) · **Jonli (veb):** https://lumina-007app.web.app · **Holat:** 🚧 Qurilmoqda
+**Repo:** `Abdulmajidkhan007/lahza` (yopiq) · **Jonli:** https://lahza-app.uz · **Holat:** 🚧 Qurilmoqda
 
 ---
 
