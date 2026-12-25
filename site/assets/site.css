@@ -340,6 +340,11 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 .work-thumb.ph { display: grid; place-items: center; font-size: 2.8rem; color: #fff; }
 .ph-kids { background: linear-gradient(135deg, #be185d, #ea580c); }
 .ph-bot { background: linear-gradient(135deg, #4338ca, #0e7490); }
+.ph-vodiy { background: linear-gradient(135deg, #b45309, #0f766e); }
+.ph-gashtak { background: linear-gradient(135deg, #0369a1, #0d9488); }
+.ph-lahza { background: linear-gradient(135deg, #7e22ce, #db2777); }
+.ph-alia { background: linear-gradient(135deg, #1d4ed8, #4338ca); }
+.ph-hamyon { background: linear-gradient(135deg, #047857, #334155); }
 .ph-org { background: linear-gradient(135deg, #15803d, #65a30d); }
 .work-body { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 20px; flex: 1; }
 .work-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; }
@@ -415,6 +420,22 @@ label small { font-weight: 400; color: var(--muted); }
 .fld-err { display: flex; align-items: center; gap: 6px; color: var(--err); font-weight: 500; font-size: .85rem; min-height: 0; }
 .fld-err:empty { display: none; }
 input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: var(--err); box-shadow: 0 0 0 3px color-mix(in srgb, var(--err) 18%, transparent); }
+/* So'rovnoma */
+.sv-wrap { max-width: 760px; }
+.sv-set { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; display: grid; gap: 16px; }
+.sv-set legend { font-size: 1.25rem; font-weight: 700; padding: 0; margin-bottom: 14px; }
+.sv-set textarea { min-height: 76px; }
+.sv-warn { margin: 0; padding: 12px 16px; border-radius: 12px; border: 1px solid var(--err); background: color-mix(in srgb, var(--err) 8%, var(--card)); }
+.sv-list { display: grid; gap: 12px; }
+.sv-item { display: grid; gap: 10px; padding: 16px; }
+.sv-item h3 { font-size: 1.05rem; margin: 0; }
+.sv-item p { margin: 0; color: var(--muted); }
+.sv-seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.sv-seg label { position: relative; display: block; }
+.sv-seg input { position: absolute; inset: 0; opacity: 0; padding: 0; cursor: pointer; }
+.sv-seg span { display: grid; place-items: center; min-height: 44px; padding: 4px; text-align: center; border: 1px solid var(--line); border-radius: 10px; font-size: .92rem; }
+.sv-seg input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.sv-seg input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
 .ariza-form .btn { min-height: 48px; }
 .btn[disabled] { opacity: .75; cursor: progress; }
 .btn .spin {

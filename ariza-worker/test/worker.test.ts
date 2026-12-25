@@ -195,6 +195,24 @@ describe("POST / (xizmatlar) — avvalgi format saqlangan", () => {
   });
 });
 
+describe("POST /sorovnoma — uzun javoblar", () => {
+  it("800 belgidan uzun matn qabul qilinadi va Telegram chegarasiga sig'adi", async () => {
+    const body = { ...ariza, paket: "So'rovnoma — Do'kon", tavsif: "a".repeat(3000) };
+    const res = await post("/sorovnoma", body, { Origin: SERVICES });
+    assert.equal(res.status, 200);
+    assert.match(telegram[0]!.text, /📦 So'rovnoma — Do'kon/);
+    assert.ok(telegram[0]!.text.length < 4096);
+    assert.equal((await post("/", body, { Origin: SERVICES })).status, 400, "oddiy ariza chegarasi o'zgarmagan");
+  });
+  it("3000 belgidan uzun, telefonsiz yoki ruxsatsiz sayt — rad etiladi; honeypot yuborilmaydi", async () => {
+    assert.equal((await post("/sorovnoma", { ...ariza, tavsif: "a".repeat(3001) }, { Origin: SERVICES })).status, 400);
+    assert.equal((await post("/sorovnoma", { ...ariza, tel: "" }, { Origin: SERVICES })).status, 400);
+    assert.equal((await post("/sorovnoma", ariza, { Origin: "https://begona.uz" })).status, 403);
+    assert.equal((await post("/sorovnoma", { ...ariza, sayt: "spam" }, { Origin: SERVICES })).status, 200);
+    assert.equal(telegram.length, 0);
+  });
+});
+
 describe("POST /contact — portfolio-3d PR #11 qoidalari", () => {
   it("telefon + email'siz qabul qilinadi; telefon normallashadi, MX so'ralmaydi", async () => {
     const res = await post("/contact", contact, { Origin: PORTFOLIO });

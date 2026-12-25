@@ -1,6 +1,7 @@
 // Ariza formalari -> bitta Telegram guruh. Bot tokeni faqat shu yerda (Worker secret),
 // saytlarda hech qanday kalit yo'q. Endpoint'lar:
 //   POST /         — xizmatlar sayti (ism, tel, tavsif, ...)
+//   POST /sorovnoma — xizmatlar sayti so'rovnomasi (POST / bilan bir xil maydonlar, uzunroq matn)
 //   POST /contact  — portfolio aloqa formasi
 //   POST /ariza    — boshqa saytlar uchun umumiy forma
 //   POST /tg       — Telegram webhook (ariza holati tugmalari); Origin emas, secret header bilan himoyalangan
@@ -11,7 +12,7 @@ import { refererPath, parseSites, siteName } from "./sites.ts";
 import { arizaBody, compose, contactBody, genericBody, sendTelegram } from "./telegram.ts";
 import { buttonsEnabled, handleWebhook, leadKeyboard, type LeadEnv } from "./leads.ts";
 import { checkRateLimit, type RateLimitKV } from "./ratelimit.ts";
-import { emailDomain, hasMx, parseAriza } from "./validate.ts";
+import { emailDomain, hasMx, parseAriza, SOROVNOMA_TAVSIF } from "./validate.ts";
 
 interface Env extends LeadEnv {
   /** JSON: { "https://sayt.uz": "Sayt nomi" } */
@@ -30,15 +31,18 @@ type Handler = (body: unknown) => Promise<Outcome>;
 const emailHasMx = (email: string): Promise<boolean> => hasMx(emailDomain(email), (url, init) => fetch(url, init));
 const badEmail: Outcome = { kind: "reject", error: "Email manzil noto'g'ri", field: "email" };
 
+async function servicesForm(raw: unknown, tavsifMax?: number): Promise<Outcome> {
+  const r = parseAriza(raw, tavsifMax);
+  if (!r.ok) return { kind: "reject", error: r.error, field: r.field };
+  // Honeypot to'lgan bo'lsa — spam bot: "ok" deymiz, lekin yubormaymiz.
+  if (r.data.sayt) return { kind: "spam" };
+  if (r.data.email && !(await emailHasMx(r.data.email))) return badEmail;
+  return { kind: "send", body: arizaBody(r.data) };
+}
+
 const handlers: ReadonlyMap<string, Handler> = new Map<string, Handler>(Object.entries({
-  "/": async (raw) => {
-    const r = parseAriza(raw);
-    if (!r.ok) return { kind: "reject", error: r.error, field: r.field };
-    // Honeypot to'lgan bo'lsa — spam bot: "ok" deymiz, lekin yubormaymiz.
-    if (r.data.sayt) return { kind: "spam" };
-    if (r.data.email && !(await emailHasMx(r.data.email))) return badEmail;
-    return { kind: "send", body: arizaBody(r.data) };
-  },
+  "/": (raw) => servicesForm(raw),
+  "/sorovnoma": (raw) => servicesForm(raw, SOROVNOMA_TAVSIF),
   "/contact": async (raw) => {
     const r = parseContact(raw);
     if ("bot" in r) return { kind: "spam" };
