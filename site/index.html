@@ -16,8 +16,9 @@
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="450">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#4f46e5">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <script>
   // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
   (function () {
@@ -28,6 +29,7 @@
     } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
   })();
 </script>
+<link rel="preload" href="/assets/fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 <script type="application/ld+json">
@@ -174,7 +176,7 @@
 <a class="skip" href="#main">Asosiy qismga o'tish</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/" aria-current="page"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+    <a class="logo" href="/" aria-current="page"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
     <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
       <ul>
         <li><a href="/xizmatlar/">Xizmatlar</a></li>
@@ -201,7 +203,7 @@
 <section class="hero">
     <div class="wrap">
       <span class="eyebrow">Do'konlar uchun · sayt + Telegram bot</span>
-      <h1>Do'koningiz uchun <span>buyurtma sayti va Telegram bot</span></h1>
+      <h1>Do'koningiz uchun <br><span>buyurtma sayti <br>va Telegram bot</span></h1>
       <p class="hero-text">Mijoz katalogni ko'radi, narxni o'zi biladi va buyurtma beradi — buyurtma darhol Telegram'ingizga keladi.
         Ishlab turgan loyihalarimni ko'ring — yoqqanini do'koningizga moslab qilaman.</p>
       <div class="actions">
@@ -209,13 +211,13 @@
         <a class="btn btn-ghost btn-lg" href="/loyihalar/">Ishlab turgan loyihalar</a>
       </div>
       <ul class="trust">
-        <li><span><b>Atoyo Santexnika</b> — Qo'qondagi do'konda 2026-oktabrgacha ishlagan tizim</span></li>
+        <li><span><b>Atoyo Santexnika</b> — Qo'qondagi santexnika do'koni uchun qilingan tizim</span></li>
         <li><span><b>16 dan ortiq Telegram bot</b> — bir qismini ochib, o'zingiz sinab ko'rasiz</span></li>
         <li><span><b>1 kunda narx va muddat</b> — vazifangizni ko'rib chiqib, aniq aytaman</span></li>
       </ul>
       <figure class="shot">
         <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-        <img src="/img/atoyo-bosh.webp" width="800" height="450" fetchpriority="high" decoding="async" alt="Atoyo Santexnika saytining bosh sahifasi: katalog toifalari va bosh banner">
+        <img src="/img/atoyo-hero.webp" width="1392" height="1044" fetchpriority="high" decoding="async" alt="Atoyo Santexnika saytining bosh sahifasi: katalog toifalari va bosh banner">
         <figcaption>Haqiqiy ish: Atoyo Santexnika sayti (namuna ma'lumotlar bilan). <a href="/demo-atoyo.html" target="_blank" rel="noopener">Ochib ko'rish →</a></figcaption>
       </figure>
     </div>
@@ -238,44 +240,44 @@
     <div class="wrap">
       <h2>Nima qilib beraman</h2>
       <p class="lead">Do'kondan boshlab, kerak bo'lsa ilova va ombor hisobigacha.</p>
-      <div class="grid grid-3">
-        <article class="card svc">
-          <span class="icon" aria-hidden="true">💬</span>
+      <div class="svc-list">
+        <article class="svc">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#bot"/></svg></span>
           <h3>Oddiy Telegram bot</h3>
           <p>Savollarga javob beradi, ariza yig'adi.</p>
           <p class="price">≈ 1,5 mln so'm<small>dan · 3–7 kun</small></p>
           <a class="more" href="/xizmatlar/#bot">Batafsil →</a>
         </article>
-        <article class="card svc">
-          <span class="icon" aria-hidden="true">🍽</span>
+        <article class="svc">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#menyu"/></svg></span>
           <h3>Bot + ichki menyu (mini ilova)</h3>
           <p>Restoran menyusi yoki katalog Telegram ichida: tanlaydi, savatga soladi, buyurtma beradi.</p>
           <p class="price">≈ 4,5 mln so'm<small>dan · 2–3 hafta</small></p>
           <a class="more" href="/xizmatlar/#menyu">Batafsil →</a>
         </article>
-        <article class="card svc">
-          <span class="icon" aria-hidden="true">🌐</span>
+        <article class="svc">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#sayt"/></svg></span>
           <h3>Bir sahifali sayt</h3>
           <p>Biznesingiz haqida chiroyli sahifa: xizmatlar, narxlar, manzil, ariza formasi.</p>
           <p class="price">≈ 3 mln so'm<small>dan · 5–10 kun</small></p>
           <a class="more" href="/xizmatlar/#sayt">Batafsil →</a>
         </article>
-        <article class="card svc">
-          <span class="icon" aria-hidden="true">🛍</span>
+        <article class="svc">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dokon"/></svg></span>
           <h3>Internet-do'kon</h3>
           <p>Mahsulotlar, qidiruv, savat, buyurtma va o'zingiz boshqaradigan admin panel.</p>
           <p class="price">≈ 8 mln so'm<small>dan · 3–5 hafta</small></p>
           <a class="more" href="/xizmatlar/#dokon">Batafsil →</a>
         </article>
-        <article class="card svc">
-          <span class="icon" aria-hidden="true">📱</span>
+        <article class="svc">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#android"/></svg></span>
           <h3>Android ilova</h3>
           <p>Do'kon yoki xizmatingiz uchun telefon ilovasi, Play Market'ga joylab beraman.</p>
           <p class="price">≈ 5 mln so'm<small>dan · 3–6 hafta</small></p>
           <a class="more" href="/xizmatlar/#android">Batafsil →</a>
         </article>
-        <article class="card svc">
-          <span class="icon" aria-hidden="true">📊</span>
+        <article class="svc">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#hisob"/></svg></span>
           <h3>Savdo va ombor hisobi</h3>
           <p>Kirim-chiqim, qoldiq, kassa, hisobot — bitta joyda.</p>
           <p class="price">≈ 12 mln so'm<small>dan · 1–2 oy</small></p>
@@ -443,7 +445,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-about">
-        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+        <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
         <p>Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot va admin panel.</p>
       </div>
       <nav aria-label="Sayt bo'limlari">
@@ -470,7 +472,7 @@
         </ul>
       </div>
     </div>
-    <p class="foot-copy">© Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, admin panel</p>
+    <p class="foot-copy">© NafiSoft — Telegram bot, do'kon sayti, admin panel. Muallif: Abdulmajid Sharipov</p>
   </div>
 </footer>
 </body>

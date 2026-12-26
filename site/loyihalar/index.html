@@ -16,8 +16,9 @@
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="450">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#4f46e5">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <script>
   // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
   (function () {
@@ -28,6 +29,7 @@
     } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
   })();
 </script>
+<link rel="preload" href="/assets/fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 <script type="application/ld+json">
@@ -55,7 +57,7 @@
 <a class="skip" href="#main">Asosiy qismga o'tish</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+    <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
     <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
       <ul>
         <li><a href="/xizmatlar/">Xizmatlar</a></li>
@@ -92,7 +94,7 @@
       <div class="works">
 
         <article class="card work">
-          <img class="work-thumb" src="/img/atoyo-bosh.webp" width="800" height="450" loading="lazy" decoding="async" alt="Atoyo Santexnika sayti: katalog toifalari va bosh banner">
+          <img class="work-thumb" src="/img/atoyo-bosh.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Atoyo Santexnika sayti: katalog toifalari va bosh banner">
           <div class="work-body">
             <div class="work-head"><h3>Atoyo Santexnika</h3><span class="badge">To'xtatilgan</span></div>
             <p>Qo'qondagi santexnika do'koni uchun: mijoz narx so'rab yozmasin — katalog, buyurtma va admin panel bir joyda.</p>
@@ -103,7 +105,7 @@
         </article>
 
         <article class="card work">
-          <div class="work-thumb ph ph-kids" aria-hidden="true">👕</div>
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#kiyim"/></svg></div>
           <div class="work-body">
             <div class="work-head"><h3>KidsWear</h3><span class="badge">Qurilmoqda</span></div>
             <p>Bolalar kiyimi do'koni uchun: veb sayt va Android ilova bitta kod bazasida, buyurtma real vaqtda ko'rinadi.</p>
@@ -114,7 +116,7 @@
         </article>
 
         <article class="card work">
-          <div class="work-thumb ph ph-bot" aria-hidden="true">🤖</div>
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#rasm"/></svg></div>
           <div class="work-body">
             <div class="work-head"><h3>Katalog-bot</h3><span class="badge ok">Atoyo uchun</span></div>
             <p>Do'kon admini uchun: mahsulot rasmini tashlaydi — bot tayyor katalog kartasini yozib beradi.</p>
@@ -139,7 +141,7 @@
         </article>
 
         <article class="card work">
-          <div class="work-thumb ph ph-org" aria-hidden="true">🥬</div>
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#barg"/></svg></div>
           <div class="work-body">
             <div class="work-head"><h3>Organick</h3><span class="badge ok">Ishlayapti</span></div>
             <p>Kichik oziq-ovqat do'koni uchun: uch tilli katalog, savat, buyurtma va admin panel; buyurtma Telegram'ga tushadi.</p>
@@ -161,7 +163,7 @@
         </article>
 
         <article class="card work">
-          <div class="work-thumb ph ph-vodiy" aria-hidden="true">🏙️</div>
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#shahar"/></svg></div>
           <div class="work-body">
             <div class="work-head"><h3>Vodiy: Tirik Shahar</h3><span class="badge">Yopiq sinov</span></div>
             <p>Qo'qon haqidagi onlayn 3D o'yin: bozorda savdolashasiz, taksi haydaysiz. Brauzerda ochiladi.</p>
@@ -176,7 +178,7 @@
         </article>
 
         <article class="card work">
-          <div class="work-thumb ph ph-gashtak" aria-hidden="true">💬</div>
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#bot"/></svg></div>
           <div class="work-body">
             <div class="work-head"><h3>Gashtak</h3><span class="badge">Ishlab chiqilmoqda</span></div>
             <p>O'zbek tilidagi messenjer: chat, guruh, kanal va ovozli qo'ng'iroq.</p>
@@ -189,7 +191,7 @@
         </article>
 
         <article class="card work">
-          <div class="work-thumb ph ph-lahza" aria-hidden="true">📸</div>
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#kamera"/></svg></div>
           <div class="work-body">
             <div class="work-head"><h3>Lahza</h3><span class="badge">Ishlab chiqilmoqda</span></div>
             <p>Rasm va video ulashish ilovasi: lenta, stories, reels va xabarlar.</p>
@@ -202,7 +204,7 @@
         </article>
 
         <article class="card work">
-          <div class="work-thumb ph ph-alia" aria-hidden="true">🎓</div>
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#maktab"/></svg></div>
           <div class="work-body">
             <div class="work-head"><h3>A.L.I.A.</h3><span class="badge">Jamoaviy loyiha</span></div>
             <p>O'quv markazlari uchun CRM: men frontend qismini boshqaraman.</p>
@@ -215,7 +217,7 @@
         </article>
 
         <article class="card work">
-          <div class="work-thumb ph ph-hamyon" aria-hidden="true">👛</div>
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#hamyon"/></svg></div>
           <div class="work-body">
             <div class="work-head"><h3>Hamyon</h3><span class="badge ok">Kodi ochiq</span></div>
             <p>Shaxsiy moliya ilovasi: "kecha 27000ga taksi" deb yozasiz, xarajat o'zi hisobga tushadi.</p>
@@ -249,12 +251,12 @@
         <div class="card">
           <span class="tag">Nima qildim</span>
           <ul class="done">
-            <li><span>🌐</span><span><b>Sayt</b> — katalog, qidiruv, buyurtma</span></li>
-            <li><span>📥</span><span><b>Buyurtmalar guruhga</b> — bitta tugma bilan qabul qilinadi</span></li>
-            <li><span>🤖</span><span><b>Telegram bot</b> — botdan ham buyurtma berish mumkin</span></li>
-            <li><span>📢</span><span><b>Kanal</b> — yangi mahsulot o'zi e'lon qilinadi</span></li>
-            <li><span>📱</span><span><b>Android ilova</b></span></li>
-            <li><span>🛠</span><span><b>Admin panel</b> — mahsulot, narx, buyurtmalar</span></li>
+            <li><b>Sayt</b> — katalog, qidiruv, buyurtma</li>
+            <li><b>Buyurtmalar guruhga</b> — bitta tugma bilan qabul qilinadi</li>
+            <li><b>Telegram bot</b> — botdan ham buyurtma berish mumkin</li>
+            <li><b>Kanal</b> — yangi mahsulot o'zi e'lon qilinadi</li>
+            <li><b>Android ilova</b></li>
+            <li><b>Admin panel</b> — mahsulot, narx, buyurtmalar</li>
           </ul>
           <p class="honest">Onlayn to'lov: Payme/Click integratsiyasi kodda tayyor, merchant kaliti ulanmagan — jonli to'lov ishlamagan.</p>
         </div>
@@ -289,7 +291,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-about">
-        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+        <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
         <p>Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot va admin panel.</p>
       </div>
       <nav aria-label="Sayt bo'limlari">
@@ -316,7 +318,7 @@
         </ul>
       </div>
     </div>
-    <p class="foot-copy">© Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, admin panel</p>
+    <p class="foot-copy">© NafiSoft — Telegram bot, do'kon sayti, admin panel. Muallif: Abdulmajid Sharipov</p>
   </div>
 </footer>
 </body>

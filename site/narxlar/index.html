@@ -16,10 +16,11 @@
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="450">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#4f46e5">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
 <!-- Ariza worker manzili (ariza-worker/; narxlar va boglanish sahifalarida bir xil). Bo'sh bo'lsa — zaxira: Telegram chati. -->
 <meta name="ariza-url" content="https://ariza-worker.abdulmajidkhan.workers.dev">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <script>
   // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
   (function () {
@@ -30,6 +31,7 @@
     } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
   })();
 </script>
+<link rel="preload" href="/assets/fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 <script type="application/ld+json">
@@ -57,7 +59,7 @@
 <a class="skip" href="#main">Asosiy qismga o'tish</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+    <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
     <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
       <ul>
         <li><a href="/xizmatlar/">Xizmatlar</a></li>
@@ -99,7 +101,7 @@
       <div class="acc">
       <article class="acc-item">
         <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b1" aria-expanded="false" aria-controls="acc-p1">
-          <span class="icon" aria-hidden="true">💬</span>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#bot"/></svg></span>
           <span class="acc-name">Oddiy Telegram bot</span>
           <span class="acc-sub">Savollarga javob beradi, ariza yig'adi.</span>
           <span class="acc-price">≈ 1,5 mln so'm<small>dan</small></span>
@@ -119,7 +121,7 @@
       </article>
       <article class="acc-item">
         <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b2" aria-expanded="false" aria-controls="acc-p2">
-          <span class="icon" aria-hidden="true">🍽</span>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#menyu"/></svg></span>
           <span class="acc-name">Bot + ichki menyu (mini ilova)</span>
           <span class="acc-sub">Restoran menyusi yoki katalog Telegram ichida: tanlaydi, savatga soladi, buyurtma beradi.</span>
           <span class="acc-price">≈ 4,5 mln so'm<small>dan</small></span>
@@ -139,7 +141,7 @@
       </article>
       <article class="acc-item">
         <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b3" aria-expanded="false" aria-controls="acc-p3">
-          <span class="icon" aria-hidden="true">🌐</span>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#sayt"/></svg></span>
           <span class="acc-name">Bir sahifali sayt</span>
           <span class="acc-sub">Biznesingiz haqida chiroyli sahifa: xizmatlar, narxlar, manzil, ariza formasi.</span>
           <span class="acc-price">≈ 3 mln so'm<small>dan</small></span>
@@ -159,7 +161,7 @@
       </article>
       <article class="acc-item">
         <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b4" aria-expanded="false" aria-controls="acc-p4">
-          <span class="icon" aria-hidden="true">🛍</span>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dokon"/></svg></span>
           <span class="acc-name">Internet-do'kon</span>
           <span class="acc-sub">Mahsulotlar, qidiruv, savat, buyurtma va o'zingiz boshqaradigan admin panel.</span>
           <span class="acc-price">≈ 8 mln so'm<small>dan</small></span>
@@ -179,7 +181,7 @@
       </article>
       <article class="acc-item">
         <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b5" aria-expanded="false" aria-controls="acc-p5">
-          <span class="icon" aria-hidden="true">📱</span>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#android"/></svg></span>
           <span class="acc-name">Android ilova</span>
           <span class="acc-sub">Do'kon yoki xizmatingiz uchun telefon ilovasi, Play Market'ga joylab beraman.</span>
           <span class="acc-price">≈ 5 mln so'm<small>dan</small></span>
@@ -199,7 +201,7 @@
       </article>
       <article class="acc-item">
         <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b6" aria-expanded="false" aria-controls="acc-p6">
-          <span class="icon" aria-hidden="true">📊</span>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#hisob"/></svg></span>
           <span class="acc-name">Savdo va ombor hisobi</span>
           <span class="acc-sub">Kirim-chiqim, qoldiq, kassa, hisobot — bitta joyda.</span>
           <span class="acc-price">≈ 12 mln so'm<small>dan</small></span>
@@ -219,7 +221,7 @@
       </article>
       <article class="acc-item">
         <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b7" aria-expanded="false" aria-controls="acc-p7">
-          <span class="icon" aria-hidden="true">➕</span>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#qoshimcha"/></svg></span>
           <span class="acc-name">Qo'shimchalar</span>
           <span class="acc-sub">Asosiy ishga qo'shib olinadigan imkoniyatlar.</span>
           <span class="acc-price">+2 mln so'm<small>dan</small></span>
@@ -345,7 +347,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-about">
-        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+        <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
         <p>Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot va admin panel.</p>
       </div>
       <nav aria-label="Sayt bo'limlari">
@@ -372,7 +374,7 @@
         </ul>
       </div>
     </div>
-    <p class="foot-copy">© Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, admin panel</p>
+    <p class="foot-copy">© NafiSoft — Telegram bot, do'kon sayti, admin panel. Muallif: Abdulmajid Sharipov</p>
   </div>
 </footer>
 </body>
