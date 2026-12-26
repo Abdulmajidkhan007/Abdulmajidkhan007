@@ -13,4 +13,5 @@
   <symbol id="kamera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></symbol>
   <symbol id="maktab" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V17c3 2.5 9 2.5 12 0v-5.5M22 9v6"/></symbol>
   <symbol id="hamyon" viewBox="0 0 24 24"><path d="M4 6h14V3L4 6v14h17V9H4"/><path d="M21 12.5h-5v4h5"/></symbol>
+  <symbol id="dastur" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
 </svg>
