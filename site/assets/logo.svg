@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 130 540 540" role="img" aria-label="NafiSoft">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17403b"/><stop offset="1" stop-color="#10231f"/></linearGradient>
+    <linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c3fdee"/><stop offset=".5" stop-color="#7ff0d6"/><stop offset="1" stop-color="#66d5fa"/></linearGradient>
+  </defs>
+  <rect x="132" y="132" width="536" height="536" rx="128" fill="url(#t)" stroke="#2f7a70" stroke-width="4"/>
+  <g transform="translate(-100 -100) scale(1.25)">
+    <path fill="url(#n)" d="M309 294h51l94 165q-3-29-3-60V294h40v213h-53L346 343q3 27 3 52v112h-40z"/>
+    <circle cx="544" cy="552" r="21" fill="#ffd166"/>
+  </g>
+</svg>

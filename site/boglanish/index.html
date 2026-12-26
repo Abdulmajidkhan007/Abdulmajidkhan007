@@ -16,10 +16,11 @@
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="450">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#4f46e5">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
 <!-- Ariza worker manzili (ariza-worker/; narxlar va boglanish sahifalarida bir xil). Bo'sh bo'lsa — zaxira: Telegram chati. -->
 <meta name="ariza-url" content="https://ariza-worker.abdulmajidkhan.workers.dev">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <script>
   // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
   (function () {
@@ -30,6 +31,7 @@
     } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
   })();
 </script>
+<link rel="preload" href="/assets/fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 <script type="application/ld+json">
@@ -57,7 +59,7 @@
 <a class="skip" href="#main">Asosiy qismga o'tish</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+    <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
     <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
       <ul>
         <li><a href="/xizmatlar/">Xizmatlar</a></li>
@@ -167,7 +169,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-about">
-        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+        <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
         <p>Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot va admin panel.</p>
       </div>
       <nav aria-label="Sayt bo'limlari">
@@ -194,7 +196,7 @@
         </ul>
       </div>
     </div>
-    <p class="foot-copy">© Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, admin panel</p>
+    <p class="foot-copy">© NafiSoft — Telegram bot, do'kon sayti, admin panel. Muallif: Abdulmajid Sharipov</p>
   </div>
 </footer>
 </body>

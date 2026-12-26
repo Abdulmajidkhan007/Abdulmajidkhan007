@@ -9,8 +9,9 @@
 <meta property="og:description" content="Do'konga sayt, bot va ilova: oldin qanday edi, nima qilindi.">
 <meta property="og:type" content="article">
 <link rel="canonical" href="https://nafisoft.uz/keys-atoyo.html">
-<meta name="theme-color" content="#4f46e5">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <script>
   (function () {
     try {
@@ -20,28 +21,29 @@
   })();
 </script>
 <style>
+  @font-face { font-family: Geologica; src: url("/assets/fonts/geologica.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
   :root {
     color-scheme: light;
-    --bg: #ffffff; --bg-soft: #f5f6fb; --text: #14151a; --muted: #5b5f6e;
-    --line: #e4e6ef; --accent: #4f46e5; --accent-ink: #ffffff; --ok: #15803d;
+    --bg: #faf7f0; --bg-soft: #fff0c8; --text: #14302c; --muted: #55665f;
+    --line: #d8d1bf; --accent: #0f3d38; --accent-ink: #ffffff; --sun: #ffd166; --ok: #13713a;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       color-scheme: dark;
-      --bg: #0e0f14; --bg-soft: #15171f; --text: #eceef5; --muted: #a2a7b8;
-      --line: #2a2d3a; --accent: #8b85ff; --accent-ink: #0e0f14; --ok: #4ade80;
+      --bg: #181712; --bg-soft: #211f18; --text: #f5f0e2; --muted: #b5ae9b;
+      --line: #3b372b; --accent: #ffd166; --accent-ink: #1b1a12; --ok: #4ade80;
     }
   }
   :root[data-theme="dark"] {
     color-scheme: dark;
-    --bg: #0e0f14; --bg-soft: #15171f; --text: #eceef5; --muted: #a2a7b8;
-    --line: #2a2d3a; --accent: #8b85ff; --accent-ink: #0e0f14; --ok: #4ade80;
+    --bg: #181712; --bg-soft: #211f18; --text: #f5f0e2; --muted: #b5ae9b;
+    --line: #3b372b; --accent: #ffd166; --accent-ink: #1b1a12; --ok: #4ade80;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0; background: var(--bg); color: var(--text);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    line-height: 1.6; -webkit-font-smoothing: antialiased;
+    font-family: Geologica, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-weight: 350; line-height: 1.6; -webkit-font-smoothing: antialiased;
   }
   article { max-width: 680px; margin: 0 auto; padding: 24px 16px 56px; }
   a { color: var(--accent); }
@@ -51,11 +53,12 @@
   p, li { color: var(--muted); }
   .live { color: var(--ok); font-weight: 600; margin: 0 0 4px; }
   ul.done { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-  ul.done li { display: grid; grid-template-columns: 28px 1fr; gap: 8px; }
+  ul.done li { position: relative; padding-left: 26px; }
+  ul.done li::before { content: ""; position: absolute; left: 0; top: .5em; width: 11px; height: 11px; background: var(--sun); }
   ul.done b { color: var(--text); }
-  .note { padding: 12px 14px; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--line); font-size: .95rem; }
+  .note { padding: 12px 14px; border-radius: 4px; background: var(--bg-soft); border: 1px solid var(--line); font-size: .95rem; }
   .cta {
-    display: block; text-align: center; margin-top: 32px; padding: 14px 20px; border-radius: 10px;
+    display: block; text-align: center; margin-top: 32px; padding: 14px 20px; border-radius: 4px;
     background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none;
   }
 </style>
@@ -75,20 +78,20 @@
 
   <h2>Nima qildim</h2>
   <ul class="done">
-    <li><span>🌐</span><span><b>Sayt.</b> Katalog, qidiruv, filtr, savat. Ro'yxatdan o'tmasdan ham buyurtma berish mumkin. O'zbek, rus, ingliz tilida.</span></li>
-    <li><span>📥</span><span><b>Buyurtmalar guruhga.</b> Har buyurtma xodimlar guruhiga tushadi. Ostida tugmalar bor: "Qabul qilish", "Yetkazishda", "Yakunlandi". Bosilsa, mijoz ham holatni ko'radi.</span></li>
-    <li><span>🤖</span><span><b>Telegram bot</b> — <a href="https://t.me/Atoyo_uz_bot" target="_blank" rel="noopener">@Atoyo_uz_bot</a>. Saytga kirmasdan, botning o'zida qidirib buyurtma berish mumkin.</span></li>
-    <li><span>📢</span><span><b>Kanal.</b> Yangi mahsulot rasmi va narxi bilan o'zi e'lon qilinadi.</span></li>
-    <li><span>📱</span><span><b>Android ilova.</b> Saytdagi hamma narsa telefonda, yangi buyurtma holati haqida xabar keladi.</span></li>
-    <li><span>🛠</span><span><b>Admin panel.</b> Mahsulot, narx, qoldiq va buyurtmalar bir joyda. Narx bir marta o'zgartiriladi — sayt, bot, ilova va kanalda bir xil bo'ladi.</span></li>
-    <li><span>💬</span><span><b>AI yordamchi</b> saytda, ilovada va botda. Mijoz savoliga javob beradi, narx va qoldiqni bazadan oladi, botda buyurtmani o'zi qabul qiladi.</span></li>
-    <li><span>🖼</span><span><b>AI kontent.</b> Mahsulotning o'zbekcha nomi va rasmi kiritilsa, AI tavsif yozadi va rus, ingliz tiliga tarjima qiladi. Oddiy rasmdan katalog rasmi yasaydi: oq fon, interyer, boshqa rakurs.</span></li>
-    <li><span>📦</span><span><b>Ombor va hisobot.</b> Kirim, chiqim, qaytish, sanoq. Tushum, foyda, o'rtacha chek, eng ko'p sotilganlar. Katalogni Excel'dan yuklash.</span></li>
-    <li><span>🏬</span><span><b>Optom kabinet.</b> Viloyatdagi do'konlar maxfiy kalit bilan kirib, optom narxni ko'radi.</span></li>
-    <li><span>📺</span><span><b>Do'kondagi televizor.</b> Mahsulotlar katta rasm, narx va QR kod bilan aylanib turadi — faqat brauzer kerak.</span></li>
-    <li><span>📲</span><span><b>iPhone va kompyuter.</b> iPhone uchun saytni bosh ekranga qo'shib ilovadek ishlatish (PWA), do'kon kompyuteri uchun ilova.</span></li>
-    <li><span>🧊</span><span><b>3D ko'rinish</b> (sinov). Mahsulot modelini barmoq bilan aylantirish, rangini almashtirish.</span></li>
-    <li><span>🧾</span><span><b>Xarajat nazorati.</b> Server, AI, domen, SMS to'lovlari muddati yaqinlashsa, guruhga eslatma keladi. AI sarfiga limit bor.</span></li>
+    <li><b>Sayt.</b> Katalog, qidiruv, filtr, savat. Ro'yxatdan o'tmasdan ham buyurtma berish mumkin. O'zbek, rus, ingliz tilida.</li>
+    <li><b>Buyurtmalar guruhga.</b> Har buyurtma xodimlar guruhiga tushadi. Ostida tugmalar bor: "Qabul qilish", "Yetkazishda", "Yakunlandi". Bosilsa, mijoz ham holatni ko'radi.</li>
+    <li><b>Telegram bot</b> — <a href="https://t.me/Atoyo_uz_bot" target="_blank" rel="noopener">@Atoyo_uz_bot</a>. Saytga kirmasdan, botning o'zida qidirib buyurtma berish mumkin.</li>
+    <li><b>Kanal.</b> Yangi mahsulot rasmi va narxi bilan o'zi e'lon qilinadi.</li>
+    <li><b>Android ilova.</b> Saytdagi hamma narsa telefonda, yangi buyurtma holati haqida xabar keladi.</li>
+    <li><b>Admin panel.</b> Mahsulot, narx, qoldiq va buyurtmalar bir joyda. Narx bir marta o'zgartiriladi — sayt, bot, ilova va kanalda bir xil bo'ladi.</li>
+    <li><b>AI yordamchi</b> saytda, ilovada va botda. Mijoz savoliga javob beradi, narx va qoldiqni bazadan oladi, botda buyurtmani o'zi qabul qiladi.</li>
+    <li><b>AI kontent.</b> Mahsulotning o'zbekcha nomi va rasmi kiritilsa, AI tavsif yozadi va rus, ingliz tiliga tarjima qiladi. Oddiy rasmdan katalog rasmi yasaydi: oq fon, interyer, boshqa rakurs.</li>
+    <li><b>Ombor va hisobot.</b> Kirim, chiqim, qaytish, sanoq. Tushum, foyda, o'rtacha chek, eng ko'p sotilganlar. Katalogni Excel'dan yuklash.</li>
+    <li><b>Optom kabinet.</b> Viloyatdagi do'konlar maxfiy kalit bilan kirib, optom narxni ko'radi.</li>
+    <li><b>Do'kondagi televizor.</b> Mahsulotlar katta rasm, narx va QR kod bilan aylanib turadi — faqat brauzer kerak.</li>
+    <li><b>iPhone va kompyuter.</b> iPhone uchun saytni bosh ekranga qo'shib ilovadek ishlatish (PWA), do'kon kompyuteri uchun ilova.</li>
+    <li><b>3D ko'rinish</b> (sinov). Mahsulot modelini barmoq bilan aylantirish, rangini almashtirish.</li>
+    <li><b>Xarajat nazorati.</b> Server, AI, domen, SMS to'lovlari muddati yaqinlashsa, guruhga eslatma keladi. AI sarfiga limit bor.</li>
   </ul>
 
   <h2>Hozir</h2>

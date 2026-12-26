@@ -16,8 +16,9 @@
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="450">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#4f46e5">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <script>
   // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
   (function () {
@@ -28,6 +29,7 @@
     } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
   })();
 </script>
+<link rel="preload" href="/assets/fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 <script type="application/ld+json">
@@ -55,7 +57,7 @@
 <a class="skip" href="#main">Asosiy qismga o'tish</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+    <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
     <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
       <ul>
         <li><a href="/xizmatlar/" aria-current="page">Xizmatlar</a></li>
@@ -91,116 +93,116 @@
     <div class="wrap">
       <div class="grid grid-2">
         <article class="card svc" id="bot">
-          <span class="icon" aria-hidden="true">💬</span>
-          <h2 style="font-size:1.3rem;margin:12px 0 6px">Oddiy Telegram bot</h2>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#bot"/></svg></span>
+          <h2>Oddiy Telegram bot</h2>
           <p>Savollarga javob beradi, ariza yig'adi.</p>
-          <h3 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px">Nima qilinadi</h3>
+          <h3 class="svc-sub">Nima qilinadi</h3>
           <ul class="list">
             <li>Mijoz savol beradi — bot darhol javob beradi</li>
             <li>Ariza va buyurtma sizning Telegram'ingizga tushadi</li>
             <li>Mijozlar ro'yxati botning o'zida saqlanadi</li>
             <li>Botni ishga tushirib, qanday ishlatishni o'rgataman</li>
           </ul>
-          <p style="margin-top:12px"><b style="color:var(--text)">Kimga mos:</b> Do'kon, kafe, o'quv markaz, go'zallik saloni, xizmat ko'rsatish.</p>
+          <p class="svc-who"><b>Kimga mos:</b> Do'kon, kafe, o'quv markaz, go'zallik saloni, xizmat ko'rsatish.</p>
           <p class="price">≈ 1,5 mln so'm<small>dan · muddat ≈ 3–7 kun</small></p>
-          <div class="actions" style="margin-top:12px">
+          <div class="actions">
             <a class="btn btn-primary" href="/boglanish/?tur=buyurtma&amp;paket=Oddiy%20Telegram%20bot">Ariza qoldirish</a>
             <a class="btn btn-ghost" href="/narxlar/?tanlash=bot#kalkulyator">Narxni hisoblash</a>
           </div>
         </article>
         <article class="card svc" id="menyu">
-          <span class="icon" aria-hidden="true">🍽</span>
-          <h2 style="font-size:1.3rem;margin:12px 0 6px">Bot + ichki menyu (mini ilova)</h2>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#menyu"/></svg></span>
+          <h2>Bot + ichki menyu (mini ilova)</h2>
           <p>Restoran menyusi yoki katalog Telegram ichida: tanlaydi, savatga soladi, buyurtma beradi.</p>
-          <h3 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px">Nima qilinadi</h3>
+          <h3 class="svc-sub">Nima qilinadi</h3>
           <ul class="list">
             <li>Telegram ichida chiroyli menyu yoki katalog ochiladi</li>
             <li>Mijoz tanlaydi, savatga soladi, buyurtma beradi</li>
             <li>Buyurtma sizga va xodimlaringizga darhol keladi</li>
             <li>Narx va taomlarni o'zingiz o'zgartira olasiz</li>
           </ul>
-          <p style="margin-top:12px"><b style="color:var(--text)">Kimga mos:</b> Restoran, kafe, yetkazib berish, kichik do'kon.</p>
+          <p class="svc-who"><b>Kimga mos:</b> Restoran, kafe, yetkazib berish, kichik do'kon.</p>
           <p class="price">≈ 4,5 mln so'm<small>dan · muddat ≈ 2–3 hafta</small></p>
-          <div class="actions" style="margin-top:12px">
+          <div class="actions">
             <a class="btn btn-primary" href="/boglanish/?tur=buyurtma&amp;paket=Bot%20%2B%20ichki%20menyu%20(mini%20ilova)">Ariza qoldirish</a>
             <a class="btn btn-ghost" href="/narxlar/?tanlash=menu#kalkulyator">Narxni hisoblash</a>
           </div>
         </article>
         <article class="card svc" id="sayt">
-          <span class="icon" aria-hidden="true">🌐</span>
-          <h2 style="font-size:1.3rem;margin:12px 0 6px">Bir sahifali sayt</h2>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#sayt"/></svg></span>
+          <h2>Bir sahifali sayt</h2>
           <p>Biznesingiz haqida chiroyli sahifa: xizmatlar, narxlar, manzil, ariza formasi.</p>
-          <h3 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px">Nima qilinadi</h3>
+          <h3 class="svc-sub">Nima qilinadi</h3>
           <ul class="list">
             <li>Telefonda ham, kompyuterda ham yaxshi ko'rinadi</li>
             <li>Xizmatlar, narxlar, manzil va xarita</li>
             <li>Ariza formasi — xabar Telegram'ingizga keladi</li>
             <li>Google'da topilishi uchun sozlab beraman</li>
           </ul>
-          <p style="margin-top:12px"><b style="color:var(--text)">Kimga mos:</b> Yangi biznes, xizmat ko'rsatuvchilar, o'quv markaz, usta va mutaxassislar.</p>
+          <p class="svc-who"><b>Kimga mos:</b> Yangi biznes, xizmat ko'rsatuvchilar, o'quv markaz, usta va mutaxassislar.</p>
           <p class="price">≈ 3 mln so'm<small>dan · muddat ≈ 5–10 kun</small></p>
-          <div class="actions" style="margin-top:12px">
+          <div class="actions">
             <a class="btn btn-primary" href="/boglanish/?tur=buyurtma&amp;paket=Bir%20sahifali%20sayt">Ariza qoldirish</a>
             <a class="btn btn-ghost" href="/narxlar/?tanlash=sayt#kalkulyator">Narxni hisoblash</a>
           </div>
         </article>
         <article class="card svc" id="dokon">
-          <span class="icon" aria-hidden="true">🛍</span>
-          <h2 style="font-size:1.3rem;margin:12px 0 6px">Internet-do'kon</h2>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dokon"/></svg></span>
+          <h2>Internet-do'kon</h2>
           <p>Mahsulotlar, qidiruv, savat, buyurtma va o'zingiz boshqaradigan admin panel.</p>
-          <h3 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px">Nima qilinadi</h3>
+          <h3 class="svc-sub">Nima qilinadi</h3>
           <ul class="list">
             <li>Mahsulotlar katalogi, qidiruv va savat</li>
             <li>Buyurtma Telegram'ingizga ham tushadi</li>
             <li>Admin panel: mahsulot va narxni o'zingiz o'zgartirasiz</li>
             <li>Domenga joylab, ishga tushirib beraman</li>
           </ul>
-          <p style="margin-top:12px"><b style="color:var(--text)">Kimga mos:</b> Mahsuloti ko'p do'konlar: kiyim, oziq-ovqat, uy-ro'zg'or buyumlari.</p>
+          <p class="svc-who"><b>Kimga mos:</b> Mahsuloti ko'p do'konlar: kiyim, oziq-ovqat, uy-ro'zg'or buyumlari.</p>
           <p class="price">≈ 8 mln so'm<small>dan · muddat ≈ 3–5 hafta</small></p>
-          <div class="actions" style="margin-top:12px">
+          <div class="actions">
             <a class="btn btn-primary" href="/boglanish/?tur=buyurtma&amp;paket=Internet-do'kon">Ariza qoldirish</a>
             <a class="btn btn-ghost" href="/narxlar/?tanlash=dokon#kalkulyator">Narxni hisoblash</a>
           </div>
         </article>
         <article class="card svc" id="android">
-          <span class="icon" aria-hidden="true">📱</span>
-          <h2 style="font-size:1.3rem;margin:12px 0 6px">Android ilova</h2>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#android"/></svg></span>
+          <h2>Android ilova</h2>
           <p>Do'kon yoki xizmatingiz uchun telefon ilovasi, Play Market'ga joylab beraman.</p>
-          <h3 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px">Nima qilinadi</h3>
+          <h3 class="svc-sub">Nima qilinadi</h3>
           <ul class="list">
             <li>Katalog, savat, buyurtma</li>
             <li>Yangiliklar haqida telefonga xabar (bildirishnoma)</li>
             <li>Saytingiz va Telegram bilan bitta ma'lumotlar bazasida</li>
             <li>Play Market'ga joylab beraman</li>
           </ul>
-          <p style="margin-top:12px"><b style="color:var(--text)">Kimga mos:</b> Doimiy mijozi bor do'kon, yetkazib berish va xizmat ko'rsatuvchilar.</p>
+          <p class="svc-who"><b>Kimga mos:</b> Doimiy mijozi bor do'kon, yetkazib berish va xizmat ko'rsatuvchilar.</p>
           <p class="price">≈ 5 mln so'm<small>dan · muddat ≈ 3–6 hafta</small></p>
-          <div class="actions" style="margin-top:12px">
+          <div class="actions">
             <a class="btn btn-primary" href="/boglanish/?tur=buyurtma&amp;paket=Android%20ilova">Ariza qoldirish</a>
             <a class="btn btn-ghost" href="/narxlar/?tanlash=android#kalkulyator">Narxni hisoblash</a>
           </div>
         </article>
         <article class="card svc" id="hisob">
-          <span class="icon" aria-hidden="true">📊</span>
-          <h2 style="font-size:1.3rem;margin:12px 0 6px">Savdo va ombor hisobi</h2>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#hisob"/></svg></span>
+          <h2>Savdo va ombor hisobi</h2>
           <p>Kirim-chiqim, qoldiq, kassa, hisobot — bitta joyda.</p>
-          <h3 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px">Nima qilinadi</h3>
+          <h3 class="svc-sub">Nima qilinadi</h3>
           <ul class="list">
             <li>Tovar kirimi va chiqimi, ombordagi qoldiq</li>
             <li>Kassa va kunlik savdo hisoboti</li>
             <li>Qaysi tovar ko'p sotilayotgani, qaysi biri qolib ketgani</li>
             <li>Daftar va Excel o'rniga bitta tizim</li>
           </ul>
-          <p style="margin-top:12px"><b style="color:var(--text)">Kimga mos:</b> Ombori va kassasi bor do'konlar, ulgurji savdo.</p>
+          <p class="svc-who"><b>Kimga mos:</b> Ombori va kassasi bor do'konlar, ulgurji savdo.</p>
           <p class="price">≈ 12 mln so'm<small>dan · muddat ≈ 1–2 oy</small></p>
-          <div class="actions" style="margin-top:12px">
+          <div class="actions">
             <a class="btn btn-primary" href="/boglanish/?tur=buyurtma&amp;paket=Savdo%20va%20ombor%20hisobi">Ariza qoldirish</a>
             <a class="btn btn-ghost" href="/narxlar/?tanlash=hisob#kalkulyator">Narxni hisoblash</a>
           </div>
         </article>
         <article class="card svc" id="qoshimcha">
-          <span class="icon" aria-hidden="true">➕</span>
-          <h2 style="font-size:1.3rem;margin:12px 0 6px">Qo'shimchalar</h2>
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#qoshimcha"/></svg></span>
+          <h2>Qo'shimchalar</h2>
           <p>Asosiy ishga qo'shib olinadigan imkoniyatlar.</p>
           <ul class="list" style="margin-top:12px">
             <li>AI yordamida mahsulot kiritish — <b>+2 mln so'm</b></li>
@@ -208,7 +210,7 @@
             <li>Telefon ilovasi (saytga qo'shimcha) — <b>+5 mln so'm</b></li>
             <li>Oylik qo'llab-quvvatlash — <b>500 ming so'm/oy</b></li>
           </ul>
-          <p style="margin-top:12px"><b style="color:var(--text)">Kimga mos:</b> Yuqoridagi paketlardan birini tanlagan har bir mijoz.</p>
+          <p class="svc-who"><b>Kimga mos:</b> Yuqoridagi paketlardan birini tanlagan har bir mijoz.</p>
           <div class="actions" style="margin-top:auto;padding-top:12px">
             <a class="btn btn-ghost" href="/narxlar/#kalkulyator">Kalkulyatorda hisoblash</a>
           </div>
@@ -234,7 +236,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-about">
-        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span> Abdulmajid</a>
+        <a class="logo" href="/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logotipi"> NafiSoft</a>
         <p>Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot va admin panel.</p>
       </div>
       <nav aria-label="Sayt bo'limlari">
@@ -261,7 +263,7 @@
         </ul>
       </div>
     </div>
-    <p class="foot-copy">© Abdulmajid (Abdulloh) — Telegram bot, do'kon sayti, admin panel</p>
+    <p class="foot-copy">© NafiSoft — Telegram bot, do'kon sayti, admin panel. Muallif: Abdulmajid Sharipov</p>
   </div>
 </footer>
 </body>
