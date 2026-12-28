@@ -297,6 +297,19 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 .compare tbody tr:last-child > * { border-bottom: 0; }
 .compare th:first-child { position: sticky; left: 0; background: var(--card); z-index: 1; }
 .compare thead th:first-child { background: var(--bg-soft); }
+/* Telefon: jadval yonga surilmaydi, har paket alohida kartochka. */
+@media (max-width: 767px) {
+  .table-wrap { overflow: visible; border: 0; background: none; }
+  table.compare { min-width: 0; }
+  .compare, .compare caption, .compare tbody, .compare tr, .compare tbody th { display: block; }
+  .compare thead { display: none; }
+  .compare caption { padding: 0 0 14px; }
+  .compare tr { margin-bottom: 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); overflow: hidden; }
+  .compare tbody th:first-child { position: static; padding: 14px 16px; background: var(--bg-soft); font-size: 1.08rem; }
+  .compare td { display: flex; justify-content: space-between; gap: 16px; padding: 10px 16px; text-align: right; }
+  .compare td:last-child { border-bottom: 0; }
+  .compare td::before { content: attr(data-label); color: var(--muted); font-weight: 400; text-align: left; flex: none; }
+}
 
 /* ---------- Paketlar accordion (narxlar sahifasi) ---------- */
 .acc { display: grid; border-top: 2px solid var(--accent); }

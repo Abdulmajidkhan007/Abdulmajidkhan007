@@ -17,10 +17,10 @@
 - [Atoyo Santexnika — keys](https://nafisoft.uz/keys-atoyo.html): Qo'qondagi santexnika do'koni uchun sayt, Telegram bot, kanal, Android ilova va admin panel; 2026-10-26 da to'xtatilgan
 - [Organick](https://organick-e1c5a.web.app): oziq-ovqat do'koni — uch tilli katalog, savat, buyurtma, admin panel; buyurtma Telegram'ga tushadi
 - [KidsWear](https://kidswear.nafisoft.uz): bolalar kiyimi do'koni — veb sayt va Android ilova; qurilmoqda, katalog to'ldirilmoqda
-- [Memory Game](https://memory.nafisoft.uz/): xotira o'yini — veb (PWA) va Android, reyting jadvali, 3 til
+- [Memory Game](https://memory.nafisoft.uz/): xotira o'yini — turnir, olmos bellashuvi, erkin o'yin; veb (PWA) va Android, 3 til
 - [Vodiy: Tirik Shahar](https://vodiy.nafisoft.uz): Qo'qon haqidagi onlayn 3D o'yin, brauzerda; Android yopiq sinovda
 - [Gashtak](https://gashtak-app.uz): o'zbek tilidagi messenjer; ishlab chiqilmoqda
-- [Lahza](https://lahza-app.uz): rasm va video ulashish ilovasi; ishlab chiqilmoqda
+- [Lahza](https://lahza-app.uz): rasm va video ulashish ilovasi — veb va Android, Google Play'da
 - [A.L.I.A.](https://alia.uz): o'quv markazlari uchun CRM — jamoaviy loyiha
 - [Hamyon](https://github.com/Abdulmajidkhan007/hamyon): shaxsiy moliya ilovasi, kodi ochiq
 - [Portfolio 3D](https://abdulmajid.uz): muallifning portfoliosi, 3D sahna bilan

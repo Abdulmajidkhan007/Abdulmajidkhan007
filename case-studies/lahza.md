@@ -1,7 +1,7 @@
 # Lahza — Instagram-style social app
 
 > Private repository: code is not public. Available on request for hiring purposes.
-> Live web app: [lahza-app.uz](https://lahza-app.uz) · Status: **in development** (Android APK available, not on Play Store yet)
+> Live web app: [lahza-app.uz](https://lahza-app.uz) · Status: live, Android app on [Google Play](https://play.google.com/store/apps/details?id=uz.nafi.lahza) since December 2026
 
 <img src="img/lahza-feed.jpg" width="260" alt="Feed screen">
 
@@ -33,10 +33,9 @@ and send announcements. The interface is available in Uzbek, English and Russian
 
 ## Result
 
-- Web version live; Android APK built by CI on every push to `main`.
+- Web version live; Android app public on Google Play since December 2026.
 - Real users have started posting.
-- **Not done yet:** Play Store release. Migration from Firebase to its own NestJS + PostgreSQL
-  backend is written and tested but not merged yet.
+- **Not done yet:** iOS release.
 
 **Stack:** React Native 0.79 (bare CLI) · React 19 · TypeScript · React Navigation 7 ·
 TanStack Query 5 · Zustand · React Hook Form + Zod · Reanimated · Firebase · Sentry
