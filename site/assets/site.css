@@ -3,6 +3,10 @@
   font-family: Geologica; src: url("/assets/fonts/geologica.woff2") format("woff2");
   font-weight: 100 900; font-display: swap;
 }
+@font-face {
+  font-family: Geologica; src: url("/assets/fonts/geologica-kirill.woff2") format("woff2");
+  font-weight: 100 900; font-display: swap; unicode-range: U+0400-04FF, U+2116;
+}
 :root {
   color-scheme: light;
   --bg: #faf7f0;

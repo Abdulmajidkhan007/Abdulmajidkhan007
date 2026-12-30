@@ -226,13 +226,13 @@ async function forms(name, viewport) {
   await useMockUrl(page);
   const total = page.locator("#calc-total");
   await page.locator("#kalkulyator input[value=bot]").check();
-  assert.equal(await total.textContent(), "≈ 1,5 mln so'm");
+  assert.equal(await total.textContent(), "≈ 1,5 mln söm");
   assert.equal(await page.locator("#calc-disc-row").isHidden(), true);
   await page.locator("#kalkulyator input[value=menu]").check();
-  assert.equal(await total.textContent(), "≈ 5,7 mln so'm");
+  assert.equal(await total.textContent(), "≈ 5,7 mln söm");
   assert.match(await page.locator("#calc-disc-label").textContent(), /−5%/);
   await page.locator("#kalkulyator input[value=hisob]").check();
-  assert.equal(await total.textContent(), "≈ 16,2 mln so'm");
+  assert.equal(await total.textContent(), "≈ 16,2 mln söm");
   assert.match(await page.locator("#calc-disc-label").textContent(), /−10%/);
   for (const v of ["hisob", "menu", "bot"]) await page.locator(`#kalkulyator input[value=${v}]`).uncheck();
 
@@ -250,8 +250,8 @@ async function forms(name, viewport) {
   await f.locator("[name=telegram]").fill("ab");
   await f.locator("button[type=submit]").click();
   assert.match(await f.locator("[data-err=tel]").textContent(), /\+998 va 9 raqam/);
-  assert.equal(await f.locator("[data-err=email]").textContent(), "Email manzil noto'g'ri");
-  assert.match(await f.locator("[data-err=telegram]").textContent(), /Telegram username noto'g'ri/);
+  assert.equal(await f.locator("[data-err=email]").textContent(), "Email manzil notöğri");
+  assert.match(await f.locator("[data-err=telegram]").textContent(), /Telegram username notöğri/);
   assert.equal(posts.length, 0, "noto'g'ri ariza serverga ketmasligi kerak");
 
   // Worker MX tekshiruvi rad etsa — xato email ostida
@@ -268,14 +268,14 @@ async function forms(name, viewport) {
   await page.waitForFunction(() => !document.querySelector("#calc-form .sent").hidden);
   let last = posts.at(-1);
   assert.equal(last.paket, "Internet-do'kon");
-  assert.equal(last.jami, "≈ 8 mln so'm");
+  assert.equal(last.jami, "≈ 8 mln söm");
   assert.equal(last.tel, "+998 90 123-45-67");
   assert.equal(await page.locator("#kalkulyator input[value=dokon]").isChecked(), false);
 
   // ?tanlash= — xizmatlar sahifasidan kelganda oldindan belgilanadi
   await page.goto(base + "/narxlar/?tanlash=sayt#kalkulyator");
   assert.equal(await page.locator("#kalkulyator input[value=sayt]").isChecked(), true);
-  assert.equal(await total.textContent(), "≈ 3 mln so'm");
+  assert.equal(await total.textContent(), "≈ 3 mln söm");
 
   // --- Bog'lanish: 2 tab (Buyurtma / Savol), bitta forma ---
   await page.goto(base + "/boglanish/");
@@ -375,7 +375,7 @@ async function forms(name, viewport) {
   await page.waitForFunction(() => !document.querySelector("#sorov-form .sent").hidden);
   last = posts.at(-1);
   assert.equal(last.yol, "/sorovnoma");
-  assert.equal(last.paket, "So'rovnoma — Ustaxona");
+  assert.equal(last.paket, "Sörovnoma — Ustaxona");
   assert.equal(last.tavsif, "HOZIRGI HOLAT\n• Hozir hisobni nimada yuritasiz? Daftar\n\nKERAK\n• Mijozlar ro'yxati va tarixi: telefon bo'yicha\n\nKEYIN\n• Kafolat muddati\n\nKERAK EMAS\n• Ombor va qoldiq");
   assert.equal(await page.evaluate(() => localStorage.getItem("sorovnoma-1")), null);
   assert.equal(await s.locator(".sv-item:not([data-kerak])").count(), 0);
@@ -391,7 +391,7 @@ async function forms(name, viewport) {
   const popup = page.waitForEvent("popup", { timeout: 4000 }).catch(() => null);
   await m.locator("button[type=submit]").click();
   await page.waitForFunction(() => /Zaxira/.test(document.querySelector("#ariza-form .status").textContent));
-  assert.match(await m.locator(".status").textContent(), /ulanib bo'lmadi/);
+  assert.match(await m.locator(".status").textContent(), /ulanib bölmadi/);
   await popup;
   await ctx.close();
   console.log("OK forms", name);
