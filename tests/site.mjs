@@ -38,6 +38,7 @@ const PAGES = [
   { path: "/xizmatlar/", type: ["BreadcrumbList"] },
   { path: "/narxlar/", type: ["BreadcrumbList"] },
   { path: "/loyihalar/", type: ["BreadcrumbList"] },
+  { path: "/kompaniya/", type: ["BreadcrumbList"] },
   { path: "/savollar/", type: ["BreadcrumbList", "FAQPage"] },
   { path: "/boglanish/", type: ["BreadcrumbList"] },
   { path: "/sorovnoma/", type: ["BreadcrumbList"], menyuda: false },
@@ -96,7 +97,6 @@ async function seo() {
       // FAQPage javoblari sahifada ko'rinadigan matn bilan bir xil bo'lishi shart.
       assert.deepEqual(faq.mainEntity.map((q) => [q.name, q.acceptedAnswer.text]), m.faqVisible);
     }
-    if (p.path === "/") assert.equal(m.faqVisible.length, 6, "bosh sahifada 6 ta savol");
     for (const i of m.imgs) assert.ok(i.w && i.h && i.alt, `${p.path}: ${i.src} — width/height/alt`);
     assert.deepEqual(m.current, p.path === "/" ? ["/"] : p.menyuda === false ? [] : [p.path], `${p.path}: aria-current`);
     headerRef ??= m.header; footerRef ??= m.footer;
@@ -140,13 +140,10 @@ async function seo() {
   assert.ok(!/\+998|@gmail|@mail/.test(llms), "llms.txt'da telefon/email bo'lmasin");
 
   // Eski bitta sahifali manzillar yangi joyga olib boradi; o'zgarmasligi kerak bo'lgan manzillar joyida.
-  for (const [from, to] of [["/#ariza", "/boglanish/"], ["/#kalkulyator", "/narxlar/#kalkulyator"], ["/#ishlar", "/loyihalar/"], ["/#keys", "/loyihalar/#keys"]]) {
+  for (const [from, to] of [["/#ariza", "/boglanish/"], ["/#kalkulyator", "/narxlar/#kalkulyator"], ["/#ishlar", "/loyihalar/"], ["/#keys", "/loyihalar/#keys"], ["/#paketlar", "/narxlar/"], ["/#savollar", "/savollar/"]]) {
     await page.goto(base + from);
     await page.waitForURL(base + to);
   }
-  await page.goto(base + "/#paketlar");
-  assert.equal(await page.locator("#paketlar").count(), 1);
-  assert.equal(new URL(page.url()).pathname, "/");
   for (const p of ["/keys-atoyo.html", "/memory-game/", "/privacy/memory-game.html", "/demo-atoyo.html", "/demo-klinika.html", "/atoyo-pauza/"]) {
     assert.ok(resolve(p), `manzil o'zgarmasligi kerak: ${p}`);
   }
@@ -297,16 +294,16 @@ async function forms(name, viewport) {
   await m.locator("[name=tavsif]").fill("Kiyim do'koniga katalog kerak");
   await m.locator("button[type=submit]").click();
   await page.waitForFunction(() => !document.querySelector("#ariza-form .sent").hidden);
-  assert.equal(posts.at(-1).paket, "Buyurtma");
+  assert.equal(posts.at(-1).paket, "Bilmayman, maslahat kerak");
   assert.equal(await page.locator("#tab-buyurtma").getAttribute("aria-selected"), "true", "yuborilgach tab saqlanadi");
 
-  await m.locator("[name=paket]").selectOption("Internet-do'kon");
+  await m.locator("[name=paket]").selectOption("CRM va hisob tizimi");
   await m.locator("[name=ism]").fill("Dilnoza");
   await m.locator("[name=tel]").fill("+998901234567");
   await m.locator("[name=tavsif]").fill("Oziq-ovqat do'koniga sayt kerak");
   await m.locator("button[type=submit]").click();
   await page.waitForFunction(() => !document.querySelector("#ariza-form .sent").hidden);
-  assert.equal(posts.at(-1).paket, "Internet-do'kon");
+  assert.equal(posts.at(-1).paket, "CRM va hisob tizimi");
 
   // Klaviatura: o'ng strelka — Savol tabi; xizmat tanlovi yashirinadi
   await page.locator("#tab-buyurtma").focus();
@@ -337,7 +334,17 @@ async function forms(name, viewport) {
   await page.locator("#tab-buyurtma").click();
   assert.equal(await m.locator("[name=tavsif]").inputValue(), "Do'konimga sayt kerak");
   await page.goto(base + "/boglanish/?tur=buyurtma&paket=" + encodeURIComponent("Android ilova"));
-  assert.equal(await m.locator("[name=paket]").inputValue(), "Android ilova");
+  assert.equal(await m.locator("[name=paket]").inputValue(), "Sayt, bot yoki ilova");
+  assert.equal(await m.locator("[name=tavsif]").inputValue(), "Android ilova: ");
+
+  // Slayder tugmasi suradi, "Tepaga" tugmasi pastda chiqadi va tepaga qaytaradi
+  await page.goto(base + "/");
+  assert.equal(await page.locator(".to-top").isVisible(), false);
+  await page.locator("[data-dir='1']").click();
+  await page.waitForFunction(() => document.querySelector(".slides").scrollLeft > 100);
+  await page.evaluate(() => window.scrollTo({ top: document.body.scrollHeight, behavior: "instant" }));
+  await page.locator(".to-top.show").click();
+  await page.waitForFunction(() => window.scrollY === 0);
 
   // --- So'rovnoma: bo'sh ketmaydi, saqlanadi, guruhlanib /sorovnoma ga ketadi, keyin tozalanadi ---
   await page.goto(base + "/sorovnoma/");

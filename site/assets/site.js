@@ -13,7 +13,10 @@
       "#kalkulyator": "/narxlar/#kalkulyator",
       "#ishlar": "/loyihalar/",
       "#keys": "/loyihalar/#keys",
-      "#botlar": "/loyihalar/#botlar"
+      "#botlar": "/loyihalar/#botlar",
+      "#paketlar": "/narxlar/",
+      "#savollar": "/savollar/",
+      "#qanday-ishlaydi": "/xizmatlar/#qanday-ishlaydi"
     };
     var to = map[location.hash];
     if (to) location.replace(to);
@@ -52,6 +55,65 @@
       if (nav.classList.contains("open") && !e.target.closest("#main-nav, #menu-btn")) set(false);
     });
     window.matchMedia("(min-width: 900px)").addEventListener("change", function (m) { if (m.matches) set(false); });
+  })();
+
+  // Slayder: surish CSS scroll-snap bilan, tugmalar qo'shimcha.
+  $$("[data-slider]").forEach(function (box) {
+    var list = $(".slides", box);
+    var btns = $$("[data-dir]", box);
+    function upd() {
+      btns[0].disabled = list.scrollLeft < 4;
+      btns[1].disabled = list.scrollLeft + list.clientWidth > list.scrollWidth - 4;
+    }
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        list.scrollBy({ left: Number(b.dataset.dir) * (list.firstElementChild.offsetWidth + 16) });
+      });
+    });
+    list.addEventListener("scroll", upd, { passive: true });
+    window.addEventListener("resize", upd);
+    upd();
+  });
+
+  // Nusxalash tugmasi.
+  $$("[data-copy]").forEach(function (b) {
+    var asl = b.textContent;
+    b.addEventListener("click", function () {
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(b.dataset.copy).then(function () {
+        b.textContent = "Nusxalandi";
+        setTimeout(function () { b.textContent = asl; }, 1600);
+      }, function () { /* ruxsat berilmasa raqam ko'rinib turadi */ });
+    });
+  });
+
+  // Tepaga tugmasi (halqa o'qilgan qismni ko'rsatadi) va yo'l chizig'i (--p: 0..1).
+  (function () {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "to-top";
+    btn.setAttribute("aria-label", "Tepaga qaytish");
+    btn.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><circle class="ring" cx="24" cy="24" r="22" pathLength="1"/><path d="M24 32V17M17 23l7-7 7 7"/></svg>';
+    document.body.appendChild(btn);
+    btn.addEventListener("click", function () { window.scrollTo({ top: 0 }); });
+    var roads = $$("[data-road]");
+    var kutmoqda = false;
+    function upd() {
+      kutmoqda = false;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      btn.style.setProperty("--p", max > 0 ? Math.min(1, window.scrollY / max).toFixed(3) : 0);
+      btn.classList.toggle("show", window.scrollY > window.innerHeight * 0.7);
+      roads.forEach(function (el) {
+        var k = el.getBoundingClientRect();
+        var p = Math.max(0, Math.min(1, (window.innerHeight * 0.75 - k.top) / k.height));
+        el.style.setProperty("--p", p.toFixed(3));
+        $$("li", el).forEach(function (li, i, all) { li.classList.toggle("on", p >= i / all.length + 0.02); });
+      });
+    }
+    function sora() { if (!kutmoqda) { kutmoqda = true; requestAnimationFrame(upd); } }
+    window.addEventListener("scroll", sora, { passive: true });
+    window.addEventListener("resize", sora);
+    upd();
   })();
 
   // Paketlar accordion: JS bo'lmasa hammasi ochiq va o'qiladi.
@@ -210,7 +272,14 @@
     var xabar = q.get("xabar");
     if (xabar && !ta.value.trim()) ta.value = xabar.slice(0, 800);
     var paket = q.get("paket");
-    if (paket && form.elements.paket) form.elements.paket.value = paket;
+    // Eski havolalar aniq xizmat nomi bilan keladi: yo'nalish tanlanadi, nomi matnga yoziladi.
+    var YON = { "Savdo va ombor hisobi": "CRM va hisob tizimi", "Dastur ishlab chiqish": "Muammoga qarab dastur" };
+    if (paket && form.elements.paket) {
+      var sel = form.elements.paket;
+      var bor = $$("option", sel).some(function (o) { return o.value === paket; });
+      sel.value = bor ? paket : YON[paket] || "Sayt, bot yoki ilova";
+      if (!bor && !ta.value.trim()) ta.value = paket + ": ";
+    }
     return {
       extra: function (d) {
         if (tur.value === "savol") return { paket: "Savol" };
