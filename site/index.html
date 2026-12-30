@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NafiSoft — sayt, Telegram bot va mobil ilova | Qo'qon</title>
-<meta name="description" content="NafiSoft: do'koningiz uchun buyurtma sayti va Telegram bot — katalog, savat, admin panel, buyurtma darhol Telegram'ga. Ishlab turgan loyihalar, narx 1,5 mln so'mdan.">
+<title>NafiSoft — CRM, hisob tizimi, sayt va Telegram bot | Qo'qon</title>
+<meta name="description" content="NafiSoft: o'quv markaz va do'konlar uchun CRM va hisob tizimi. Sayt, Telegram bot, Android ilova va AI ulash. Mijoz, to'lov va qarzlar bir joyda ko'rinadi.">
 <link rel="canonical" href="https://nafisoft.uz/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uz_UZ">
 <meta property="og:site_name" content="NafiSoft">
 <meta property="og:url" content="https://nafisoft.uz/">
-<meta property="og:title" content="NafiSoft — sayt, Telegram bot va mobil ilova | Qo'qon">
-<meta property="og:description" content="NafiSoft: do'koningiz uchun buyurtma sayti va Telegram bot — katalog, savat, admin panel, buyurtma darhol Telegram'ga. Ishlab turgan loyihalar, narx 1,5 mln so'mdan.">
+<meta property="og:title" content="NafiSoft — CRM, hisob tizimi, sayt va Telegram bot | Qo'qon">
+<meta property="og:description" content="NafiSoft: o'quv markaz va do'konlar uchun CRM va hisob tizimi. Sayt, Telegram bot, Android ilova va AI ulash. Mijoz, to'lov va qarzlar bir joyda ko'rinadi.">
 <meta property="og:image" content="https://nafisoft.uz/img/atoyo-bosh.webp">
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="450">
@@ -39,8 +39,15 @@
   "@id": "https://nafisoft.uz/#service",
   "name": "NafiSoft",
   "url": "https://nafisoft.uz/",
-  "description": "Do'kon va kichik biznes uchun buyurtma sayti, Telegram bot, admin panel va Android ilova.",
+  "description": "O'quv markaz va do'konlar uchun CRM va hisob tizimi, sayt, Telegram bot va Android ilova.",
   "image": "https://nafisoft.uz/img/atoyo-bosh.webp",
+  "telephone": "+998908545603",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Turkman 34",
+    "addressLocality": "Qo'qon",
+    "addressCountry": "UZ"
+  },
   "priceRange": "1,5 mln so'mdan",
   "currenciesAccepted": "UZS",
   "paymentAccepted": "Naqd, karta",
@@ -190,6 +197,7 @@
         <li><a href="/xizmatlar/">Xizmatlar</a></li>
         <li><a href="/narxlar/">Narxlar</a></li>
         <li><a href="/loyihalar/">Loyihalar</a></li>
+        <li><a href="/kompaniya/">Kompaniya</a></li>
         <li><a href="/savollar/">Savollar</a></li>
         <li class="nav-cta"><a href="/boglanish/">Ariza qoldirish</a></li>
       </ul>
@@ -210,246 +218,131 @@
 <main id="main">
 <section class="hero">
     <div class="wrap">
-      <span class="eyebrow">Do'konlar uchun · sayt + Telegram bot</span>
-      <h1>Do'koningiz uchun <br><span>buyurtma sayti <br>va Telegram bot</span></h1>
-      <p class="hero-text">Mijoz katalogni ko'radi, narxni o'zi biladi va buyurtma beradi — buyurtma darhol Telegram'ingizga keladi.
-        Ishlab turgan loyihalarimni ko'ring — yoqqanini do'koningizga moslab qilaman.</p>
+      <span class="eyebrow">O'quv markaz va do'konlar uchun</span>
+      <h1>Biznesingiz hisobi <br><span>bitta tizimda</span></h1>
+      <p class="hero-text">Mijozlar, to'lovlar va qarzlar bir joyda ko'rinadi. CRM va hisob tizimini ishingizga moslab ishlab chiqamiz.</p>
       <div class="actions">
-        <a class="btn btn-primary btn-lg" href="/boglanish/">Ariza qoldirish</a>
-        <a class="btn btn-ghost btn-lg" href="/loyihalar/">Ishlab turgan loyihalar</a>
+        <a class="btn btn-primary btn-lg" href="/boglanish/">Loyihani muhokama qilish</a>
+        <a class="btn btn-ghost btn-lg" href="/loyihalar/">Loyihalarni ko'rish</a>
       </div>
-      <ul class="trust">
-        <li><span><b>Atoyo Santexnika</b> — Qo'qondagi santexnika do'koni uchun qilingan tizim</span></li>
-        <li><span><b>16 dan ortiq Telegram bot</b> — bir qismini ochib, o'zingiz sinab ko'rasiz</span></li>
-        <li><span><b>1 kunda narx va muddat</b> — vazifangizni ko'rib chiqib, aniq aytaman</span></li>
-      </ul>
-      <figure class="shot">
-        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-        <img src="/img/atoyo-hero.webp" width="1392" height="1044" fetchpriority="high" decoding="async" alt="Atoyo Santexnika saytining bosh sahifasi: katalog toifalari va bosh banner">
-        <figcaption>Haqiqiy ish: Atoyo Santexnika sayti (namuna ma'lumotlar bilan). <a href="/demo-atoyo.html" target="_blank" rel="noopener">Ochib ko'rish →</a></figcaption>
+      <figure class="crm-mock" role="img" aria-label="Namuna ko'rinish: oylik tushum grafigi, to'lovlar va qarzdorlar ro'yxati">
+        <div class="cm-top" aria-hidden="true"><b>Bugun</b><span>Namuna</span></div>
+        <div class="cm-stats" aria-hidden="true"><div><small>Tushum</small><b>4,2 mln</b></div><div><small>Yangi mijoz</small><b>7</b></div><div class="cm-debt"><small>Qarz</small><b>1,1 mln</b></div></div>
+        <div class="cm-bars" aria-hidden="true"><i style="--h:38%"></i><i style="--h:55%"></i><i style="--h:46%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:84%"></i><i style="--h:100%"></i></div>
+        <ul class="cm-list" aria-hidden="true"><li><span>Ingliz tili, 2-guruh</span><b>To'landi</b></li><li><span>Matematika, 1-guruh</span><b class="wait">3 kun qoldi</b></li><li><span>Ulgurji buyurtma</span><b>To'landi</b></li></ul>
+        <figcaption>Namuna ko'rinish, ma'lumotlar o'ylab topilgan.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="soft" id="nega">
+  <section class="soft" id="xizmatlar">
     <div class="wrap">
-      <h2>Savdo Telegram'da bo'lsa, tanish muammolar</h2>
-      <p class="lead">Atoyo do'konida ham shunday edi — tizim aynan shularni hal qilish uchun qilingan.</p>
-      <div class="pains">
-        <div class="pain"><span class="was">Oldin</span><h3>«Narxi qancha?» — kun bo'yi</h3><p>Mijoz narxni bilish uchun yozadi, sotuvchi bir xil savolga qayta-qayta javob beradi.</p></div>
-        <div class="pain"><span class="was">Oldin</span><h3>Buyurtma qo'lda yoziladi</h3><p>Daftar yoki chatda yo'qoladi, kim nima buyurtma qilgani chalkashib ketadi.</p></div>
-        <div class="pain"><span class="was">Oldin</span><h3>Kanalda eski narx qoladi</h3><p>Narx o'zgaradi, lekin eski post turaveradi — mijoz bilan tushunmovchilik.</p></div>
-      </div>
-      <p class="solution"><b>Yechim:</b> mijoz narxni katalogda o'zi ko'radi, buyurtma o'zi Telegram'ga tushadi, narx bir joyda o'zgaradi.</p>
-    </div>
-  </section>
-
-  <section id="xizmatlar">
-    <div class="wrap">
-      <h2>Nima qilib beraman</h2>
-      <p class="lead">Do'kondan boshlab, kerak bo'lsa ilova va ombor hisobigacha.</p>
-      <div class="svc-list">
-        <article class="svc">
-          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#bot"/></svg></span>
-          <h3>Oddiy Telegram bot</h3>
-          <p>Savollarga javob beradi, ariza yig'adi.</p>
-          <p class="price">≈ 1,5 mln so'm<small>dan · 3–7 kun</small></p>
-          <a class="more" href="/xizmatlar/#bot">Batafsil →</a>
-        </article>
-        <article class="svc">
-          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#menyu"/></svg></span>
-          <h3>Bot + ichki menyu (mini ilova)</h3>
-          <p>Restoran menyusi yoki katalog Telegram ichida: tanlaydi, savatga soladi, buyurtma beradi.</p>
-          <p class="price">≈ 4,5 mln so'm<small>dan · 2–3 hafta</small></p>
-          <a class="more" href="/xizmatlar/#menyu">Batafsil →</a>
-        </article>
-        <article class="svc">
-          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#sayt"/></svg></span>
-          <h3>Bir sahifali sayt</h3>
-          <p>Biznesingiz haqida chiroyli sahifa: xizmatlar, narxlar, manzil, ariza formasi.</p>
-          <p class="price">≈ 3 mln so'm<small>dan · 5–10 kun</small></p>
-          <a class="more" href="/xizmatlar/#sayt">Batafsil →</a>
-        </article>
-        <article class="svc">
-          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dokon"/></svg></span>
-          <h3>Internet-do'kon</h3>
-          <p>Mahsulotlar, qidiruv, savat, buyurtma va o'zingiz boshqaradigan admin panel.</p>
-          <p class="price">≈ 8 mln so'm<small>dan · 3–5 hafta</small></p>
-          <a class="more" href="/xizmatlar/#dokon">Batafsil →</a>
-        </article>
-        <article class="svc">
-          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#android"/></svg></span>
-          <h3>Android ilova</h3>
-          <p>Do'kon yoki xizmatingiz uchun telefon ilovasi, Play Market'ga joylab beraman.</p>
-          <p class="price">≈ 5 mln so'm<small>dan · 3–6 hafta</small></p>
-          <a class="more" href="/xizmatlar/#android">Batafsil →</a>
-        </article>
-        <article class="svc">
-          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#hisob"/></svg></span>
-          <h3>Savdo va ombor hisobi</h3>
-          <p>Kirim-chiqim, qoldiq, kassa, hisobot — bitta joyda.</p>
-          <p class="price">≈ 12 mln so'm<small>dan · 1–2 oy</small></p>
-          <a class="more" href="/xizmatlar/#hisob">Batafsil →</a>
-        </article>
-        <article class="svc">
-          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dastur"/></svg></span>
-          <h3>Dastur ishlab chiqish</h3>
-          <p>Avval muammoingizni o'rganaman, keyin nima kerakligini birga tanlaymiz: sayt, bot, ilova yoki alohida dastur.</p>
-          <p class="price">Narxi vazifaga qarab<small>ko'rib chiqib, 1 kunda aytaman</small></p>
-          <a class="more" href="/xizmatlar/#dastur">Batafsil →</a>
-        </article>
+      <h2>Nima ishlab chiqamiz</h2>
+      <p class="lead">To'rt yo'nalish. Qaysi biri kerakligini bilmasangiz ham yozavering.</p>
+      <div class="dirs">
+        <a class="dir" href="/xizmatlar/#crm">
+          <img src="/assets/ikon-crm.svg" width="96" height="96" alt="CRM va hisob tizimlari belgisi">
+          <span class="dir-no" aria-hidden="true">01</span>
+          <h3>CRM va hisob tizimlari</h3>
+          <p>O'quv markaz va do'konlar uchun: mijozlar, to'lovlar, qarzlar, ombor va kassa.</p>
+        </a>
+        <a class="dir" href="/xizmatlar/#dastur">
+          <img src="/assets/ikon-dastur.svg" width="96" height="96" alt="Muammoga qarab dastur belgisi">
+          <span class="dir-no" aria-hidden="true">02</span>
+          <h3>Muammoga qarab dastur</h3>
+          <p>Avval ishingiz qayerda qiynalayotganini o'rganamiz, keyin yechimni birga tanlaymiz.</p>
+        </a>
+        <a class="dir" href="/xizmatlar/#dokon">
+          <img src="/assets/ikon-sayt.svg" width="96" height="96" alt="Sayt, bot va ilova belgisi">
+          <span class="dir-no" aria-hidden="true">03</span>
+          <h3>Sayt, bot va ilova</h3>
+          <p>Internet-do'kon, Telegram bot, mini ilova, bir sahifali sayt va Android ilova.</p>
+        </a>
+        <a class="dir" href="/xizmatlar/#ai">
+          <img src="/assets/ikon-ai.svg" width="96" height="96" alt="AI va avtomatlashtirish belgisi">
+          <span class="dir-no" aria-hidden="true">04</span>
+          <h3>AI va avtomatlashtirish</h3>
+          <p>Har kuni takrorlanadigan ishni dastur bajaradi, AI esa matn va rasmda yordam beradi.</p>
+        </a>
+        <a class="dir dir-ask" href="/boglanish/?tur=buyurtma&amp;paket=Bilmayman%2C%20maslahat%20kerak">
+          <img src="/assets/ikon-maslahat.svg" width="96" height="96" alt="Maslahat belgisi">
+          <h3>Bilmayman, maslahat kerak</h3>
+          <p>Shunday ham bo'ladi. Ishingizni aytib bering, nima kerakligini birga aniqlaymiz.</p>
+        </a>
       </div>
     </div>
   </section>
 
-  <section class="soft" id="qanday-ishlaydi">
+  <section id="loyihalar">
     <div class="wrap">
-      <div class="feature">
-        <div>
-          <p class="kicker">Buyurtma</p>
-          <h2>Buyurtma darhol Telegram'ga keladi</h2>
-          <p>Har buyurtma sizga yoki xodimlar guruhiga tushadi: kim, nima, qancha va telefon raqami.
-            Ostida tugmalar — «Qabul qilish», «Yetkazishda», «Yakunlandi». Bosilsa, mijoz ham holatni ko'radi.</p>
-          <ul class="list">
-            <li>Saytdan ham, botdan ham buyurtma bir joyga keladi</li>
-            <li>Ro'yxatdan o'tmasdan buyurtma berish mumkin</li>
-          </ul>
-        </div>
-        <div class="tg-mock" role="img" aria-label="Sxema: Telegram guruhiga kelgan buyurtma xabari va holat tugmalari">
-          <div class="tg-head"><span class="tg-ava" aria-hidden="true">B</span><div><b>Do'kon buyurtmalari</b><span>guruh · bot</span></div></div>
-          <div class="tg-msg">
-            <p><b>🛒 Yangi buyurtma</b></p>
-            <p class="muted">Mijoz: Namuna · +998 00 000 00 00</p>
-            <p>Sharli kran 1/2 — 2 dona</p>
-            <p>PPR quvur 20mm — 10 dona</p>
-            <p><b>Jami: namuna summa</b></p>
-          </div>
-          <div class="tg-keys" aria-hidden="true"><span>Qabul qilish</span><span>Yetkazishda</span><span>Yakunlandi</span></div>
-          <p class="tg-note">Sxema (namuna ma'lumot). Tugmalar Atoyo'dagi bilan bir xil.</p>
-        </div>
+      <h2>Loyihalar</h2>
+      <p class="lead">Kartani bosing, loyihaning o'zi ochiladi.</p>
+      <div class="slider" data-slider>
+        <ul class="slides" tabindex="0" aria-label="Loyihalar slayderi">
+          <li class="slide">
+            <a href="https://organick-e1c5a.web.app" target="_blank" rel="noopener">
+              <img src="/img/organick.webp" width="960" height="540" loading="lazy" decoding="async" alt="Organick bosh sahifasi: oziq-ovqat do'koni banneri">
+              <span class="slide-text"><b>Organick</b><span class="badge">Ishlayapti</span><span class="slide-desc">Oziq-ovqat do'koni: uch tilli katalog, savat va admin panel.</span></span>
+            </a>
+          </li>
+          <li class="slide">
+            <a href="https://memory.nafisoft.uz/" target="_blank" rel="noopener">
+              <img src="/img/memory-game.webp" width="800" height="450" loading="lazy" decoding="async" alt="Memory Game: bosh sahifa va telefondagi o'yin menyusi">
+              <span class="slide-text"><b>Memory Game</b><span class="badge">Google Play'da</span><span class="slide-desc">Xotira o'yini: turnir, bosslar va olmos bellashuvi.</span></span>
+            </a>
+          </li>
+          <li class="slide">
+            <a href="https://lahza-app.uz" target="_blank" rel="noopener">
+              <img src="/img/lahza.webp" width="800" height="450" loading="lazy" decoding="async" alt="Lahza: bosh sahifa va telefondagi lenta ko'rinishi">
+              <span class="slide-text"><b>Lahza</b><span class="badge">Google Play'da</span><span class="slide-desc">Rasm va video ulashish ilovasi.</span></span>
+            </a>
+          </li>
+          <li class="slide">
+            <a href="https://vodiy.nafisoft.uz" target="_blank" rel="noopener">
+              <img src="/img/vodiy.webp" width="960" height="540" loading="lazy" decoding="async" alt="Vodiy: Tirik Shahar — 3D bozor darvozasi va o'yinni boshlash tugmasi">
+              <span class="slide-text"><b>Vodiy: Tirik Shahar</b><span class="badge">Yopiq sinov</span><span class="slide-desc">Qo'qon haqidagi onlayn 3D o'yin.</span></span>
+            </a>
+          </li>
+          <li class="slide">
+            <a href="https://kidswear.nafisoft.uz" target="_blank" rel="noopener">
+              <img src="/img/kidswear.webp" width="960" height="540" loading="lazy" decoding="async" alt="KidsWear bosh sahifasi: bolalar kiyimi banneri va toifalar">
+              <span class="slide-text"><b>KidsWear</b><span class="badge">Qurilmoqda</span><span class="slide-desc">Bolalar kiyimi do'koni: sayt va Android ilova.</span></span>
+            </a>
+          </li>
+          <li class="slide">
+            <a href="https://gashtak-app.uz" target="_blank" rel="noopener">
+              <img src="/img/gashtak.webp" width="960" height="540" loading="lazy" decoding="async" alt="Gashtak sayti: o'zbekcha messenjer tanishtiruvi">
+              <span class="slide-text"><b>Gashtak</b><span class="badge">Beta</span><span class="slide-desc">O'zbek tilidagi messenjer.</span></span>
+            </a>
+          </li>
+        </ul>
+        <div class="slider-nav"><button class="icon-btn" type="button" data-dir="-1" aria-label="Oldingi loyiha">←</button><button class="icon-btn" type="button" data-dir="1" aria-label="Keyingi loyiha">→</button></div>
       </div>
-
-      <div class="feature flip">
-        <div>
-          <p class="kicker">Katalog</p>
-          <h2>Mijoz narxni o'zi ko'radi</h2>
-          <p>Toifalar, qidiruv, filtr va savat. Mahsulot ko'p bo'lsa ham tez topiladi — Atoyo sayti 10 000 dan ortiq mahsulotga mo'ljallab qilingan.</p>
-          <ul class="list">
-            <li>Telefonda ham, kompyuterda ham qulay</li>
-            <li>Xohlasangiz — Telegram ichida ham katalog (mini ilova)</li>
-          </ul>
-        </div>
-        <figure class="shot">
-          <img src="/img/atoyo-katalog.webp" width="960" height="540" loading="lazy" decoding="async" alt="Atoyo katalog sahifasi: toifalar, qidiruv va mahsulot kartalari">
-          <figcaption>Atoyo katalogi — haqiqiy sayt renderi, ma'lumotlar namuna.</figcaption>
-        </figure>
-      </div>
-
-      <div class="feature">
-        <div>
-          <p class="kicker">Admin panel</p>
-          <h2>Narx va buyurtmani o'zingiz boshqarasiz</h2>
-          <p>Mahsulot, narx, qoldiq va buyurtmalar bir joyda. Narx bir marta o'zgartiriladi — sayt, bot, ilova va kanalda bir xil bo'ladi.</p>
-          <ul class="list">
-            <li>Buyurtma holatlari: kutilmoqda, qabul qilindi, yetkazilmoqda, yakunlandi</li>
-            <li>Katalogni Excel'dan yuklash</li>
-          </ul>
-        </div>
-        <figure class="shot">
-          <img src="/img/atoyo-buyurtmalar.webp" width="960" height="540" loading="lazy" decoding="async" alt="Atoyo admin paneli: buyurtmalar ro'yxati va holat tugmalari">
-          <figcaption>Atoyo admin paneli, buyurtmalar bo'limi — namuna ma'lumotlar.</figcaption>
-        </figure>
-      </div>
+      <p class="section-foot"><a href="/loyihalar/">Barcha loyihalar →</a></p>
     </div>
   </section>
 
-  <section id="tartib">
+  <section class="soft" id="tartib">
     <div class="wrap">
       <h2>4 qadamda ishga tushamiz</h2>
-      <p class="lead">Har qadam oldindan aytiladi — kutilmagan narx yoki muddat yo'q.</p>
-      <ol class="steps">
-        <li><b>Loyihalarni ko'rasiz</b><span>Ishlab turgan loyihalarni ochib ko'rasiz, yoqqanini va nima kerakligini aytasiz</span></li>
-        <li><b>Kelishamiz</b><span>Nima qilinadi, muddat va narx — yozma. 50% oldindan</span></li>
-        <li><b>Qilaman, ko'rsatib boraman</b><span>Har bosqichda natijani ko'rib turasiz</span></li>
-        <li><b>Ishga tushiraman</b><span>Domenga joylab, qanday ishlatishni o'rgataman. Qolgan 50% shu yerda</span></li>
+      <ol class="steps road" data-road>
+        <li><b>Gaplashamiz</b><span>Ishingiz qanday yurishini va qayerda qiynalayotganingizni aytasiz</span></li>
+        <li><b>Kelishamiz</b><span>Nima qilinadi, narx va muddat yozma. 50% oldindan</span></li>
+        <li><b>Quramiz va ko'rsatamiz</b><span>Har bosqichda natijani ko'rib turasiz</span></li>
+        <li><b>Ishga tushiramiz</b><span>Qanday ishlatishni o'rgatamiz. Qolgan 50% shu yerda</span></li>
       </ol>
-    </div>
-  </section>
-
-  <section class="soft" id="paketlar">
-    <div class="wrap">
-      <h2>Narxlar</h2>
-      <p class="lead">Taxminiy, o'rtacha narx. Aniq narx loyihaning hajmiga qarab — vazifangizni ko'rib chiqib, 1 kun ichida aniq narx va muddatni aytaman.</p>
-      <div class="prices">
-        <div class="price-card">
-          <b>Oddiy Telegram bot</b>
-          <span class="sum-big">≈ 1,5 mln <small>so'mdan</small></span>
-          <span>Muddat: ≈ 3–7 kun</span>
-        </div>
-        <div class="price-card">
-          <b>Bir sahifali sayt</b>
-          <span class="sum-big">≈ 3 mln <small>so'mdan</small></span>
-          <span>Muddat: ≈ 5–10 kun</span>
-        </div>
-        <div class="price-card">
-          <b>Bot + ichki menyu (mini ilova)</b>
-          <span class="sum-big">≈ 4,5 mln <small>so'mdan</small></span>
-          <span>Muddat: ≈ 2–3 hafta</span>
-        </div>
-        <div class="price-card hl"><span class="tag-hl">Do'kon uchun</span>
-          <b>Internet-do'kon</b>
-          <span class="sum-big">≈ 8 mln <small>so'mdan</small></span>
-          <span>Muddat: ≈ 3–5 hafta</span>
-        </div>
-      </div>
-      <div class="section-foot">
-        <a class="btn btn-primary" href="/narxlar/">Barcha narxlar va kalkulyator</a>
-        <p>Server va domen to'lovi — mijoz hisobidan.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="savollar">
-    <div class="wrap">
-      <h2>Ko'p so'raladigan savollar</h2>
-      <div class="faq">
-      <details>
-        <summary>Narxi qancha?</summary>
-        <p>Taxminiy narxlar: oddiy Telegram bot ≈ 1,5 mln so'mdan, bir sahifali sayt ≈ 3 mln so'mdan, bot + ichki menyu ≈ 4,5 mln so'mdan, internet-do'kon ≈ 8 mln so'mdan. Aniq narx ishning hajmiga qarab — vazifangizni ko'rib chiqib, 1 kun ichida aniq narx va muddatni aytaman.</p>
-      </details>
-      <details>
-        <summary>Qancha vaqtda tayyor bo'ladi?</summary>
-        <p>Oddiy bot ≈ 3–7 kun, bir sahifali sayt ≈ 5–10 kun, bot + ichki menyu ≈ 2–3 hafta, internet-do'kon ≈ 3–5 hafta. Aniq muddat kelishuvda yozma belgilanadi.</p>
-      </details>
-      <details>
-        <summary>Ishingizni oldin ko'rsam bo'ladimi?</summary>
-        <p>Ha. <a href="/loyihalar/">Loyihalar</a> sahifasida ishlab turgan loyihalar bor — ochib ko'ring, yoqqanini aytsangiz, shunga o'xshashini sizning biznesingizga moslab qilaman.</p>
-      </details>
-      <details>
-        <summary>Buyurtma qayerga keladi?</summary>
-        <p>Telegram'ingizga: o'zingizga yoki xodimlar guruhiga. Atoyo'da har buyurtma ostida «Qabul qilish», «Yetkazishda», «Yakunlandi» tugmalari bor edi — bosilsa, mijoz ham holatni ko'rardi.</p>
-      </details>
-      <details>
-        <summary>To'lov qanday?</summary>
-        <p>Karta yoki naqd. Yarmi oldindan, yarmi topshirganda.</p>
-      </details>
-      <details>
-        <summary>Domen va server kimda turadi?</summary>
-        <p>Menda. Ularni o'zim ulayman va o'zim qarab turaman — siz har oy serverga pul to'lash, muddatini kuzatish bilan ovora bo'lmaysiz. Server va domen xarajati oylik xizmat to'loviga qo'shiladi.</p>
-      </details>
-      </div>
-      <p class="section-foot"><a href="/savollar/">Barcha savollar →</a></p>
+      <p class="tech"><span>Texnologiyalar:</span> React · React Native · Next.js · NestJS · PostgreSQL · Python · Docker</p>
     </div>
   </section>
 
   <section id="ariza">
     <div class="wrap">
       <div class="cta-box">
-        <h2>Do'koningizga ham shunday tizim kerakmi?</h2>
-        <p>Ishlab turgan loyihalarni ko'ring, yoqqanini tanlang — sizning biznesingizga moslab qilaman.</p>
+        <h2>Vazifangiz bormi? Gaplashamiz</h2>
+        <p>Ikki og'iz yozing yoki qo'ng'iroq qiling. 1 kun ichida narx va muddatni aytamiz.</p>
         <div class="actions">
           <a class="btn btn-primary btn-lg" href="/boglanish/">Ariza qoldirish</a>
-          <a class="btn btn-ghost btn-lg" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram'da yozish</a>
+          <a class="btn btn-ghost btn-lg" href="tel:+998908545603">+998 90 854 56 03</a>
         </div>
       </div>
     </div>
@@ -458,8 +351,10 @@
 
 <footer class="site-footer">
   <div class="wrap foot-row">
-    <p class="foot-copy">© 2026 NafiSoft · Qo'qon</p>
+    <p class="foot-copy">© 2026 NafiSoft</p>
     <ul class="foot-links">
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Turkman%2034%2C%20Qo%27qon" target="_blank" rel="noopener">Qo'qon, Turkman 34</a></li>
+      <li><a href="tel:+998908545603">+998 90 854 56 03</a></li>
       <li><a href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram</a></li>
       <li><a href="https://t.me/NafiSoftUz" target="_blank" rel="noopener">Kanal</a></li>
       <li><a href="https://abdulmajid.uz" target="_blank" rel="noopener">Portfolio</a></li>
