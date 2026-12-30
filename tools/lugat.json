@@ -1,0 +1,2222 @@
+{
+ "NafiSoft: öquv markaz va dökonlar uçun CRM va hisob tizimi. Sayt, Telegram bot, Android ilova va AI ulaş. Mijoz, tölov va qarzlar bir joyda körinadi.": [
+  "NafiSoft: CRM и системы учёта для учебных центров и магазинов. Сайты, Telegram-боты, Android-приложения и AI. Клиенты, оплаты и долги в одном месте.",
+  "NafiSoft: CRM and accounting systems for learning centers and shops. Websites, Telegram bots, Android apps and AI. Clients, payments and debts in one place."
+ ],
+ "NafiSoft — CRM, hisob tizimi, sayt va Telegram bot | Qöqon": [
+  "NafiSoft — CRM, система учёта, сайт и Telegram-бот | Коканд",
+  "NafiSoft — CRM, accounting, websites and Telegram bots | Kokand"
+ ],
+ "NafiSoft": [
+  "NafiSoft",
+  "NafiSoft"
+ ],
+ "Öquv markaz va dökonlar uçun CRM va hisob tizimi, sayt, Telegram bot va Android ilova.": [
+  "CRM и система учёта, сайт, Telegram-бот и Android-приложение для учебных центров и магазинов.",
+  "CRM and accounting systems, websites, Telegram bots and Android apps for learning centers and shops."
+ ],
+ "Qöqon": [
+  "Коканд",
+  "Kokand"
+ ],
+ "1,5 mln sömdan": [
+  "от 1,5 млн сум",
+  "from 1.5M UZS"
+ ],
+ "UZS": [
+  "UZS",
+  "UZS"
+ ],
+ "Naqd, karta": [
+  "Наличные, карта",
+  "Cash, card"
+ ],
+ "Özbekiston": [
+  "Узбекистан",
+  "Uzbekistan"
+ ],
+ "Abdulmajid Sharipov": [
+  "Abdulmajid Sharipov",
+  "Abdulmajid Sharipov"
+ ],
+ "customer service": [
+  "customer service",
+  "customer service"
+ ],
+ "Xizmatlar": [
+  "Услуги",
+  "Services"
+ ],
+ "Oddiy Telegram bot": [
+  "Простой Telegram-бот",
+  "Simple Telegram bot"
+ ],
+ "Savollarga javob beradi, ariza yiğadi.": [
+  "Отвечает на вопросы, собирает заявки.",
+  "Answers questions and collects requests."
+ ],
+ "Bot + içki menyu (mini ilova)": [
+  "Бот + встроенное меню (мини-приложение)",
+  "Bot + in-chat menu (mini app)"
+ ],
+ "Restoran menyusi yoki katalog Telegram içida: tanlaydi, savatga soladi, buyurtma beradi.": [
+  "Меню ресторана или каталог прямо в Telegram: клиент выбирает, кладёт в корзину и заказывает.",
+  "A restaurant menu or catalog inside Telegram: customers choose, add to cart and order."
+ ],
+ "Bir sahifali sayt": [
+  "Одностраничный сайт",
+  "One-page website"
+ ],
+ "Biznesingiz haqida çiroyli sahifa: xizmatlar, narxlar, manzil, ariza formasi.": [
+  "Красивая страница о вашем бизнесе: услуги, цены, адрес, форма заявки.",
+  "A good-looking page about your business: services, prices, address and a request form."
+ ],
+ "Internet-dökon": [
+  "Интернет-магазин",
+  "Online store"
+ ],
+ "Mahsulotlar, qidiruv, savat, buyurtma va özingiz boşqaradigan admin panel.": [
+  "Товары, поиск, корзина, заказы и админ-панель, которой вы управляете сами.",
+  "Products, search, cart, orders and an admin panel you run yourself."
+ ],
+ "Android ilova": [
+  "Android-приложение",
+  "Android app"
+ ],
+ "Dökon yoki xizmatingiz uçun telefon ilovasi, Play Market'ga joylab beramiz.": [
+  "Мобильное приложение для вашего магазина или сервиса, разместим в Play Market.",
+  "A mobile app for your shop or service, published on Google Play by us."
+ ],
+ "Savdo va ombor hisobi": [
+  "Учёт торговли и склада",
+  "Sales and inventory"
+ ],
+ "Kirim-çiqim, qoldiq, kassa, hisobot — bitta joyda.": [
+  "Приход и расход, остатки, касса, отчёты — в одном месте.",
+  "Income and expenses, stock, cash desk and reports in one place."
+ ],
+ "Dastur işlab çiqiş": [
+  "Разработка программы",
+  "Custom software"
+ ],
+ "Avval muammoingizni örganamiz, keyin nima kerakligini birga tanlaymiz: sayt, bot, ilova yoki alohida dastur.": [
+  "Сначала изучаем вашу задачу, потом вместе выбираем решение: сайт, бот, приложение или отдельная программа.",
+  "First we study your problem, then choose the solution together: a website, a bot, an app or custom software."
+ ],
+ "uz": [
+  "ru",
+  "en"
+ ],
+ "NafiSoft logotipi": [
+  "Логотип NafiSoft",
+  "NafiSoft logo"
+ ],
+ "Asosiy menyu": [
+  "Главное меню",
+  "Main menu"
+ ],
+ "Kunduzgi / tungi köriniş": [
+  "Светлая / тёмная тема",
+  "Light / dark theme"
+ ],
+ "Menyuni oçiş": [
+  "Открыть меню",
+  "Open menu"
+ ],
+ "Namuna köriniş: oylik tuşum grafigi, tölovlar va qarzdorlar röyxati": [
+  "Пример экрана: график выручки за месяц, оплаты и список должников",
+  "Sample screen: monthly revenue chart, payments and a list of debtors"
+ ],
+ "CRM va hisob tizimlari belgisi": [
+  "Значок CRM и систем учёта",
+  "CRM and accounting icon"
+ ],
+ "Muammoga qarab dastur belgisi": [
+  "Значок программы под задачу",
+  "Custom software icon"
+ ],
+ "Sayt, bot va ilova belgisi": [
+  "Значок сайта, бота и приложения",
+  "Website, bot and app icon"
+ ],
+ "AI va avtomatlaştiriş belgisi": [
+  "Значок AI и автоматизации",
+  "AI and automation icon"
+ ],
+ "Maslahat belgisi": [
+  "Значок консультации",
+  "Consultation icon"
+ ],
+ "Loyihalar slayderi": [
+  "Слайдер проектов",
+  "Project slider"
+ ],
+ "Organick boş sahifasi: oziq-ovqat dökoni banneri": [
+  "Главная страница Organick: баннер продуктового магазина",
+  "Organick home page: grocery store banner"
+ ],
+ "Memory Game: boş sahifa va telefondagi öyin menyusi": [
+  "Memory Game: главная страница и меню игры на телефоне",
+  "Memory Game: home page and the game menu on a phone"
+ ],
+ "Lahza: boş sahifa va telefondagi lenta körinişi": [
+  "Lahza: главная страница и лента на телефоне",
+  "Lahza: home page and the feed on a phone"
+ ],
+ "Vodiy: Tirik Şahar — 3D bozor darvozasi va öyinni boşlaş tugmasi": [
+  "Vodiy: живой город — ворота 3D-базара и кнопка начала игры",
+  "Vodiy: Living City — 3D bazaar gate and the start button"
+ ],
+ "KidsWear boş sahifasi: bolalar kiyimi banneri va toifalar": [
+  "Главная страница KidsWear: баннер детской одежды и категории",
+  "KidsWear home page: children's clothing banner and categories"
+ ],
+ "Gashtak sayti: özbekça messenjer taniştiruvi": [
+  "Сайт Gashtak: страница узбекского мессенджера",
+  "Gashtak website: an Uzbek messenger"
+ ],
+ "Oldingi loyiha": [
+  "Предыдущий проект",
+  "Previous project"
+ ],
+ "Keyingi loyiha": [
+  "Следующий проект",
+  "Next project"
+ ],
+ "Asosiy qismga ötiş": [
+  "Перейти к содержанию",
+  "Skip to content"
+ ],
+ "Narxlar": [
+  "Цены",
+  "Pricing"
+ ],
+ "Loyihalar": [
+  "Проекты",
+  "Projects"
+ ],
+ "Kompaniya": [
+  "Компания",
+  "Company"
+ ],
+ "Savollar": [
+  "Вопросы",
+  "FAQ"
+ ],
+ "Ariza qoldiriş": [
+  "Оставить заявку",
+  "Send a request"
+ ],
+ "Öquv markaz va dökonlar uçun": [
+  "Для учебных центров и магазинов",
+  "For learning centers and shops"
+ ],
+ "Biznesingiz hisobi": [
+  "Учёт бизнеса",
+  "All your records"
+ ],
+ "bitta tizimda": [
+  "в одной системе",
+  "in one system"
+ ],
+ "Mijozlar, tölovlar va qarzlar bir joyda körinadi. CRM va hisob tizimini işingizga moslab işlab çiqamiz.": [
+  "Клиенты, оплаты и долги видны в одном месте. Разработаем CRM и систему учёта под вашу работу.",
+  "See clients, payments and debts in one place. We build CRM and accounting systems around the way you work."
+ ],
+ "Yangi mijoz": [
+  "Новые клиенты",
+  "New clients"
+ ],
+ "Namuna köriniş, ma'lumotlar öylab topilgan.": [
+  "Пример экрана, данные вымышлены.",
+  "Sample screen with made-up data."
+ ],
+ "Nima işlab çiqamiz": [
+  "Что мы разрабатываем",
+  "What we build"
+ ],
+ "Tört yönaliş. Qaysi biri kerakligini bilmasangiz ham yozavering.": [
+  "Четыре направления. Если не знаете, что именно нужно, всё равно напишите.",
+  "Four areas. Not sure which one you need? Write to us anyway."
+ ],
+ "CRM va hisob tizimlari": [
+  "CRM и системы учёта",
+  "CRM and accounting systems"
+ ],
+ "Öquv markaz va dökonlar uçun: mijozlar, tölovlar, qarzlar, ombor va kassa.": [
+  "Для учебных центров и магазинов: клиенты, оплаты, долги, склад и касса.",
+  "For learning centers and shops: clients, payments, debts, stock and cash desk."
+ ],
+ "Muammoga qarab dastur": [
+  "Программа под задачу",
+  "Software for your problem"
+ ],
+ "Avval işingiz qayerda qiynalayotganini örganamiz, keyin yeçimni birga tanlaymiz.": [
+  "Сначала выясняем, где работа буксует, потом вместе выбираем решение.",
+  "First we find out where your work gets stuck, then choose the solution together."
+ ],
+ "Sayt, bot va ilova": [
+  "Сайт, бот и приложение",
+  "Websites, bots and apps"
+ ],
+ "Internet-dökon, Telegram bot, mini ilova, bir sahifali sayt va Android ilova.": [
+  "Интернет-магазин, Telegram-бот, мини-приложение, одностраничный сайт и Android-приложение.",
+  "Online stores, Telegram bots, mini apps, one-page websites and Android apps."
+ ],
+ "AI va avtomatlaştiriş": [
+  "AI и автоматизация",
+  "AI and automation"
+ ],
+ "Har kuni takrorlanadigan işni dastur bajaradi, AI esa matn va rasmda yordam beradi.": [
+  "Ежедневную рутину выполняет программа, а AI помогает с текстами и изображениями.",
+  "Software handles the daily routine, and AI helps with text and images."
+ ],
+ "Bilmayman, maslahat kerak": [
+  "Не знаю, нужна консультация",
+  "Not sure, I need advice"
+ ],
+ "Şunday ham böladi. Işingizni aytib bering, nima kerakligini birga aniqlaymiz.": [
+  "Так тоже бывает. Расскажите о своей работе, и мы вместе определим, что нужно.",
+  "That happens too. Tell us about your work and we will figure it out together."
+ ],
+ "Kartani bosing, loyihaning özi oçiladi.": [
+  "Нажмите на карточку, откроется сам проект.",
+  "Click a card to open the project itself."
+ ],
+ "Barça loyihalar →": [
+  "Все проекты →",
+  "All projects →"
+ ],
+ "4 qadamda işga tuşamiz": [
+  "Запуск за 4 шага",
+  "Launch in 4 steps"
+ ],
+ "Texnologiyalar:": [
+  "Технологии:",
+  "Technologies:"
+ ],
+ "React · React Native · Next.js · NestJS · PostgreSQL · Python · Docker": [
+  "React · React Native · Next.js · NestJS · PostgreSQL · Python · Docker",
+  "React · React Native · Next.js · NestJS · PostgreSQL · Python · Docker"
+ ],
+ "Vazifangiz bormi? Gaplaşamiz": [
+  "Есть задача? Давайте обсудим",
+  "Have a task in mind? Let's talk"
+ ],
+ "Ikki oğiz yozing yoki qönğiroq qiling. 1 kun içida narx va muddatni aytamiz.": [
+  "Напишите пару слов или позвоните. В течение 1 дня назовём цену и срок.",
+  "Send a few words or call. We will reply with a price and a timeline within 1 day."
+ ],
+ "© 2026 NafiSoft": [
+  "© 2026 NafiSoft",
+  "© 2026 NafiSoft"
+ ],
+ "Telegram": [
+  "Telegram",
+  "Telegram"
+ ],
+ "Kanal": [
+  "Канал",
+  "Channel"
+ ],
+ "Portfolio": [
+  "Портфолио",
+  "Portfolio"
+ ],
+ "GitHub": [
+  "GitHub",
+  "GitHub"
+ ],
+ "Telegram bot (1,5 mln sömdan), bir sahifali sayt, bot içida menyu, internet-dökon, Android ilova va ombor hisobi: nima qilinadi, kimga mos, muddat va narx.": [
+  "Telegram-бот (от 1,5 млн сум), одностраничный сайт, меню в боте, интернет-магазин, Android-приложение и складской учёт: что входит, сроки и цены.",
+  "Telegram bots (from 1.5M UZS), one-page websites, in-bot menus, online stores, Android apps and inventory: what's included, timelines and prices."
+ ],
+ "Xizmatlar: Telegram bot, buyurtma sayti, internet-dökon, Android ilova": [
+  "Услуги: Telegram-бот, интернет-магазин, Android-приложение",
+  "Services: Telegram bots, online stores, Android apps"
+ ],
+ "Boş sahifa": [
+  "Главная",
+  "Home"
+ ],
+ "Breadcrumb": [
+  "Навигационная цепочка",
+  "Breadcrumb"
+ ],
+ "Sxema: Telegram guruhiga kelgan buyurtma xabari va holat tugmalari": [
+  "Схема: сообщение о заказе в группе Telegram и кнопки статуса",
+  "Diagram: an order message in a Telegram group with status buttons"
+ ],
+ "Atoyo katalog sahifasi: toifalar, qidiruv va mahsulot kartalari": [
+  "Каталог Atoyo: категории, поиск и карточки товаров",
+  "Atoyo catalog: categories, search and product cards"
+ ],
+ "Atoyo admin paneli: buyurtmalar röyxati va holat tugmalari": [
+  "Админ-панель Atoyo: список заказов и кнопки статуса",
+  "Atoyo admin panel: order list and status buttons"
+ ],
+ "Xizmatlar: CRM, sayt, Telegram bot va AI": [
+  "Услуги: CRM, сайт, Telegram-бот и AI",
+  "Services: CRM, websites, Telegram bots and AI"
+ ],
+ "Har xizmat — nima qilinadi, kimga mos, muddat va taxminiy narx. Qaysi biri kerakligini bilmasangiz, yozing — birga tanlaymiz.": [
+  "По каждой услуге — что делаем, кому подходит, срок и примерная цена. Не знаете, что выбрать, — напишите, подберём вместе.",
+  "For each service: what we do, who it suits, the timeline and an approximate price. Not sure which one? Write to us and we'll choose together."
+ ],
+ "CRM: öquv markaz va dökon": [
+  "CRM: учебный центр и магазин",
+  "CRM for learning centers and shops"
+ ],
+ "Tayyor quti emas: işingiz qanday yursa, tizim şunga moslab işlab çiqiladi.": [
+  "Это не готовая коробка: систему разрабатываем под то, как устроена ваша работа.",
+  "Not an off-the-shelf box: the system is built around how you already work."
+ ],
+ "Nima qilinadi": [
+  "Что делаем",
+  "What we do"
+ ],
+ "Mijoz yoki öquvçilar röyxati va tarixi": [
+  "Список и история клиентов или учеников",
+  "Client or student list with history"
+ ],
+ "Tölovlar, qarzlar va eslatmalar": [
+  "Оплаты, долги и напоминания",
+  "Payments, debts and reminders"
+ ],
+ "Xodimlar uçun alohida ruxsatlar": [
+  "Отдельные права для сотрудников",
+  "Separate permissions for staff"
+ ],
+ "Kunlik va oylik hisobot": [
+  "Отчёты за день и месяц",
+  "Daily and monthly reports"
+ ],
+ "Kimga mos:": [
+  "Кому подходит:",
+  "Who it's for:"
+ ],
+ "Öquv markaz, dökon, ulgurji savdo.": [
+  "Учебный центр, магазин, оптовая торговля.",
+  "Learning centers, shops, wholesale."
+ ],
+ "Narxi vazifaga qarab": [
+  "Цена зависит от задачи",
+  "Price depends on the task"
+ ],
+ "· suhbatdan keyin yozma aytamiz": [
+  "· назовём письменно после разговора",
+  "· confirmed in writing after we talk"
+ ],
+ "Har kuni qölda takrorlanadigan işni dasturga topşiramiz.": [
+  "То, что каждый день повторяется вручную, поручаем программе.",
+  "We hand your daily manual work over to software."
+ ],
+ "Mahsulot rasmidan katalog matni tayyorlaş": [
+  "Подготовка текста каталога по фото товара",
+  "Catalog text written from a product photo"
+ ],
+ "Mijoz savollariga yordamçi bot": [
+  "Бот-помощник для вопросов клиентов",
+  "An assistant bot for customer questions"
+ ],
+ "Excel va Telegram orasidagi işni avtomatlaştiriş": [
+  "Автоматизация работы между Excel и Telegram",
+  "Automating work between Excel and Telegram"
+ ],
+ "AI xato qilişi mumkin: muhim joyda odam tasdiqlaydi": [
+  "AI может ошибаться: в важных местах решение подтверждает человек",
+  "AI can make mistakes, so a person confirms the important steps"
+ ],
+ "Bir xil işga köp vaqt ketayotgan biznes.": [
+  "Бизнесу, где много времени уходит на однотипную работу.",
+  "Businesses that spend a lot of time on repetitive work."
+ ],
+ "Mijoz savol beradi — bot darhol javob beradi": [
+  "Клиент задаёт вопрос — бот сразу отвечает",
+  "A customer asks and the bot replies right away"
+ ],
+ "Ariza va buyurtma sizning Telegram'ingizga tuşadi": [
+  "Заявки и заказы приходят в ваш Telegram",
+  "Requests and orders arrive in your Telegram"
+ ],
+ "Mijozlar röyxati botning özida saqlanadi": [
+  "Список клиентов хранится в самом боте",
+  "The client list is kept in the bot itself"
+ ],
+ "Botni işga tuşirib, qanday işlatişni örgatamiz": [
+  "Запустим бота и научим им пользоваться",
+  "We launch the bot and show you how to use it"
+ ],
+ "Dökon, kafe, öquv markaz, gözallik saloni, xizmat körsatiş.": [
+  "Магазин, кафе, учебный центр, салон красоты, сфера услуг.",
+  "Shops, cafes, learning centers, beauty salons, service businesses."
+ ],
+ "Telegram içida çiroyli menyu yoki katalog oçiladi": [
+  "В Telegram открывается красивое меню или каталог",
+  "A neat menu or catalog opens inside Telegram"
+ ],
+ "Mijoz tanlaydi, savatga soladi, buyurtma beradi": [
+  "Клиент выбирает, кладёт в корзину и оформляет заказ",
+  "Customers choose, add to cart and order"
+ ],
+ "Buyurtma sizga va xodimlaringizga darhol keladi": [
+  "Заказ сразу приходит вам и сотрудникам",
+  "You and your staff get the order right away"
+ ],
+ "Narx va taomlarni özingiz özgartira olasiz": [
+  "Цены и блюда можете менять сами",
+  "You can change prices and dishes yourself"
+ ],
+ "Restoran, kafe, yetkazib beriş, kiçik dökon.": [
+  "Ресторан, кафе, доставка, небольшой магазин.",
+  "Restaurants, cafes, delivery, small shops."
+ ],
+ "Telefonda ham, kompyuterda ham yaxşi körinadi": [
+  "Хорошо выглядит и на телефоне, и на компьютере",
+  "Looks good on phones and computers"
+ ],
+ "Xizmatlar, narxlar, manzil va xarita": [
+  "Услуги, цены, адрес и карта",
+  "Services, prices, address and a map"
+ ],
+ "Ariza formasi — xabar Telegram'ingizga keladi": [
+  "Форма заявки — сообщение приходит в ваш Telegram",
+  "A request form that sends messages to your Telegram"
+ ],
+ "Google'da topilişi uçun sozlab beramiz": [
+  "Настроим, чтобы сайт находили в Google",
+  "Set up so that Google can find it"
+ ],
+ "Yangi biznes, xizmat körsatuvçilar, öquv markaz, usta va mutaxassislar.": [
+  "Новый бизнес, сфера услуг, учебный центр, мастера и специалисты.",
+  "New businesses, service providers, learning centers, craftspeople and specialists."
+ ],
+ "Mahsulotlar katalogi, qidiruv va savat": [
+  "Каталог товаров, поиск и корзина",
+  "Product catalog, search and cart"
+ ],
+ "Buyurtma Telegram'ingizga ham tuşadi": [
+  "Заказы приходят и в ваш Telegram",
+  "Orders also arrive in your Telegram"
+ ],
+ "Admin panel: mahsulot va narxni özingiz özgartirasiz": [
+  "Админ-панель: товары и цены меняете сами",
+  "Admin panel: you change products and prices yourself"
+ ],
+ "Domenga joylab, işga tuşirib beramiz": [
+  "Разместим на домене и запустим",
+  "We put it on your domain and launch it"
+ ],
+ "Mahsuloti köp dökonlar: kiyim, oziq-ovqat, uy-rözğor buyumlari.": [
+  "Магазины с большим ассортиментом: одежда, продукты, товары для дома.",
+  "Shops with many products: clothing, groceries, household goods."
+ ],
+ "Katalog, savat, buyurtma": [
+  "Каталог, корзина, заказ",
+  "Catalog, cart, orders"
+ ],
+ "Yangiliklar haqida telefonga xabar (bildirişnoma)": [
+  "Уведомления о новостях на телефон",
+  "Push notifications about your news"
+ ],
+ "Saytingiz va Telegram bilan bitta ma'lumotlar bazasida": [
+  "Одна база данных с вашим сайтом и Telegram",
+  "One database shared with your website and Telegram"
+ ],
+ "Play Market'ga joylab beramiz": [
+  "Разместим в Play Market",
+  "Published on Google Play by us"
+ ],
+ "Doimiy mijozi bor dökon, yetkazib beriş va xizmat körsatuvçilar.": [
+  "Магазины с постоянными клиентами, доставка и сфера услуг.",
+  "Shops with regular customers, delivery and service businesses."
+ ],
+ "Tovar kirimi va çiqimi, ombordagi qoldiq": [
+  "Приход и расход товара, остатки на складе",
+  "Goods in and out, stock levels"
+ ],
+ "Kassa va kunlik savdo hisoboti": [
+  "Касса и отчёт о продажах за день",
+  "Cash desk and daily sales report"
+ ],
+ "Qaysi tovar köp sotilayotgani, qaysi biri qolib ketgani": [
+  "Какой товар продаётся лучше, а какой залежался",
+  "Which products sell well and which sit on the shelf"
+ ],
+ "Daftar va Excel örniga bitta tizim": [
+  "Одна система вместо тетради и Excel",
+  "One system instead of a notebook and Excel"
+ ],
+ "Ombori va kassasi bor dökonlar, ulgurji savdo.": [
+  "Магазины со складом и кассой, оптовая торговля.",
+  "Shops with a warehouse and cash desk, wholesale."
+ ],
+ "Işingiz hozir qanday yurişini va qayerda qiynalayotganingizni sörab örganamiz": [
+  "Расспросим, как сейчас идёт работа и где возникают трудности",
+  "We ask how your work runs now and where it gets difficult"
+ ],
+ "Sizga sayt, bot, ilova yoki alohida dastur kerakligini aytamiz": [
+  "Скажем, что вам нужно: сайт, бот, приложение или отдельная программа",
+  "We tell you what you need: a website, a bot, an app or custom software"
+ ],
+ "Nima qilinişi, muddat va narxni yozma kelişamiz": [
+  "Письменно согласуем объём работ, срок и цену",
+  "We agree on the scope, timeline and price in writing"
+ ],
+ "Dasturni şu vazifaga moslab işlab çiqamiz, masalan: mijozlar bazasi, navbat, hisobot": [
+  "Разработаем программу под эту задачу, например: база клиентов, очередь, отчёты",
+  "We build software for that task, for example a client base, a queue or reports"
+ ],
+ "Muammosi bor, lekin unga qanday dastur kerakligini bilmagan yoki tayyor paketlar töğri kelmagan biznes.": [
+  "Бизнесу, у которого есть проблема, но неясно, какая программа её решит, или готовые пакеты не подошли.",
+  "Businesses that have a problem but don't know what software solves it, or that ready-made packages don't fit."
+ ],
+ "· muddat ham şunga qarab": [
+  "· срок тоже зависит от неё",
+  "· so does the timeline"
+ ],
+ "Qöşimçalar": [
+  "Дополнения",
+  "Add-ons"
+ ],
+ "Asosiy işga qöşib olinadigan imkoniyatlar.": [
+  "Возможности, которые добавляются к основной работе.",
+  "Features you can add to the main work."
+ ],
+ "AI yordamida mahsulot kiritiş —": [
+  "Добавление товаров с помощью AI —",
+  "Adding products with AI —"
+ ],
+ "Dökon TV ekrani —": [
+  "Экран для ТВ в магазине —",
+  "In-store TV screen —"
+ ],
+ "Telefon ilovasi (saytga qöşimça) —": [
+  "Мобильное приложение (дополнение к сайту) —",
+  "Mobile app (add-on to a website) —"
+ ],
+ "Oylik qöllab-quvvatlaş —": [
+  "Ежемесячная поддержка —",
+  "Monthly support —"
+ ],
+ "Yuqoridagi paketlardan birini tanlagan har bir mijoz.": [
+  "Каждому клиенту, выбравшему один из пакетов выше.",
+  "Every client who chose one of the packages above."
+ ],
+ "Kalkulyatorda hisoblaş": [
+  "Рассчитать в калькуляторе",
+  "Estimate in the calculator"
+ ],
+ "Buyurtma": [
+  "Заказы",
+  "Orders"
+ ],
+ "Buyurtma darhol Telegram'ga keladi": [
+  "Заказ сразу приходит в Telegram",
+  "Orders reach Telegram right away"
+ ],
+ "Har buyurtma sizga yoki xodimlar guruhiga tuşadi: kim, nima, qança va telefon raqami. Ostida tugmalar — «Qabul qiliş», «Yetkazişda», «Yakunlandi». Bosilsa, mijoz ham holatni köradi.": [
+  "Каждый заказ приходит вам или в группу сотрудников: кто, что, сколько и номер телефона. Под ним кнопки «Принять», «В доставке», «Завершён». После нажатия статус видит и клиент.",
+  "Every order goes to you or your staff group: who, what, how many and the phone number. Below it are the buttons “Accept”, “Out for delivery” and “Completed”. When you press one, the customer sees the status too."
+ ],
+ "Saytdan ham, botdan ham buyurtma bir joyga keladi": [
+  "Заказы с сайта и из бота приходят в одно место",
+  "Website and bot orders arrive in one place"
+ ],
+ "Röyxatdan ötmasdan buyurtma beriş mumkin": [
+  "Заказать можно без регистрации",
+  "Customers can order without signing up"
+ ],
+ "🛒 Yangi buyurtma": [
+  "🛒 Новый заказ",
+  "🛒 New order"
+ ],
+ "Mijoz: Namuna · +998 00 000 00 00": [
+  "Клиент: Пример · +998 00 000 00 00",
+  "Customer: Sample · +998 00 000 00 00"
+ ],
+ "Şarli kran 1/2 — 2 dona": [
+  "Шаровой кран 1/2 — 2 шт.",
+  "Ball valve 1/2 — 2 pcs"
+ ],
+ "PPR quvur 20mm — 10 dona": [
+  "Труба PPR 20 мм — 10 шт.",
+  "PPR pipe 20 mm — 10 pcs"
+ ],
+ "Jami: namuna summa": [
+  "Итого: пример суммы",
+  "Total: sample amount"
+ ],
+ "Sxema (namuna ma'lumot). Tugmalar Atoyödagi bilan bir xil.": [
+  "Схема (данные для примера). Кнопки такие же, как у Atoyo.",
+  "Diagram with sample data. The buttons are the same as in Atoyo."
+ ],
+ "Katalog": [
+  "Каталог",
+  "Catalog"
+ ],
+ "Mijoz narxni özi köradi": [
+  "Клиент сам видит цену",
+  "Customers see the price themselves"
+ ],
+ "Toifalar, qidiruv, filtr va savat. Mahsulot köp bölsa ham tez topiladi — Atoyo sayti 10 000 dan ortiq mahsulotga möljallab qilingan.": [
+  "Категории, поиск, фильтры и корзина. Даже при большом ассортименте товар находится быстро: сайт Atoyo рассчитан более чем на 10 000 товаров.",
+  "Categories, search, filters and a cart. Products are quick to find even in a large range: the Atoyo website is designed for more than 10,000 products."
+ ],
+ "Telefonda ham, kompyuterda ham qulay": [
+  "Удобно и на телефоне, и на компьютере",
+  "Comfortable on phones and computers"
+ ],
+ "Xohlasangiz — Telegram içida ham katalog (mini ilova)": [
+  "По желанию — каталог и внутри Telegram (мини-приложение)",
+  "Optionally, a catalog inside Telegram too (mini app)"
+ ],
+ "Atoyo katalogi — haqiqiy sayt renderi, ma'lumotlar namuna.": [
+  "Каталог Atoyo — снимок настоящего сайта, данные для примера.",
+  "The Atoyo catalog: the real website with sample data."
+ ],
+ "Admin panel": [
+  "Админ-панель",
+  "Admin panel"
+ ],
+ "Narx va buyurtmani özingiz boşqarasiz": [
+  "Ценами и заказами управляете сами",
+  "You manage prices and orders yourself"
+ ],
+ "Mahsulot, narx, qoldiq va buyurtmalar bir joyda. Narx bir marta özgartiriladi — sayt, bot, ilova va kanalda bir xil böladi.": [
+  "Товары, цены, остатки и заказы в одном месте. Цену меняете один раз — на сайте, в боте, приложении и канале она одинаковая.",
+  "Products, prices, stock and orders in one place. Change a price once and it is the same on the website, in the bot, the app and the channel."
+ ],
+ "Buyurtma holatlari: kutilmoqda, qabul qilindi, yetkazilmoqda, yakunlandi": [
+  "Статусы заказа: ожидает, принят, в доставке, завершён",
+  "Order statuses: pending, accepted, out for delivery, completed"
+ ],
+ "Katalogni Excel'dan yuklaş": [
+  "Загрузка каталога из Excel",
+  "Catalog import from Excel"
+ ],
+ "Atoyo admin paneli, buyurtmalar bölimi — namuna ma'lumotlar.": [
+  "Админ-панель Atoyo, раздел заказов — данные для примера.",
+  "The Atoyo admin panel, orders section, with sample data."
+ ],
+ "Dökoningizga ham şunday tizim kerakmi?": [
+  "Вашему магазину нужна такая же система?",
+  "Does your shop need a system like this?"
+ ],
+ "Işlab turgan loyihalarni köring, yoqqanini tanlang — sizning biznesingizga moslab qilamiz.": [
+  "Посмотрите работающие проекты и выберите понравившийся — адаптируем под ваш бизнес.",
+  "Look at the live projects and pick one you like. We will adapt it to your business."
+ ],
+ "Telegram bot ≈ 1,5 mln, sayt ≈ 3 mln, bot içida menyu ≈ 4,5 mln, internet-dökon ≈ 8 mln sömdan. Muddatlar, taqqoslaş jadvali va narx kalkulyatori.": [
+  "Telegram-бот ≈ 1,5 млн, сайт ≈ 3 млн, меню в боте ≈ 4,5 млн, интернет-магазин ≈ 8 млн сум и выше. Сроки, таблица сравнения и калькулятор цены.",
+  "Telegram bot from ≈ 1.5M, website ≈ 3M, in-bot menu ≈ 4.5M, online store ≈ 8M UZS. Timelines, a comparison table and a price calculator."
+ ],
+ "Telegram bot va dökon sayti narxlari — paketlar, muddat, kalkulyator": [
+  "Цены на Telegram-бот и сайт магазина: пакеты, сроки",
+  "Telegram bot and store website pricing: packages, timelines"
+ ],
+ "Masalan: dökonimga buyurtma qabul qiladigan bot kerak": [
+  "Например: нужен бот для приёма заказов в магазин",
+  "For example: I need a bot that takes orders for my shop"
+ ],
+ "Masalan: Jasur": [
+  "Например: Жасур",
+  "For example: Jasur"
+ ],
+ "nom@gmail.com": [
+  "name@gmail.com",
+  "name@gmail.com"
+ ],
+ "@username": [
+  "@username",
+  "@username"
+ ],
+ "Paketlar taqqoslaş jadvali": [
+  "Таблица сравнения пакетов",
+  "Package comparison table"
+ ],
+ "Telegram bot va dökon sayti narxlari": [
+  "Цены на Telegram-бот и сайт магазина",
+  "Telegram bot and store website pricing"
+ ],
+ "Har paketning taxminiy narxi va muddati. Kerakli xizmatlarni belgilang — kalkulyator jamini çegirma bilan hisoblaydi.": [
+  "Примерная цена и срок каждого пакета. Отметьте нужные услуги — калькулятор посчитает сумму со скидкой.",
+  "An approximate price and timeline for each package. Tick the services you need and the calculator adds up the total with the discount."
+ ],
+ "Narx va muddat taxminiy (örtaça). Aniq narx va muddat biznesingizdagi muammo, loyihaning hajmi va holatiga qarab özgarişi mumkin — yozing: vazifangizni körib çiqib, 1 kun içida aniq narx va muddatni aytamiz.": [
+  "Цены и сроки примерные (средние). Точная цена и срок зависят от задачи, объёма и состояния проекта — напишите: изучим задачу и в течение 1 дня назовём точную цену и срок.",
+  "Prices and timelines are approximate averages. The exact figures depend on the problem, the size and the state of the project. Write to us: we will study the task and give you an exact price and timeline within 1 day."
+ ],
+ "dan": [
+  "и выше",
+  "and up"
+ ],
+ "Kimga mos": [
+  "Кому подходит",
+  "Who it's for"
+ ],
+ "Tanlaş": [
+  "Выбрать",
+  "Select"
+ ],
+ "Nimalar qöşiş mumkin": [
+  "Что можно добавить",
+  "What you can add"
+ ],
+ "AI bilan kiritişni tanlaş": [
+  "Выбрать добавление товаров с AI",
+  "Select adding products with AI"
+ ],
+ "TV ekranni tanlaş": [
+  "Выбрать экран для ТВ",
+  "Select the TV screen"
+ ],
+ "Narx kalkulyatori": [
+  "Калькулятор цены",
+  "Price calculator"
+ ],
+ "Kerakli xizmatlarni belgilang — taxminiy narx pastda körinadi.": [
+  "Отметьте нужные услуги — примерная цена появится ниже.",
+  "Tick the services you need and the approximate price appears below."
+ ],
+ "Bot + içki menyu": [
+  "Бот + встроенное меню",
+  "Bot + in-chat menu"
+ ],
+ "AI bilan mahsulot kiritiş": [
+  "Добавление товаров с AI",
+  "Adding products with AI"
+ ],
+ "Dökon TV ekrani": [
+  "Экран для ТВ в магазине",
+  "In-store TV screen"
+ ],
+ "Narxlar — mln söm, taxminiy.": [
+  "Цены в млн сум, примерные.",
+  "Prices are approximate, in millions of UZS."
+ ],
+ "Jami": [
+  "Сумма",
+  "Subtotal"
+ ],
+ "Çegirma": [
+  "Скидка",
+  "Discount"
+ ],
+ "Yakuniy": [
+  "Итого",
+  "Total"
+ ],
+ "2 ta xizmat — −5%, 3 va undan köp — −10%.": [
+  "2 услуги — −5%, 3 и больше — −10%.",
+  "2 services: −5%, 3 or more: −10%."
+ ],
+ "Muammongiz nima?": [
+  "Какая у вас задача?",
+  "What problem do you want to solve?"
+ ],
+ "Ismingiz": [
+  "Ваше имя",
+  "Your name"
+ ],
+ "Telefon": [
+  "Телефон",
+  "Phone"
+ ],
+ "Email": [
+  "Email",
+  "Email"
+ ],
+ "(ixtiyoriy)": [
+  "(необязательно)",
+  "(optional)"
+ ],
+ "Ariza yuboriş": [
+  "Отправить заявку",
+  "Send request"
+ ],
+ "Server va domen tölovi — mijoz hisobidan.": [
+  "Сервер и домен оплачивает клиент.",
+  "The client pays for the server and domain."
+ ],
+ "Paketlarni taqqoslaş": [
+  "Сравнение пакетов",
+  "Compare packages"
+ ],
+ "Qaysi paketda nima bor — bir qaraşda.": [
+  "Что входит в каждый пакет, одним взглядом.",
+  "What each package includes, at a glance."
+ ],
+ "✓ — paketda bor. «—» — paketda yöq; kerak bölsa qöşimça sifatida kelişiladi.": [
+  "✓ — входит в пакет. «—» — не входит; при необходимости обсуждается как дополнение.",
+  "✓ means included. “—” means not included; it can be agreed as an add-on."
+ ],
+ "Paket": [
+  "Пакет",
+  "Package"
+ ],
+ "Narx (dan)": [
+  "Цена (от)",
+  "Price (from)"
+ ],
+ "Muddat": [
+  "Срок",
+  "Timeline"
+ ],
+ "Xabar Telegram'ga": [
+  "Сообщения в Telegram",
+  "Messages to Telegram"
+ ],
+ "Katalog / savat": [
+  "Каталог / корзина",
+  "Catalog / cart"
+ ],
+ "Özingiz boşqarasiz": [
+  "Управляете сами",
+  "You manage it yourself"
+ ],
+ "Savol-javob va ariza": [
+  "Вопросы-ответы и заявки",
+  "Q&A and requests"
+ ],
+ "Restoran, kafe, yetkazib beriş": [
+  "Ресторан, кафе, доставка",
+  "Restaurants, cafes, delivery"
+ ],
+ "Yangi biznes, xizmat körsatiş": [
+  "Новый бизнес, сфера услуг",
+  "New businesses, services"
+ ],
+ "Mahsuloti köp dökon": [
+  "Магазин с большим ассортиментом",
+  "Shops with many products"
+ ],
+ "Doimiy mijozi bor dökon": [
+  "Магазин с постоянными клиентами",
+  "Shops with regular customers"
+ ],
+ "Ombori va kassasi bor dökon": [
+  "Магазин со складом и кассой",
+  "Shops with a warehouse and cash desk"
+ ],
+ "Tölov va şartlar": [
+  "Оплата и условия",
+  "Payment and terms"
+ ],
+ "50% oldindan": [
+  "50% предоплата",
+  "50% up front"
+ ],
+ "Nima qilinadi, muddat va narx yozma kelişilgaç boşlaymiz.": [
+  "Начинаем после письменного согласования работ, срока и цены.",
+  "We start once the scope, timeline and price are agreed in writing."
+ ],
+ "50% topşirganda": [
+  "50% при сдаче",
+  "50% on delivery"
+ ],
+ "Işga tuşirib, qanday işlatişni örgatgandan keyin. Karta yoki naqd.": [
+  "После запуска и обучения. Карта или наличные.",
+  "After the launch and training. Card or cash."
+ ],
+ "2 ta xizmat — −5%, 3 va undan köp — −10%. Oylik qöllab-quvvatlaş — 500 ming söm/oydan.": [
+  "2 услуги — −5%, 3 и больше — −10%. Ежемесячная поддержка — от 500 тыс. сум в месяц.",
+  "2 services: −5%, 3 or more: −10%. Monthly support from 500K UZS per month."
+ ],
+ "Işlab turgan misollar: Atoyo Santexnika (sayt, bot, admin panel), Organick dökoni, KidsWear va Memory Game — holati rost yozilgan.": [
+  "Примеры работ: Atoyo Santexnika (сайт, бот, админ-панель), магазин Organick, KidsWear и Memory Game. Статус каждого проекта указан честно.",
+  "Examples of our work: Atoyo Santexnika (website, bot, admin panel), the Organick store, KidsWear and Memory Game, each with its real status."
+ ],
+ "Loyihalar: dökon sayti, Telegram bot va ilova misollari": [
+  "Проекты: сайты магазинов, Telegram-боты и приложения",
+  "Projects: store websites, Telegram bots and apps"
+ ],
+ "Texnologiyalar": [
+  "Технологии",
+  "Technologies"
+ ],
+ "Turi": [
+  "Тип",
+  "Type"
+ ],
+ "3D Lab: okean va orol, suvda eşkakli qayiq": [
+  "3D Lab: океан, остров и лодка с вёслами",
+  "3D Lab: an ocean, an island and a rowing boat"
+ ],
+ "Atoyo Santexnika sayti: katalog toifalari va boş banner": [
+  "Сайт Atoyo Santexnika: категории каталога и главный баннер",
+  "Atoyo Santexnika website: catalog categories and the main banner"
+ ],
+ "Yopiş": [
+  "Закрыть",
+  "Close"
+ ],
+ "Oçib köriş mumkin bölgan işlar. Har kartada holati rost yozilgan: işlayapti, töxtatilgan yoki qurilmoqda.": [
+  "Работы, которые можно открыть и посмотреть. На каждой карточке честно указан статус: работает, остановлен или в разработке.",
+  "Work you can open and look at. Every card shows the real status: live, stopped or in progress."
+ ],
+ "Organick": [
+  "Organick",
+  "Organick"
+ ],
+ "Işlayapti": [
+  "Работает",
+  "Live"
+ ],
+ "Kiçik oziq-ovqat dökoni uçun: uç tilli katalog, savat, buyurtma va admin panel; buyurtma Telegram'ga tuşadi.": [
+  "Для небольшого продуктового магазина: каталог на трёх языках, корзина, заказы и админ-панель; заказы приходят в Telegram.",
+  "For a small grocery store: a catalog in three languages, cart, orders and an admin panel; orders arrive in Telegram."
+ ],
+ "Onlayn tölov hali yöq.": [
+  "Онлайн-оплаты пока нет.",
+  "No online payment yet."
+ ],
+ "React 19": [
+  "React 19",
+  "React 19"
+ ],
+ "Tailwind v4": [
+  "Tailwind v4",
+  "Tailwind v4"
+ ],
+ "Vite 8": [
+  "Vite 8",
+  "Vite 8"
+ ],
+ "Firebase": [
+  "Firebase",
+  "Firebase"
+ ],
+ "Oçiş": [
+  "Открыть",
+  "Open"
+ ],
+ "Memory Game": [
+  "Memory Game",
+  "Memory Game"
+ ],
+ "Xotira öyini: turnir va bosslar, olmos bellaşuvi, erkin öyin. Veb (PWA) va Android, 3 til.": [
+  "Игра на память: турнир с боссами, дуэль за алмазы, свободная игра. Веб (PWA) и Android, 3 языка.",
+  "A memory game: a tournament with bosses, a diamond duel and free play. Web (PWA) and Android, 3 languages."
+ ],
+ "Telefonga örnatib, internetsiz ham öynaş mumkin (PWA).": [
+  "Можно установить на телефон и играть без интернета (PWA).",
+  "Can be installed on a phone and played offline (PWA)."
+ ],
+ "React Native": [
+  "React Native",
+  "React Native"
+ ],
+ "Fastify": [
+  "Fastify",
+  "Fastify"
+ ],
+ "PostgreSQL": [
+  "PostgreSQL",
+  "PostgreSQL"
+ ],
+ "Lahza": [
+  "Lahza",
+  "Lahza"
+ ],
+ "Rasm va video ulaşiş ilovasi: lenta, stories, reels va xabarlar.": [
+  "Приложение для обмена фото и видео: лента, stories, reels и сообщения.",
+  "A photo and video sharing app: feed, stories, reels and messages."
+ ],
+ "Android ilova Google Play'da oçiq.": [
+  "Android-приложение доступно в Google Play.",
+  "The Android app is available on Google Play."
+ ],
+ "TanStack Query": [
+  "TanStack Query",
+  "TanStack Query"
+ ],
+ "Zustand": [
+  "Zustand",
+  "Zustand"
+ ],
+ "Vodiy: Tirik Şahar": [
+  "Vodiy: живой город",
+  "Vodiy: Living City"
+ ],
+ "Yopiq sinov": [
+  "Закрытый тест",
+  "Closed testing"
+ ],
+ "Qöqon haqidagi onlayn 3D öyin: bozorda savdolaşasiz, taksi haydaysiz. Brauzerda oçiladi.": [
+  "Онлайн 3D-игра о Коканде: торгуетесь на базаре, водите такси. Открывается в браузере.",
+  "An online 3D game about Kokand: haggle at the bazaar, drive a taxi. Runs in the browser."
+ ],
+ "Android ilova Google Play'da yopiq sinovda.": [
+  "Android-приложение на закрытом тестировании в Google Play.",
+  "The Android app is in closed testing on Google Play."
+ ],
+ "Onlayn": [
+  "Онлайн",
+  "Online"
+ ],
+ "Brauzer": [
+  "Браузер",
+  "Browser"
+ ],
+ "KidsWear": [
+  "KidsWear",
+  "KidsWear"
+ ],
+ "Qurilmoqda": [
+  "В разработке",
+  "In progress"
+ ],
+ "Bolalar kiyimi dökoni uçun: veb sayt va Android ilova bitta kod bazasida, buyurtma real vaqtda körinadi.": [
+  "Для магазина детской одежды: сайт и Android-приложение на одной кодовой базе, заказы видны в реальном времени.",
+  "For a children's clothing store: a website and an Android app from one codebase, with orders shown in real time."
+ ],
+ "Katalog hali töldirilmoqda; onlayn tölov ulanmagan.": [
+  "Каталог ещё наполняется; онлайн-оплата не подключена.",
+  "The catalog is still being filled; online payment is not connected."
+ ],
+ "MUI": [
+  "MUI",
+  "MUI"
+ ],
+ "Gashtak": [
+  "Gashtak",
+  "Gashtak"
+ ],
+ "Işlab çiqilmoqda": [
+  "Разрабатывается",
+  "In development"
+ ],
+ "Özbek tilidagi messenjer: çat, guruh, kanal va ovozli qönğiroq.": [
+  "Мессенджер на узбекском языке: чаты, группы, каналы и голосовые звонки.",
+  "A messenger in Uzbek: chats, groups, channels and voice calls."
+ ],
+ "Veb, desktop va Android — beta.": [
+  "Веб, десктоп и Android — бета.",
+  "Web, desktop and Android, in beta."
+ ],
+ "NestJS": [
+  "NestJS",
+  "NestJS"
+ ],
+ "WebRTC": [
+  "WebRTC",
+  "WebRTC"
+ ],
+ "Jamoaviy loyiha": [
+  "Командный проект",
+  "Team project"
+ ],
+ "Öquv markazlari uçun CRM: frontend qismini biz boşqaramiz.": [
+  "CRM для учебных центров: мы отвечаем за frontend.",
+  "A CRM for learning centers: we are responsible for the frontend."
+ ],
+ "Bir kişining işi emas — jamoa bilan qilinadi.": [
+  "Это работа не одного человека, а команды.",
+  "Built by a team, not by one person."
+ ],
+ "TypeScript": [
+  "TypeScript",
+  "TypeScript"
+ ],
+ "Portfolio 3D": [
+  "Portfolio 3D",
+  "Portfolio 3D"
+ ],
+ "Iş beruvçi uçun: kimligim va işlarim bir joyda; içida qayiqni özingiz boşqaradigan 3D sahna (3D Lab).": [
+  "Для работодателя: кто я и мои работы в одном месте; внутри 3D-сцена, где вы сами управляете лодкой (3D Lab).",
+  "For employers: who I am and my work in one place, with a 3D scene where you steer a boat yourself (3D Lab)."
+ ],
+ "Aloqa formasi arizani töğridan-töğri Telegram'ga yuboradi.": [
+  "Форма связи отправляет заявку прямо в Telegram.",
+  "The contact form sends requests straight to Telegram."
+ ],
+ "Three.js": [
+  "Three.js",
+  "Three.js"
+ ],
+ "GSAP": [
+  "GSAP",
+  "GSAP"
+ ],
+ "Atoyo Santexnika": [
+  "Atoyo Santexnika",
+  "Atoyo Santexnika"
+ ],
+ "Töxtatilgan": [
+  "Остановлен",
+  "Stopped"
+ ],
+ "Qöqondagi santexnika dökoni uçun: mijoz narx sörab yozmasin — katalog, buyurtma va admin panel bir joyda.": [
+  "Для магазина сантехники в Коканде: чтобы клиенту не приходилось спрашивать цену — каталог, заказы и админ-панель в одном месте.",
+  "For a plumbing store in Kokand, so customers don't have to ask for prices: a catalog, orders and an admin panel in one place."
+ ],
+ "Dökon tizimni 2026-10-26 da töxtatgan — jonli sayt örniga namuna ma'lumotli nusxasi oçiladi.": [
+  "Магазин остановил систему 26.10.2026 — вместо рабочего сайта открывается копия с данными для примера.",
+  "The store stopped the system on 2026-10-26, so a copy with sample data opens instead of the live site."
+ ],
+ "Next.js 16": [
+  "Next.js 16",
+  "Next.js 16"
+ ],
+ "Telegram bot": [
+  "Telegram-бот",
+  "Telegram bot"
+ ],
+ "Android": [
+  "Android",
+  "Android"
+ ],
+ "Köriş": [
+  "Посмотреть",
+  "View"
+ ],
+ "Hamyon": [
+  "Hamyon",
+  "Hamyon"
+ ],
+ "Kodi oçiq": [
+  "Открытый код",
+  "Open source"
+ ],
+ "Şaxsiy moliya ilovasi: \"keça 27000ga taksi\" deb yozasiz, xarajat özi hisobga tuşadi.": [
+  "Приложение для личных финансов: пишете «вчера такси за 27000», и расход сам попадает в учёт.",
+  "A personal finance app: write “taxi yesterday for 27000” and the expense is recorded by itself."
+ ],
+ "Jonli havolasi yöq — kodini köriş mumkin.": [
+  "Рабочей ссылки нет — можно посмотреть код.",
+  "There is no live link, but you can view the code."
+ ],
+ "Vue 3": [
+  "Vue 3",
+  "Vue 3"
+ ],
+ "Prisma 7": [
+  "Prisma 7",
+  "Prisma 7"
+ ],
+ "Katalog-bot": [
+  "Каталог-бот",
+  "Catalog bot"
+ ],
+ "Içki bot": [
+  "Внутренний бот",
+  "Internal bot"
+ ],
+ "Dökon admini uçun: mahsulot rasmini taşlaydi — bot tayyor katalog kartasini yozib beradi.": [
+  "Для администратора магазина: отправляет фото товара — бот пишет готовую карточку каталога.",
+  "For the shop admin: send a product photo and the bot writes a finished catalog card."
+ ],
+ "Ommaga oçiq emas — namunani sörab köring.": [
+  "Не открыт для всех — попросите показать пример.",
+  "Not public. Ask us for a demo."
+ ],
+ "Python": [
+  "Python",
+  "Python"
+ ],
+ "Gemini Vision": [
+  "Gemini Vision",
+  "Gemini Vision"
+ ],
+ "Namuna söraş": [
+  "Попросить пример",
+  "Ask for a demo"
+ ],
+ "Keyingisi sizniki bölsinmi?": [
+  "Следующий будет вашим?",
+  "Will the next one be yours?"
+ ],
+ "Vazifangizni ikki oğiz yozing: nima çiqişini, narxi va muddatini aytamiz.": [
+  "Опишите задачу в двух словах: скажем, что получится, цену и срок.",
+  "Describe your task in a few words: we'll tell you what it can become, the price and the timeline."
+ ],
+ "Oldin": [
+  "Раньше",
+  "Before"
+ ],
+ "Mijozlar narxni sörab yozardi, sotuvçi kun böyi javob berardi. Buyurtmalar qölda yozilardi, kanalda eski narxlar qolib ketardi.": [
+  "Клиенты писали, чтобы узнать цену, продавец отвечал весь день. Заказы записывали вручную, в канале оставались старые цены.",
+  "Customers wrote to ask for prices and the seller answered all day. Orders were written down by hand and old prices stayed in the channel."
+ ],
+ "Hozir": [
+  "Сейчас",
+  "Now"
+ ],
+ "Qöqondagi dökonda 2026-yil oktabrgaça işladi; hozir töxtatilgan: dökon xodimlarining butun tizimni boşqarişga vaqti yöq. Mijoz narxni özi köradi, buyurtma dökonning Telegram guruhiga tuşadi.": [
+  "Работал в магазине в Коканде до октября 2026 года, сейчас остановлен: у сотрудников нет времени вести всю систему. Клиент сам видел цену, заказ приходил в группу магазина в Telegram.",
+  "It ran in a Kokand store until October 2026 and is now stopped: the staff have no time to run the whole system. Customers saw prices themselves and orders went to the store's Telegram group."
+ ],
+ "⏸ Sayt töxtatilgan (2026-10-26) · repo private": [
+  "⏸ Сайт остановлен (26.10.2026) · закрытый репозиторий",
+  "⏸ Website stopped (2026-10-26) · private repo"
+ ],
+ "Batafsil →": [
+  "Подробнее →",
+  "Read more →"
+ ],
+ "Nima qildik": [
+  "Что мы сделали",
+  "What we did"
+ ],
+ "Sayt": [
+  "Сайт",
+  "Website"
+ ],
+ "— katalog, qidiruv, buyurtma": [
+  "— каталог, поиск, заказ",
+  "— catalog, search, orders"
+ ],
+ "Buyurtmalar guruhga": [
+  "Заказы в группу",
+  "Orders to a group"
+ ],
+ "— bitta tugma bilan qabul qilinadi": [
+  "— принимаются одной кнопкой",
+  "— accepted with one button"
+ ],
+ "— botdan ham buyurtma beriş mumkin": [
+  "— заказать можно и через бота",
+  "— customers can order in the bot too"
+ ],
+ "— yangi mahsulot özi e'lon qilinadi": [
+  "— новый товар публикуется сам",
+  "— new products are posted automatically"
+ ],
+ "— mahsulot, narx, buyurtmalar": [
+  "— товары, цены, заказы",
+  "— products, prices, orders"
+ ],
+ "Onlayn tölov: Payme/Click integratsiyasi kodda tayyor, merchant kaliti ulanmagan — jonli tölov işlamagan.": [
+  "Онлайн-оплата: интеграция Payme/Click готова в коде, ключ мерчанта не подключён — живых платежей не было.",
+  "Online payment: the Payme/Click integration is ready in code, but the merchant key was never connected, so no live payments were made."
+ ],
+ "NafiSoft 2026-yil oktabrdan beri Qöqonda işlaydi: öquv markaz va dökonlar uçun CRM, sayt, Telegram bot va ilova işlab çiqadi. Tarix, yönalişlar va aloqa.": [
+  "NafiSoft работает в Коканде с октября 2026 года: CRM, сайты, Telegram-боты и приложения для учебных центров и магазинов. История, направления и контакты.",
+  "NafiSoft has worked in Kokand since October 2026: CRM, websites, Telegram bots and apps for learning centers and shops. History, services and contacts."
+ ],
+ "Kompaniya: NafiSoft kim va qanday işlaydi": [
+  "Компания: кто такие NafiSoft и как мы работаем",
+  "Company: who NafiSoft is and how we work"
+ ],
+ "Qöqondan, biznes uçun tizimlar": [
+  "Системы для бизнеса из Коканда",
+  "Business systems from Kokand"
+ ],
+ "NafiSoft hozirça kiçik: siz menejer bilan emas, işni qiladigan dasturçining özi bilan gaplaşasiz.": [
+  "NafiSoft пока небольшая компания: вы общаетесь не с менеджером, а с самим разработчиком.",
+  "NafiSoft is still small: you talk to the developer who does the work, not to a manager."
+ ],
+ "iş boşlagan yil": [
+  "год начала работы",
+  "year we started"
+ ],
+ "yönaliş": [
+  "направления",
+  "service areas"
+ ],
+ "loyiha saytda körsatilgan": [
+  "проектов показано на сайте",
+  "projects shown on this site"
+ ],
+ "Tarix": [
+  "История",
+  "History"
+ ],
+ "2026, oktabr": [
+  "Октябрь 2026",
+  "October 2026"
+ ],
+ "Birinçi xizmatlar sayti": [
+  "Первый сайт услуг",
+  "First services website"
+ ],
+ "Dökonlar uçun buyurtma sayti va Telegram bot xizmatlari bilan iş boşladik.": [
+  "Начали с сайтов для заказов и Telegram-ботов для магазинов.",
+  "We started with ordering websites and Telegram bots for shops."
+ ],
+ "2026, noyabr": [
+  "Ноябрь 2026",
+  "November 2026"
+ ],
+ "NafiSoft nomi": [
+  "Имя NafiSoft",
+  "The NafiSoft name"
+ ],
+ "Xizmatlar va kanal bitta nom ostida birlaşdi.": [
+  "Услуги и канал объединились под одним именем.",
+  "The services and the channel came together under one name."
+ ],
+ "2026, dekabr": [
+  "Декабрь 2026",
+  "December 2026"
+ ],
+ "Ilovalar va yangi sayt": [
+  "Приложения и новый сайт",
+  "Apps and a new website"
+ ],
+ "nafisoft.uz töliq saytga aylandi, Lahza ilovasi Google Play'da oçildi.": [
+  "nafisoft.uz стал полноценным сайтом, приложение Lahza вышло в Google Play.",
+  "nafisoft.uz became a full website and the Lahza app launched on Google Play."
+ ],
+ "Qanday işlaymiz": [
+  "Как мы работаем",
+  "How we work"
+ ],
+ "Avval muammo.": [
+  "Сначала проблема.",
+  "The problem comes first."
+ ],
+ "Kerak bölmagan narsani sotmaymiz.": [
+  "Не продаём то, что вам не нужно.",
+  "We don't sell what you don't need."
+ ],
+ "Narx va muddat yozma.": [
+  "Цена и срок письменно.",
+  "Price and timeline in writing."
+ ],
+ "Iş boşlanişidan oldin kelişiladi.": [
+  "Согласуем до начала работы.",
+  "Agreed before the work starts."
+ ],
+ "Holati rost yoziladi.": [
+  "Статус пишем честно.",
+  "We state the real status."
+ ],
+ "Loyiha töxtagan yoki sinovda bölsa, şunday deymiz.": [
+  "Если проект остановлен или тестируется, так и говорим.",
+  "If a project is stopped or in testing, we say so."
+ ],
+ "Ma'lumotingiz sizniki.": [
+  "Ваши данные принадлежат вам.",
+  "Your data is yours."
+ ],
+ "Mijozlaringiz ma'lumoti namunalarda işlatilmaydi.": [
+  "Данные ваших клиентов не используются в примерах.",
+  "Your customers' data is never used in demos."
+ ],
+ "Jamoaga qöşiliş": [
+  "Присоединиться к команде",
+  "Join the team"
+ ],
+ "Dasturçi, dizayner yoki sotuvçimisiz? Yönalişingiz va işlaringiz havolasini yozib qoldiring, mos iş çiqsa boğlanamiz.": [
+  "Вы разработчик, дизайнер или продавец? Напишите своё направление и ссылку на работы — свяжемся, когда появится подходящая работа.",
+  "Are you a developer, designer or salesperson? Send us your field and a link to your work, and we'll get in touch when something suitable comes up."
+ ],
+ "Qöşilmoqçiman": [
+  "Хочу в команду",
+  "I want to join"
+ ],
+ "Telegram bot va dökon sayti haqida köp söraladigan savollar: narxi qança, qança vaqtda tayyor böladi, tölov qanday, buyurtma qayerga keladi.": [
+  "Частые вопросы о Telegram-ботах и сайтах для магазинов: сколько стоит, сколько времени занимает, как проходит оплата, куда приходят заказы.",
+  "Common questions about Telegram bots and store websites: how much they cost, how long they take, how payment works and where orders go."
+ ],
+ "Savollar: Telegram bot va sayt narxi, muddati, tölov, server": [
+  "Вопросы: цена, срок и оплата Telegram-бота и сайта",
+  "FAQ: Telegram bot and website prices, timelines, payment"
+ ],
+ "Narxi qança?": [
+  "Сколько это стоит?",
+  "How much does it cost?"
+ ],
+ "Taxminiy narxlar: oddiy Telegram bot ≈ 1,5 mln sömdan, bir sahifali sayt ≈ 3 mln sömdan, bot + içki menyu ≈ 4,5 mln sömdan, internet-dökon ≈ 8 mln sömdan. Aniq narx işning hajmiga qarab — vazifangizni körib çiqib, 1 kun içida aniq narx va muddatni aytamiz.": [
+  "Примерные цены: простой Telegram-бот от ≈ 1,5 млн сум, одностраничный сайт от ≈ 3 млн сум, бот + встроенное меню от ≈ 4,5 млн сум, интернет-магазин от ≈ 8 млн сум. Точная цена зависит от объёма работы — изучим задачу и в течение 1 дня назовём точную цену и срок.",
+  "Approximate prices: a simple Telegram bot from ≈ 1.5M UZS, a one-page website from ≈ 3M UZS, a bot + in-chat menu from ≈ 4.5M UZS, an online store from ≈ 8M UZS. The exact price depends on the amount of work: we study the task and give you an exact price and timeline within 1 day."
+ ],
+ "Tölov qanday?": [
+  "Как проходит оплата?",
+  "How does payment work?"
+ ],
+ "Karta yoki naqd. Yarmi oldindan, yarmi topşirganda.": [
+  "Картой или наличными. Половина вперёд, половина при сдаче.",
+  "By card or in cash. Half up front, half on delivery."
+ ],
+ "Bir neçta xizmatni birga olsam-çi?": [
+  "А если взять несколько услуг сразу?",
+  "What if I order several services together?"
+ ],
+ "2 ta xizmat — −5%, 3 va undan köp — −10%. Narxlar sahifasidagi kalkulyatorda jami darhol körinadi.": [
+  "2 услуги — −5%, 3 и больше — −10%. Калькулятор на странице цен сразу показывает сумму.",
+  "2 services: −5%, 3 or more: −10%. The calculator on the pricing page shows the total right away."
+ ],
+ "Saytimga Payme va Click tölovini ulab berasizmi?": [
+  "Можете подключить оплату Payme и Click к моему сайту?",
+  "Can you add Payme and Click payments to my website?"
+ ],
+ "Ha. Saytingiz yoki ilovangizga Payme va Click orqali onlayn tölovni ulab beramiz. Merchant kalitlarini Payme va Click'dan özingiz olasiz (şartnoma sizning nomingizga böladi), kod tomonini biz qilamiz. Masalan, Atoyöda Payme/Click kod tomoni tayyor — kalitni dökon egasi kiritadi.": [
+  "Да. Подключим онлайн-оплату через Payme и Click к вашему сайту или приложению. Ключи мерчанта вы получаете в Payme и Click сами (договор оформляется на вас), а код пишем мы. Например, у Atoyo код для Payme/Click готов — ключ вводит владелец магазина.",
+  "Yes. We can connect online payments through Payme and Click to your website or app. You get the merchant keys from Payme and Click yourself (the contract is in your name) and we write the code. For example, the Payme/Click code for Atoyo is ready and the store owner enters the key."
+ ],
+ "Işingizni oldin körsam böladimi?": [
+  "Можно сначала посмотреть ваши работы?",
+  "Can I see your work first?"
+ ],
+ "Ha. Loyihalar sahifasida işlab turgan loyihalar bor — oçib köring, yoqqanini aytsangiz, şunga öxşaşini sizning biznesingizga moslab qilamiz.": [
+  "Да. На странице «Проекты» есть работающие проекты — откройте и посмотрите. Скажите, что понравилось, и сделаем похожее под ваш бизнес.",
+  "Yes. The Projects page has live projects you can open. Tell us which one you like and we will build something similar for your business."
+ ],
+ "Qança vaqtda tayyor böladi?": [
+  "Сколько времени это займёт?",
+  "How long does it take?"
+ ],
+ "Oddiy bot ≈ 3–7 kun, bir sahifali sayt ≈ 5–10 kun, bot + içki menyu ≈ 2–3 hafta, internet-dökon ≈ 3–5 hafta. Aniq muddat kelişuvda yozma belgilanadi.": [
+  "Простой бот ≈ 3–7 дней, одностраничный сайт ≈ 5–10 дней, бот + встроенное меню ≈ 2–3 недели, интернет-магазин ≈ 3–5 недель. Точный срок фиксируется письменно при согласовании.",
+  "A simple bot ≈ 3–7 days, a one-page website ≈ 5–10 days, a bot + in-chat menu ≈ 2–3 weeks, an online store ≈ 3–5 weeks. The exact timeline is set in writing when we agree on the work."
+ ],
+ "Topşirgandan keyin muammo çiqsa-çi?": [
+  "А если после сдачи возникнет проблема?",
+  "What if something breaks after delivery?"
+ ],
+ "Doimiy xizmat bor: server va domen, işlaşini kuzatiş, kiçik özgarişlar. Oylik qöllab-quvvatlaş ≈ 500 ming söm/oydan; aniq narx işga qarab kelişiladi.": [
+  "Есть постоянная поддержка: сервер и домен, наблюдение за работой, небольшие изменения. Ежемесячная поддержка от ≈ 500 тыс. сум в месяц; точная цена зависит от объёма.",
+  "We offer ongoing support: server and domain, monitoring and small changes. Monthly support starts at ≈ 500K UZS per month; the exact price depends on the work."
+ ],
+ "Buyurtma qayerga keladi?": [
+  "Куда приходят заказы?",
+  "Where do orders go?"
+ ],
+ "Telegram'ingizga: özingizga yoki xodimlar guruhiga. Atoyöda har buyurtma ostida «Qabul qiliş», «Yetkazişda», «Yakunlandi» tugmalari bor edi — bosilsa, mijoz ham holatni körardi.": [
+  "В ваш Telegram: лично вам или в группу сотрудников. У Atoyo под каждым заказом были кнопки «Принять», «В доставке», «Завершён» — после нажатия статус видел и клиент.",
+  "To your Telegram: to you personally or to a staff group. In Atoyo every order had the buttons “Accept”, “Out for delivery” and “Completed”, and the customer saw the status too."
+ ],
+ "Narx va mahsulotni özim özgartira olamanmi?": [
+  "Смогу ли я сам менять цены и товары?",
+  "Can I change prices and products myself?"
+ ],
+ "Ha. Internet-dökon va «Bot + içki menyu» paketlarida admin panel bor: mahsulot, narx va buyurtmalarni özingiz boşqarasiz.": [
+  "Да. В пакетах «Интернет-магазин» и «Бот + встроенное меню» есть админ-панель: товарами, ценами и заказами управляете сами.",
+  "Yes. The online store and “Bot + in-chat menu” packages include an admin panel, so you manage products, prices and orders yourself."
+ ],
+ "Domen va server kimda turadi?": [
+  "У кого находятся домен и сервер?",
+  "Who looks after the domain and server?"
+ ],
+ "Köp söraladigan savollar": [
+  "Частые вопросы",
+  "Frequently asked questions"
+ ],
+ "Narx, muddat, tölov, server va buyurtma qayerga kelişi haqida. Javob topilmasa —": [
+  "О ценах, сроках, оплате, сервере и о том, куда приходят заказы. Не нашли ответ —",
+  "About prices, timelines, payment, servers and where orders go. Can't find the answer?"
+ ],
+ "savol yuboring": [
+  "задайте вопрос",
+  "Ask us"
+ ],
+ "Narx va tölov": [
+  "Цена и оплата",
+  "Price and payment"
+ ],
+ "Iş jarayoni": [
+  "Процесс работы",
+  "How the work goes"
+ ],
+ "Ha. <a href=\"/loyihalar/\">Loyihalar</a> sahifasida işlab turgan loyihalar bor — oçib köring, yoqqanini aytsangiz, şunga öxşaşini sizning biznesingizga moslab qilamiz.": [
+  "Да. На странице «<a href=\"/loyihalar/\">Проекты</a>» есть работающие проекты — откройте и посмотрите. Скажите, что понравилось, и сделаем похожее под ваш бизнес.",
+  "Yes. The <a href=\"/loyihalar/\">Projects</a> page has live projects you can open. Tell us which one you like and we will build something similar for your business."
+ ],
+ "Texnik savollar": [
+  "Технические вопросы",
+  "Technical questions"
+ ],
+ "Buyurtma bering yoki savol yuboring: ariza töğridan-töğri Telegram'ga keladi. Dökon uçun buyurtma sayti, Telegram bot va admin panel.": [
+  "Оставьте заказ или задайте вопрос: заявка приходит прямо в Telegram. Сайт для заказов, Telegram-бот и админ-панель для магазина.",
+  "Place an order or ask a question: your request goes straight to our Telegram. Ordering websites, Telegram bots and admin panels for shops."
+ ],
+ "Boğlaniş: buyurtma yoki savol — Telegram bot va dökon sayti": [
+  "Контакты: заказ или вопрос — Telegram-бот и сайт магазина",
+  "Contact: order or ask about a Telegram bot or store website"
+ ],
+ "Boğlaniş": [
+  "Контакты",
+  "Contact"
+ ],
+ "Ariza turi": [
+  "Тип заявки",
+  "Request type"
+ ],
+ "Ariza formasi": [
+  "Форма заявки",
+  "Request form"
+ ],
+ "Masalan: oziq-ovqat dökonimga katalog va buyurtma sayti kerak": [
+  "Например: продуктовому магазину нужен сайт с каталогом и заказами",
+  "For example: my grocery store needs a website with a catalog and orders"
+ ],
+ "Boğlaniş: buyurtma yoki savol": [
+  "Контакты: заказ или вопрос",
+  "Contact: order or question"
+ ],
+ "Formani töldiring — ariza töğridan-töğri bizga keladi. Telegram'da yoziş ham mumkin.": [
+  "Заполните форму — заявка придёт прямо к нам. Можно написать и в Telegram.",
+  "Fill in the form and your request comes straight to us. You can also write on Telegram."
+ ],
+ "Savol": [
+  "Вопрос",
+  "Question"
+ ],
+ "Nima kerakligini yozing. Vazifangizni körib çiqib, 1 kun içida aniq narx va muddatni aytamiz.": [
+  "Напишите, что вам нужно. Изучим задачу и в течение 1 дня назовём точную цену и срок.",
+  "Tell us what you need. We will study the task and give you an exact price and timeline within 1 day."
+ ],
+ "Savolingizni yozing — javob beramiz.": [
+  "Напишите свой вопрос — мы ответим.",
+  "Write your question and we will answer."
+ ],
+ "Qaysi yönaliş?": [
+  "Какое направление?",
+  "Which service?"
+ ],
+ "CRM va hisob tizimi": [
+  "CRM и система учёта",
+  "CRM and accounting system"
+ ],
+ "Sayt, bot yoki ilova": [
+  "Сайт, бот или приложение",
+  "Website, bot or app"
+ ],
+ "Nima kerak?": [
+  "Что нужно?",
+  "What do you need?"
+ ],
+ "Arizangiz töğridan-töğri bizga keladi. Server işlamasa, Telegram çati tayyor matn bilan oçiladi.": [
+  "Заявка приходит прямо к нам. Если сервер не отвечает, откроется чат Telegram с готовым текстом.",
+  "Your request comes straight to us. If the server is down, a Telegram chat opens with the text ready."
+ ],
+ "Formasiz yoziş": [
+  "Написать без формы",
+  "Write without the form"
+ ],
+ "Telegram'da töğridan-töğri yozing yoki kanalda yangiliklarni kuzating.": [
+  "Напишите нам прямо в Telegram или следите за новостями в канале.",
+  "Message us directly on Telegram or follow the news in our channel."
+ ],
+ "Nusxalaş": [
+  "Копировать",
+  "Copy"
+ ],
+ "Qöqon şahri": [
+  "г. Коканд",
+  "Kokand city"
+ ],
+ "Nima kerakligini aniq bilmaysizmi?": [
+  "Не уверены, что именно нужно?",
+  "Not sure what you need?"
+ ],
+ "5 daqiqalik sörovnomani töldiring →": [
+  "Пройдите опрос на 5 минут →",
+  "Take the 5-minute survey →"
+ ],
+ "Keyin nima böladi": [
+  "Что будет дальше",
+  "What happens next"
+ ],
+ "Biznesingizda hozir iş qanday ketadi va nima kerakligini belgilang: mijozlar, buyurtma, kassa, ombor, hisobot, bot yoki sayt. 5 daqiqa, bepul.": [
+  "Отметьте, как сейчас устроена работа и что нужно вашему бизнесу: клиенты, заказы, касса, склад, отчёты, бот или сайт. 5 минут, бесплатно.",
+  "Tell us how your business runs now and what it needs: clients, orders, cash desk, stock, reports, a bot or a website. 5 minutes, free."
+ ],
+ "Biznesingizga qanday tizim kerak? Qisqa sörovnoma": [
+  "Какая система нужна вашему бизнесу? Короткий опрос",
+  "What system does your business need? A short survey"
+ ],
+ "Sörovnoma": [
+  "Опрос",
+  "Survey"
+ ],
+ "Masalan: dökon, öquv markaz, klinika, ustaxona": [
+  "Например: магазин, учебный центр, клиника, мастерская",
+  "For example: a shop, learning center, clinic, workshop"
+ ],
+ "Daftar, Excel, dastur nomi…": [
+  "Тетрадь, Excel, название программы…",
+  "Notebook, Excel, name of a program…"
+ ],
+ "Telefon, Telegram, Instagram, özi keladi…": [
+  "Телефон, Telegram, Instagram, приходят сами…",
+  "Phone, Telegram, Instagram, walk-ins…"
+ ],
+ "Masalan: qoldiqni sanaş, çek, qayta qönğiroq…": [
+  "Например: подсчёт остатков, чеки, повторные звонки…",
+  "For example: counting stock, receipts, calling back…"
+ ],
+ "Taxminan bölsa ham böladi": [
+  "Можно примерно",
+  "A rough number is fine"
+ ],
+ "Kompyuter, telefon, printer, skaner; internet bormi": [
+  "Компьютер, телефон, принтер, сканер; есть ли интернет",
+  "Computer, phone, printer, scanner; is there internet"
+ ],
+ "Masalan: 2 oyda, özim": [
+  "Например: за 2 месяца, решаю сам",
+  "For example: in 2 months, I decide myself"
+ ],
+ "Mijozlar röyxati va tarixi": [
+  "Список и история клиентов",
+  "Client list and history"
+ ],
+ "Izoh (ixtiyoriy)": [
+  "Комментарий (необязательно)",
+  "Comment (optional)"
+ ],
+ "Buyurtma yoki qabulga yoziş": [
+  "Заказ или запись на приём",
+  "Orders or appointments"
+ ],
+ "Navbat va jadval": [
+  "Очередь и расписание",
+  "Queue and schedule"
+ ],
+ "Kassa va çek": [
+  "Касса и чек",
+  "Cash desk and receipts"
+ ],
+ "Ombor va qoldiq": [
+  "Склад и остатки",
+  "Warehouse and stock"
+ ],
+ "Hisobot": [
+  "Отчёты",
+  "Reports"
+ ],
+ "Xodimlar va ruxsatlar": [
+  "Сотрудники и права",
+  "Staff and permissions"
+ ],
+ "Telegram bot va xabarnoma": [
+  "Telegram-бот и уведомления",
+  "Telegram bot and notifications"
+ ],
+ "Reklama sayti": [
+  "Рекламный сайт",
+  "Promo website"
+ ],
+ "Qöşimça talab": [
+  "Дополнительное требование",
+  "Additional requirement"
+ ],
+ "Umumiy izoh": [
+  "Общий комментарий",
+  "General comment"
+ ],
+ "Esdan çiqmasin…": [
+  "Чтобы не забыть…",
+  "Anything else to remember…"
+ ],
+ "Javoblarni yuboriş": [
+  "Отправить ответы",
+  "Send answers"
+ ],
+ "Biznesingizga qanday tizim kerak?": [
+  "Какая система нужна вашему бизнесу?",
+  "What system does your business need?"
+ ],
+ "Har qanday soha uçun. Hammasiga javob beriş şart emas — bilganingizni yozing, qolganini gaplaşib olamiz.": [
+  "Для любой сферы. Отвечать на всё необязательно — напишите, что знаете, остальное обсудим.",
+  "For any field. You don't have to answer everything: write what you know and we'll discuss the rest."
+ ],
+ "Diqqat:": [
+  "Внимание:",
+  "Please note:"
+ ],
+ "mijozlaringizning ismi, telefoni, taşxisi yoki boşqa şaxsiy ma'lumotini bu yerga yozmang. Faqat iş tartibini yozing.": [
+  "не указывайте здесь имена, телефоны, диагнозы и другие личные данные ваших клиентов. Опишите только порядок работы.",
+  "do not enter your customers' names, phone numbers, diagnoses or other personal data here. Describe only how the work is done."
+ ],
+ "1. Hozirgi holat": [
+  "1. Как сейчас",
+  "1. How it works now"
+ ],
+ "Biznesingiz turi": [
+  "Вид бизнеса",
+  "Type of business"
+ ],
+ "Hozir hisobni nimada yuritasiz?": [
+  "В чём сейчас ведёте учёт?",
+  "What do you keep records in now?"
+ ],
+ "Mijoz yoki buyurtma qayerdan keladi, kim yozib oladi?": [
+  "Откуда приходят клиенты или заказы и кто их записывает?",
+  "Where do clients or orders come from, and who writes them down?"
+ ],
+ "Qaysi iş eng köp vaqt oladi yoki qayerda xato çiqadi?": [
+  "Что занимает больше всего времени или где бывают ошибки?",
+  "What takes the most time, or where do mistakes happen?"
+ ],
+ "Kuniga neçta mijoz, neçta xodim işlaydi?": [
+  "Сколько клиентов в день и сколько сотрудников?",
+  "How many clients a day and how many staff?"
+ ],
+ "Qanday qurilmalar bor?": [
+  "Какая есть техника?",
+  "What devices do you have?"
+ ],
+ "Qaçongaça kerak va qarorni kim qiladi?": [
+  "К какому сроку нужно и кто принимает решение?",
+  "When do you need it, and who decides?"
+ ],
+ "2. Nimalar kerak": [
+  "2. Что нужно",
+  "2. What you need"
+ ],
+ "Ism böyiça topiladi, oldingi xaridi yoki murojaati körinadi.": [
+  "Поиск по имени, видны прошлые покупки или обращения.",
+  "Search by name and see past purchases or visits."
+ ],
+ "Kerak": [
+  "Нужно",
+  "Need it"
+ ],
+ "Keyin": [
+  "Позже",
+  "Later"
+ ],
+ "Kerak emas": [
+  "Не нужно",
+  "Don't need it"
+ ],
+ "Mijoz özi yoziladi, xodim bitta röyxatda köradi.": [
+  "Клиент записывается сам, сотрудник видит всё в одном списке.",
+  "Clients book themselves and staff see everything in one list."
+ ],
+ "Kim qaçon kelişi va qaysi xodim böşligi körinadi.": [
+  "Видно, кто когда придёт и какой сотрудник свободен.",
+  "See who comes when and which staff member is free."
+ ],
+ "Tölov olinadi, çek çiqadi, kun oxirida hisob tayyor.": [
+  "Приём оплаты, чек и готовый итог в конце дня.",
+  "Take payments, print receipts and get the totals at the end of the day."
+ ],
+ "Kirim, çiqim va tugayotgan tovar haqida ogohlantiriş.": [
+  "Приход, расход и предупреждение о товаре, который заканчивается.",
+  "Goods in, goods out and a warning when stock runs low."
+ ],
+ "Tuşum, xarajat va eng köp sotilganlar bir oynada.": [
+  "Выручка, расходы и самые продаваемые товары на одном экране.",
+  "Revenue, expenses and bestsellers on one screen."
+ ],
+ "Har kim faqat öziga keraklisini köradi.": [
+  "Каждый видит только то, что ему нужно.",
+  "Everyone sees only what they need."
+ ],
+ "Yangi buyurtma yoki eslatma Telegram'ga keladi.": [
+  "Новый заказ или напоминание приходит в Telegram.",
+  "New orders and reminders arrive in Telegram."
+ ],
+ "Google'dan topişadi va saytdan ariza qoldirişadi.": [
+  "Вас находят в Google и оставляют заявку на сайте.",
+  "People find you on Google and send a request on the site."
+ ],
+ "+ Yana bittasini qöşiş": [
+  "+ Добавить ещё",
+  "+ Add another"
+ ],
+ "3. Yana nima deysiz?": [
+  "3. Что ещё добавите?",
+  "3. Anything else?"
+ ],
+ "4. Sizga qanday boğlanay?": [
+  "4. Как с вами связаться?",
+  "4. How can we reach you?"
+ ],
+ "Javoblar töğridan-töğri bizga keladi. Yozganlaringiz yuborilgunça şu qurilmada saqlanib turadi (ism va telefon saqlanmaydi).": [
+  "Ответы приходят прямо к нам. До отправки они хранятся на этом устройстве (имя и телефон не сохраняются).",
+  "Your answers come straight to us. Until you send them, they are kept on this device (your name and phone are not saved)."
+ ],
+ "Qöqondagi santexnika dökoniga qilingan sayt, Telegram bot, kanal, Android ilova va admin panel.": [
+  "Сайт, Telegram-бот, канал, Android-приложение и админ-панель для магазина сантехники в Коканде.",
+  "A website, Telegram bot, channel, Android app and admin panel for a plumbing store in Kokand."
+ ],
+ "Atoyo Santexnika — misol": [
+  "Atoyo Santexnika — пример",
+  "Atoyo Santexnika case study"
+ ],
+ "Dökonga sayt, bot va ilova: oldin qanday edi, nima qilindi.": [
+  "Сайт, бот и приложение для магазина: как было раньше и что сделано.",
+  "A website, bot and app for a store: how it was before and what was done."
+ ],
+ "Atoyo Santexnika: dökon uçun sayt, Telegram bot va admin panel — misol": [
+  "Atoyo Santexnika: сайт, Telegram-бот и админ-панель магазина — пример",
+  "Atoyo Santexnika: a store website, Telegram bot and admin panel"
+ ],
+ "← Loyihalar": [
+  "← Проекты",
+  "← Projects"
+ ],
+ "⏸ Sayt töxtatilgan (2026-10-26) — repo private": [
+  "⏸ Сайт остановлен (26.10.2026) — закрытый репозиторий",
+  "⏸ Website stopped (2026-10-26), private repo"
+ ],
+ "Qöqondagi santexnika va isitiş jihozlari dökoni. Mahsulot köp — sayt 10 000 dan ortiq mahsulotga möljallab qilingan.": [
+  "Магазин сантехники и отопительного оборудования в Коканде. Ассортимент большой — сайт рассчитан более чем на 10 000 товаров.",
+  "A plumbing and heating store in Kokand with a large range: the website is designed for more than 10,000 products."
+ ],
+ "Oldin qanday edi": [
+  "Как было раньше",
+  "How it was before"
+ ],
+ "Savdo Telegram kanali va telefon orqali ketardi. Mijoz narxni biliş uçun yozardi, sotuvçi kun böyi şunga javob berardi. Narx özgarsa, kanalda eskisi qolib ketardi. Buyurtmalar qölda yozilardi.": [
+  "Торговля шла через канал в Telegram и по телефону. Клиент писал, чтобы узнать цену, продавец отвечал на это весь день. Если цена менялась, в канале оставалась старая. Заказы записывали вручную.",
+  "Sales went through a Telegram channel and by phone. Customers wrote to ask for prices and the seller answered all day. When a price changed, the old one stayed in the channel. Orders were written down by hand."
+ ],
+ "Sayt.": [
+  "Сайт.",
+  "Website."
+ ],
+ "Katalog, qidiruv, filtr, savat. Röyxatdan ötmasdan ham buyurtma beriş mumkin. Özbek, rus, ingliz tilida.": [
+  "Каталог, поиск, фильтры, корзина. Заказать можно и без регистрации. На узбекском, русском и английском.",
+  "Catalog, search, filters and a cart. Customers can order without signing up. In Uzbek, Russian and English."
+ ],
+ "Buyurtmalar guruhga.": [
+  "Заказы в группу.",
+  "Orders to a group."
+ ],
+ "Har buyurtma xodimlar guruhiga tuşadi. Ostida tugmalar bor: \"Qabul qiliş\", \"Yetkazişda\", \"Yakunlandi\". Bosilsa, mijoz ham holatni köradi.": [
+  "Каждый заказ приходит в группу сотрудников. Под ним кнопки: «Принять», «В доставке», «Завершён». После нажатия статус видит и клиент.",
+  "Every order goes to the staff group. Below it are the buttons “Accept”, “Out for delivery” and “Completed”. When one is pressed, the customer sees the status too."
+ ],
+ "@Atoyo_uz_bot": [
+  "@Atoyo_uz_bot",
+  "@Atoyo_uz_bot"
+ ],
+ ". Saytga kirmasdan, botning özida qidirib buyurtma beriş mumkin.": [
+  ". Можно найти товар и заказать прямо в боте, не заходя на сайт.",
+  ". Customers can search and order in the bot without visiting the website."
+ ],
+ "Kanal.": [
+  "Канал.",
+  "Channel."
+ ],
+ "Yangi mahsulot rasmi va narxi bilan özi e'lon qilinadi.": [
+  "Новый товар публикуется сам, с фото и ценой.",
+  "New products are posted automatically with a photo and price."
+ ],
+ "Android ilova.": [
+  "Android-приложение.",
+  "Android app."
+ ],
+ "Saytdagi hamma narsa telefonda, yangi buyurtma holati haqida xabar keladi.": [
+  "Всё, что есть на сайте, — в телефоне; приходят уведомления о статусе заказа.",
+  "Everything from the website on the phone, with notifications about order status."
+ ],
+ "Admin panel.": [
+  "Админ-панель.",
+  "Admin panel."
+ ],
+ "AI yordamçi": [
+  "AI-помощник",
+  "AI assistant"
+ ],
+ "saytda, ilovada va botda. Mijoz savoliga javob beradi, narx va qoldiqni bazadan oladi, botda buyurtmani özi qabul qiladi.": [
+  "на сайте, в приложении и боте. Отвечает на вопросы клиентов, берёт цены и остатки из базы, в боте сам принимает заказ.",
+  "on the website, in the app and in the bot. It answers customer questions, takes prices and stock from the database and accepts orders in the bot."
+ ],
+ "AI kontent.": [
+  "AI-контент.",
+  "AI content."
+ ],
+ "Mahsulotning özbekça nomi va rasmi kiritilsa, AI tavsif yozadi va rus, ingliz tiliga tarjima qiladi. Oddiy rasmdan katalog rasmi yasaydi: oq fon, interyer, boşqa rakurs.": [
+  "По узбекскому названию и фото товара AI пишет описание и переводит его на русский и английский. Из обычного фото делает каталожное: белый фон, интерьер, другой ракурс.",
+  "From a product's Uzbek name and photo, AI writes a description and translates it into Russian and English. It turns an ordinary photo into a catalog one: white background, interior, another angle."
+ ],
+ "Ombor va hisobot.": [
+  "Склад и отчёты.",
+  "Stock and reports."
+ ],
+ "Kirim, çiqim, qaytiş, sanoq. Tuşum, foyda, örtaça çek, eng köp sotilganlar. Katalogni Excel'dan yuklaş.": [
+  "Приход, расход, возврат, пересчёт. Выручка, прибыль, средний чек, самые продаваемые товары. Загрузка каталога из Excel.",
+  "Goods in, goods out, returns, stocktaking. Revenue, profit, average order and bestsellers. Catalog import from Excel."
+ ],
+ "Optom kabinet.": [
+  "Оптовый кабинет.",
+  "Wholesale account."
+ ],
+ "Viloyatdagi dökonlar maxfiy kalit bilan kirib, optom narxni köradi.": [
+  "Магазины из регионов входят по секретному ключу и видят оптовые цены.",
+  "Shops from other regions sign in with a secret key and see wholesale prices."
+ ],
+ "Dökondagi televizor.": [
+  "Телевизор в магазине.",
+  "In-store TV."
+ ],
+ "Mahsulotlar katta rasm, narx va QR kod bilan aylanib turadi — faqat brauzer kerak.": [
+  "Товары сменяют друг друга: крупное фото, цена и QR-код — нужен только браузер.",
+  "Products rotate with a large photo, price and QR code. All it needs is a browser."
+ ],
+ "iPhone va kompyuter.": [
+  "iPhone и компьютер.",
+  "iPhone and computer."
+ ],
+ "iPhone uçun saytni boş ekranga qöşib ilovadek işlatiş (PWA), dökon kompyuteri uçun ilova.": [
+  "На iPhone сайт добавляется на главный экран и работает как приложение (PWA), для компьютера магазина есть программа.",
+  "On iPhone the website can be added to the home screen and used like an app (PWA); there is an app for the store computer."
+ ],
+ "3D köriniş": [
+  "3D-просмотр",
+  "3D view"
+ ],
+ "(sinov). Mahsulot modelini barmoq bilan aylantiriş, rangini almaştiriş.": [
+  "(тест). Модель товара можно вращать пальцем и менять цвет.",
+  "(experimental). Rotate a product model with your finger and change its color."
+ ],
+ "Xarajat nazorati.": [
+  "Контроль расходов.",
+  "Cost control."
+ ],
+ "Server, AI, domen, SMS tölovlari muddati yaqinlaşsa, guruhga eslatma keladi. AI sarfiga limit bor.": [
+  "Когда подходит срок оплаты сервера, AI, домена или SMS, в группу приходит напоминание. На расходы AI стоит лимит.",
+  "When a server, AI, domain or SMS payment is due, a reminder goes to the group. AI spending has a limit."
+ ],
+ "Tizim töliq işladi: mijoz narxni özi körib buyurtma berdi, sotuvçi buyurtmani Telegram'da bitta tugma bilan qabul qildi, narx hamma joyda bir xil edi. Katalogga ≈500 mahsulot kiritildi.": [
+  "Система работала полностью: клиент сам видел цену и заказывал, продавец принимал заказ в Telegram одной кнопкой, цена везде была одинаковой. В каталог внесли ≈500 товаров.",
+  "The system worked in full: customers saw prices and ordered themselves, the seller accepted orders in Telegram with one button, and prices were the same everywhere. About 500 products were added to the catalog."
+ ],
+ "2026-10-26 da töxtatildi: dökon xodimlarining tizimni har kuni yuritişga vaqti yöq edi. Kod saqlangan — boşqa dökonga moslab işga tuşiriş mumkin.": [
+  "Остановлена 26.10.2026: у сотрудников не было времени вести систему каждый день. Код сохранён — его можно адаптировать и запустить для другого магазина.",
+  "It was stopped on 2026-10-26 because the staff had no time to run it every day. The code is kept and can be adapted and launched for another store."
+ ],
+ "Bölmagan: jonli onlayn tölov — Payme/Click integratsiyasi kodda tayyor, merchant kaliti ulanmagan edi; katalog töliq töldirilmagan edi, Android ilova Play Market'da emas edi.": [
+  "Чего не было: живой онлайн-оплаты — интеграция Payme/Click готова в коде, но ключ мерчанта не подключили; каталог был заполнен не полностью, Android-приложения не было в Play Market.",
+  "What was missing: live online payment (the Payme/Click integration is ready in code but the merchant key was not connected), the catalog was not fully filled, and the Android app was not on Google Play."
+ ],
+ "Menga ham şunaqasi kerak — yoziş": [
+  "Хочу такую же — написать",
+  "I want one too — write to us"
+ ],
+ "Loyihani muhokama qiliş": [
+  "Обсудить проект",
+  "Discuss your project"
+ ],
+ "Loyihalarni köriş": [
+  "Смотреть проекты",
+  "View projects"
+ ],
+ "Bugun": [
+  "Сегодня",
+  "Today"
+ ],
+ "Namuna": [
+  "Пример",
+  "Sample"
+ ],
+ "Tuşum": [
+  "Выручка",
+  "Revenue"
+ ],
+ "4,2 mln": [
+  "4,2 млн",
+  "4.2M"
+ ],
+ "Qarz": [
+  "Долги",
+  "Debts"
+ ],
+ "1,1 mln": [
+  "1,1 млн",
+  "1.1M"
+ ],
+ "Ingliz tili, 2-guruh": [
+  "Английский, группа 2",
+  "English, group 2"
+ ],
+ "Tölandi": [
+  "Оплачено",
+  "Paid"
+ ],
+ "Matematika, 1-guruh": [
+  "Математика, группа 1",
+  "Math, group 1"
+ ],
+ "3 kun qoldi": [
+  "осталось 3 дня",
+  "3 days left"
+ ],
+ "Ulgurji buyurtma": [
+  "Оптовый заказ",
+  "Wholesale order"
+ ],
+ "Oziq-ovqat dökoni: uç tilli katalog, savat va admin panel.": [
+  "Продуктовый магазин: каталог на трёх языках, корзина и админ-панель.",
+  "Grocery store: a catalog in three languages, cart and admin panel."
+ ],
+ "Google Play'da": [
+  "В Google Play",
+  "On Google Play"
+ ],
+ "Xotira öyini: turnir, bosslar va olmos bellaşuvi.": [
+  "Игра на память: турнир, боссы и дуэль за алмазы.",
+  "A memory game: tournament, bosses and a diamond duel."
+ ],
+ "Rasm va video ulaşiş ilovasi.": [
+  "Приложение для обмена фото и видео.",
+  "A photo and video sharing app."
+ ],
+ "Qöqon haqidagi onlayn 3D öyin.": [
+  "Онлайн 3D-игра о Коканде.",
+  "An online 3D game about Kokand."
+ ],
+ "Bolalar kiyimi dökoni: sayt va Android ilova.": [
+  "Магазин детской одежды: сайт и Android-приложение.",
+  "Children's clothing store: website and Android app."
+ ],
+ "Beta": [
+  "Бета",
+  "Beta"
+ ],
+ "Özbek tilidagi messenjer.": [
+  "Мессенджер на узбекском языке.",
+  "A messenger in Uzbek."
+ ],
+ "Gaplaşamiz": [
+  "Обсуждаем",
+  "We talk"
+ ],
+ "Işingiz qanday yurişini va qayerda qiynalayotganingizni aytasiz": [
+  "Рассказываете, как идёт работа и где возникают трудности",
+  "You tell us how your work runs and where it gets difficult"
+ ],
+ "Kelişamiz": [
+  "Договариваемся",
+  "We agree"
+ ],
+ "Nima qilinadi, narx va muddat yozma. 50% oldindan": [
+  "Объём работ, цена и срок письменно. 50% предоплата",
+  "Scope, price and timeline in writing. 50% up front"
+ ],
+ "Quramiz va körsatamiz": [
+  "Разрабатываем и показываем",
+  "We build and show"
+ ],
+ "Har bosqiçda natijani körib turasiz": [
+  "Видите результат на каждом этапе",
+  "You see the result at every stage"
+ ],
+ "Işga tuşiramiz": [
+  "Запускаем",
+  "We launch"
+ ],
+ "Qanday işlatişni örgatamiz. Qolgan 50% şu yerda": [
+  "Учим пользоваться. Остальные 50% на этом этапе",
+  "We show you how to use it. The other 50% is due here"
+ ],
+ "Narxni hisoblaş": [
+  "Рассчитать цену",
+  "Estimate the price"
+ ],
+ "Sörovnomani töldiriş": [
+  "Заполнить опрос",
+  "Take the survey"
+ ],
+ "Dökon buyurtmalari": [
+  "Заказы магазина",
+  "Store orders"
+ ],
+ "guruh · bot": [
+  "группа · бот",
+  "group · bot"
+ ],
+ "Qabul qiliş": [
+  "Принять",
+  "Accept"
+ ],
+ "Yetkazişda": [
+  "В доставке",
+  "Out for delivery"
+ ],
+ "Yakunlandi": [
+  "Завершён",
+  "Completed"
+ ],
+ "Telegram'da yoziş": [
+  "Написать в Telegram",
+  "Message on Telegram"
+ ],
+ "Muddat:": [
+  "Срок:",
+  "Timeline:"
+ ],
+ "Narx:": [
+  "Цена:",
+  "Price:"
+ ],
+ "Muddat va narx:": [
+  "Срок и цена:",
+  "Timeline and price:"
+ ],
+ "vazifangizni körib çiqib, 1 kun içida aytamiz": [
+  "изучим задачу и назовём в течение 1 дня",
+  "we study the task and tell you within 1 day"
+ ],
+ "Arizangiz yuborildi": [
+  "Заявка отправлена",
+  "Your request has been sent"
+ ],
+ "Tez orada boğlanamiz.": [
+  "Скоро свяжемся с вами.",
+  "We will get in touch soon."
+ ],
+ "Google Play": [
+  "Google Play",
+  "Google Play"
+ ],
+ "Öynaş": [
+  "Играть",
+  "Play"
+ ],
+ "Treyler": [
+  "Трейлер",
+  "Trailer"
+ ],
+ "Telegram'da": [
+  "В Telegram",
+  "On Telegram"
+ ],
+ "3D Lab": [
+  "3D Lab",
+  "3D Lab"
+ ],
+ "GitLab": [
+  "GitLab",
+  "GitLab"
+ ],
+ "Bizda. Ularni özimiz ulaymiz va özimiz qarab turamiz — siz har oy serverga pul tölaş, muddatini kuzatiş bilan ovora bölmaysiz. Server va domen xarajati oylik xizmat töloviga qöşiladi.": [
+  "У нас. Подключаем и обслуживаем их сами — вам не нужно каждый месяц платить за сервер и следить за сроками. Расходы на сервер и домен входят в ежемесячную оплату.",
+  "We do. We set them up and maintain them, so you don't have to pay for the server every month or watch the dates. Server and domain costs are included in the monthly fee."
+ ],
+ "Telegram kanal": [
+  "Канал в Telegram",
+  "Telegram channel"
+ ],
+ "Ariza bizga keladi": [
+  "Заявка приходит к нам",
+  "We receive your request"
+ ],
+ "Telegram orqali darhol": [
+  "Сразу, через Telegram",
+  "Right away, via Telegram"
+ ],
+ "Boğlanamiz": [
+  "Связываемся с вами",
+  "We contact you"
+ ],
+ "Telefon yoki Telegram orqali": [
+  "По телефону или в Telegram",
+  "By phone or Telegram"
+ ],
+ "Aniq taklif": [
+  "Точное предложение",
+  "An exact offer"
+ ],
+ "Narx va muddat — yozma": [
+  "Цена и срок — письменно",
+  "Price and timeline in writing"
+ ],
+ "Javoblaringiz yuborildi": [
+  "Ответы отправлены",
+  "Your answers have been sent"
+ ],
+ "Körib çiqib, boğlanamiz.": [
+  "Изучим и свяжемся с вами.",
+  "We will review them and get in touch."
+ ]
+}

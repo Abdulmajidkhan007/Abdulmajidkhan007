@@ -22,6 +22,7 @@ kompyuter, kanal matnlari, post qoralamalari) — yopiq **`Abdulmajidkhan007/huj
   `boglanish/` (forma: Demo/Buyurtma/Savol), `sorovnoma/` (umumiy so'rovnoma → Worker `POST /sorovnoma`),
   `demo-atoyo.html` va `demo-klinika.html` (noindex, namuna ma'lumot); umumiy `assets/site.css` va `assets/site.js`, `assets/icons.svg` (ikonkalar), `assets/logo.svg`, `assets/fonts/`; header/footer
   hamma sahifada bir xil (`tests/site.mjs` tekshiradi); `robots.txt`, `sitemap.xml`, `llms.txt` (AI agentlar uchun) — yangi sahifa qo'shilsa yangilanadi.
+  Tillar: `site/ru/` va `site/en/` qo'lda tahrirlanmaydi. O'zbekcha sahifa o'zgarsa, tarjimasini `tools/lugat.json` ga qo'shib, `python3 tools/til.py` ishga tushiriladi (yetishmagani: `--yoq`).
   `site/keys-atoyo.html` — keys sahifasi. Ariza formalari (`narxlar/`, `boglanish/`, `ariza-url` meta) `ARIZA_URL` ga (`ariza-worker/`,
   Cloudflare Worker — token GitHub Secrets → `.github/workflows/ariza-worker.yml` → Worker secret) yuboradi; URL bo'sh/xato bo'lsa
   Telegram chatini tayyor matn bilan ochadi

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- tools/til.py yasagan: o'zbekcha sahifani va tools/lugat.json ni tahrirlang. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What system does your business need? A short survey</title>
+<meta name="description" content="Tell us how your business runs now and what it needs: clients, orders, cash desk, stock, reports, a bot or a website. 5 minutes, free.">
+<link rel="canonical" href="https://nafisoft.uz/en/sorovnoma/">
+<link rel="alternate" hreflang="uz" href="https://nafisoft.uz/sorovnoma/">
+<link rel="alternate" hreflang="ru" href="https://nafisoft.uz/ru/sorovnoma/">
+<link rel="alternate" hreflang="en" href="https://nafisoft.uz/en/sorovnoma/">
+<link rel="alternate" hreflang="x-default" href="https://nafisoft.uz/sorovnoma/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="NafiSoft">
+<meta property="og:url" content="https://nafisoft.uz/en/sorovnoma/">
+<meta property="og:title" content="What system does your business need? A short survey">
+<meta property="og:description" content="Tell us how your business runs now and what it needs: clients, orders, cash desk, stock, reports, a bot or a website. 5 minutes, free.">
+<meta property="og:image" content="https://nafisoft.uz/img/atoyo-bosh.webp">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<!-- Ariza worker manzili (ariza-worker/; narxlar, boglanish va sorovnoma sahifalarida bir xil). Bo'sh bo'lsa — zaxira: Telegram chati. -->
+<meta name="ariza-url" content="https://ariza-worker.abdulmajidkhan.workers.dev">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<script>
+  // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
+  (function () {
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
+  })();
+</script>
+<link rel="preload" href="/assets/fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://nafisoft.uz/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Survey",
+      "item": "https://nafisoft.uz/en/sorovnoma/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/en/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logo"> NafiSoft</a>
+    <nav class="main-nav" id="main-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="/en/xizmatlar/">Services</a></li>
+        <li><a href="/en/narxlar/">Pricing</a></li>
+        <li><a href="/en/loyihalar/">Projects</a></li>
+        <li><a href="/en/kompaniya/">Company</a></li>
+        <li><a href="/en/savollar/">FAQ</a></li>
+        <li class="nav-cta"><a href="/en/boglanish/">Send a request</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <nav class="tillar" aria-label="Til">
+        <a href="/sorovnoma/" hreflang="uz" lang="uz">UZ</a>
+        <a href="/ru/sorovnoma/" hreflang="ru" lang="ru">RU</a>
+        <a href="/en/sorovnoma/" hreflang="en" lang="en" aria-current="true">EN</a>
+      </nav>
+      <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Light / dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol>
+      <li><a href="/en/">Home</a></li>
+      <li><span aria-current="page">Survey</span></li>
+    </ol></nav>
+    <h1>What system does your business need?</h1>
+    <p>For any field. You don't have to answer everything: write what you know and we'll discuss the rest.</p>
+  </div>
+  <section style="padding-top:24px">
+    <div class="wrap sv-wrap">
+      <form id="sorov-form" class="ariza-form" aria-label="Survey" novalidate>
+        <p class="sv-warn"><b>Please note:</b> do not enter your customers' names, phone numbers, diagnoses or other personal data here. Describe only how the work is done.</p>
+
+        <fieldset class="sv-set">
+          <legend>1. How it works now</legend>
+          <label><span>Type of business</span>
+            <input name="biznes" maxlength="80" placeholder="For example: a shop, learning center, clinic, workshop">
+          </label>
+          <label><span>What do you keep records in now?</span>
+            <textarea name="h0" data-savol="Hozir hisobni nimada yuritasiz?" rows="2" maxlength="300" placeholder="Notebook, Excel, name of a program…"></textarea>
+          </label>
+          <label><span>Where do clients or orders come from, and who writes them down?</span>
+            <textarea name="h1" data-savol="Mijoz yoki buyurtma qayerdan keladi, kim yozib oladi?" rows="2" maxlength="300" placeholder="Phone, Telegram, Instagram, walk-ins…"></textarea>
+          </label>
+          <label><span>What takes the most time, or where do mistakes happen?</span>
+            <textarea name="h2" data-savol="Qaysi ish eng ko'p vaqt oladi yoki qayerda xato chiqadi?" rows="2" maxlength="300" placeholder="For example: counting stock, receipts, calling back…"></textarea>
+          </label>
+          <label><span>How many clients a day and how many staff?</span>
+            <textarea name="h3" data-savol="Kuniga nechta mijoz, nechta xodim ishlaydi?" rows="2" maxlength="300" placeholder="A rough number is fine"></textarea>
+          </label>
+          <label><span>What devices do you have?</span>
+            <textarea name="h4" data-savol="Qanday qurilmalar bor?" rows="2" maxlength="300" placeholder="Computer, phone, printer, scanner; is there internet"></textarea>
+          </label>
+          <label><span>When do you need it, and who decides?</span>
+            <textarea name="h5" data-savol="Qachongacha kerak va qarorni kim qiladi?" rows="2" maxlength="300" placeholder="For example: in 2 months, I decide myself"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset class="sv-set">
+          <legend>2. What you need</legend>
+          <div class="sv-list" id="sv-list">
+          <div class="card sv-item" data-kerak="Mijozlar ro'yxati va tarixi">
+            <h3>Client list and history</h3>
+            <p>Search by name and see past purchases or visits.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Client list and history"><label><input type="radio" name="k0" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k0" value="Keyin"><span>Later</span></label><label><input type="radio" name="k0" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k0-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Client list and history — comment">
+          </div>
+          <div class="card sv-item" data-kerak="Buyurtma yoki qabulga yozish">
+            <h3>Orders or appointments</h3>
+            <p>Clients book themselves and staff see everything in one list.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Orders or appointments"><label><input type="radio" name="k1" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k1" value="Keyin"><span>Later</span></label><label><input type="radio" name="k1" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k1-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Orders or appointments — comment">
+          </div>
+          <div class="card sv-item" data-kerak="Navbat va jadval">
+            <h3>Queue and schedule</h3>
+            <p>See who comes when and which staff member is free.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Queue and schedule"><label><input type="radio" name="k2" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k2" value="Keyin"><span>Later</span></label><label><input type="radio" name="k2" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k2-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Queue and schedule — comment">
+          </div>
+          <div class="card sv-item" data-kerak="Kassa va chek">
+            <h3>Cash desk and receipts</h3>
+            <p>Take payments, print receipts and get the totals at the end of the day.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Cash desk and receipts"><label><input type="radio" name="k3" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k3" value="Keyin"><span>Later</span></label><label><input type="radio" name="k3" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k3-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Cash desk and receipts — comment">
+          </div>
+          <div class="card sv-item" data-kerak="Ombor va qoldiq">
+            <h3>Warehouse and stock</h3>
+            <p>Goods in, goods out and a warning when stock runs low.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Warehouse and stock"><label><input type="radio" name="k4" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k4" value="Keyin"><span>Later</span></label><label><input type="radio" name="k4" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k4-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Warehouse and stock — comment">
+          </div>
+          <div class="card sv-item" data-kerak="Hisobot">
+            <h3>Reports</h3>
+            <p>Revenue, expenses and bestsellers on one screen.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Reports"><label><input type="radio" name="k5" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k5" value="Keyin"><span>Later</span></label><label><input type="radio" name="k5" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k5-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Reports — comment">
+          </div>
+          <div class="card sv-item" data-kerak="Xodimlar va ruxsatlar">
+            <h3>Staff and permissions</h3>
+            <p>Everyone sees only what they need.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Staff and permissions"><label><input type="radio" name="k6" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k6" value="Keyin"><span>Later</span></label><label><input type="radio" name="k6" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k6-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Staff and permissions — comment">
+          </div>
+          <div class="card sv-item" data-kerak="Telegram bot va xabarnoma">
+            <h3>Telegram bot and notifications</h3>
+            <p>New orders and reminders arrive in Telegram.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Telegram bot and notifications"><label><input type="radio" name="k7" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k7" value="Keyin"><span>Later</span></label><label><input type="radio" name="k7" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k7-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Telegram bot and notifications — comment">
+          </div>
+          <div class="card sv-item" data-kerak="Reklama sayti">
+            <h3>Promo website</h3>
+            <p>People find you on Google and send a request on the site.</p>
+            <div class="sv-seg" role="radiogroup" aria-label="Promo website"><label><input type="radio" name="k8" value="Kerak"><span>Need it</span></label><label><input type="radio" name="k8" value="Keyin"><span>Later</span></label><label><input type="radio" name="k8" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input name="k8-izoh" data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Promo website — comment">
+          </div>
+          </div>
+          <button class="btn btn-ghost" type="button" id="sv-add">+ Add another</button>
+          <template id="sv-tpl">
+          <div class="card sv-item">
+            <input data-nom maxlength="80" placeholder="What do you need?" aria-label="What do you need?">
+            <div class="sv-seg" role="radiogroup" aria-label="Additional requirement"><label><input type="radio" name="yangi" value="Kerak"><span>Need it</span></label><label><input type="radio" name="yangi" value="Keyin"><span>Later</span></label><label><input type="radio" name="yangi" value="Kerak emas"><span>Don't need it</span></label></div>
+            <input data-izoh maxlength="200" placeholder="Comment (optional)" aria-label="Additional requirement — comment">
+          </div>
+          </template>
+        </fieldset>
+
+        <fieldset class="sv-set">
+          <legend>3. Anything else?</legend>
+          <textarea name="umumiy" maxlength="500" aria-label="General comment" placeholder="Anything else to remember…"></textarea>
+        </fieldset>
+
+        <fieldset class="sv-set">
+          <legend>4. How can we reach you?</legend>
+          <div class="row-2">
+            <label><span>Your name<span class="req" aria-hidden="true">*</span></span>
+              <input name="ism" autocomplete="name" required maxlength="60" placeholder="For example: Jasur">
+              <span class="fld-err" data-err="ism"></span>
+            </label>
+            <label><span>Phone<span class="req" aria-hidden="true">*</span></span>
+              <input name="tel" type="tel" autocomplete="tel" required maxlength="20" placeholder="+998 90 123 45 67">
+              <span class="fld-err" data-err="tel"></span>
+            </label>
+          </div>
+        </fieldset>
+        <input class="hp" name="sayt" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="sent" hidden role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><div><b>Your answers have been sent</b><span>We will review them and get in touch.</span></div></div>
+        <button class="btn btn-primary" type="submit"><span class="spin" hidden aria-hidden="true"></span><span class="btn-text" data-idle="Send answers">Send answers</span></button>
+        <p class="note">Your answers come straight to us. Until you send them, they are kept on this device (your name and phone are not saved).</p>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-row">
+    <p class="foot-copy">© 2026 NafiSoft</p>
+    <ul class="foot-links">
+      <li>Kokand</li>
+      <li><a href="tel:+998908545603">+998 90 854 56 03</a></li>
+      <li><a href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram</a></li>
+      <li><a href="https://t.me/NafiSoftUz" target="_blank" rel="noopener">Channel</a></li>
+      <li><a href="https://abdulmajid.uz" target="_blank" rel="noopener">Portfolio</a></li>
+      <li><a href="https://github.com/Abdulmajidkhan007" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

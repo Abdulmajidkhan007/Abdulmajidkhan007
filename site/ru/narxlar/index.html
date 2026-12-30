@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- tools/til.py yasagan: o'zbekcha sahifani va tools/lugat.json ni tahrirlang. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цены на Telegram-бот и сайт магазина: пакеты, сроки</title>
+<meta name="description" content="Telegram-бот ≈ 1,5 млн, сайт ≈ 3 млн, меню в боте ≈ 4,5 млн, интернет-магазин ≈ 8 млн сум и выше. Сроки, таблица сравнения и калькулятор цены.">
+<link rel="canonical" href="https://nafisoft.uz/ru/narxlar/">
+<link rel="alternate" hreflang="uz" href="https://nafisoft.uz/narxlar/">
+<link rel="alternate" hreflang="ru" href="https://nafisoft.uz/ru/narxlar/">
+<link rel="alternate" hreflang="en" href="https://nafisoft.uz/en/narxlar/">
+<link rel="alternate" hreflang="x-default" href="https://nafisoft.uz/narxlar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="NafiSoft">
+<meta property="og:url" content="https://nafisoft.uz/ru/narxlar/">
+<meta property="og:title" content="Цены на Telegram-бот и сайт магазина: пакеты, сроки">
+<meta property="og:description" content="Telegram-бот ≈ 1,5 млн, сайт ≈ 3 млн, меню в боте ≈ 4,5 млн, интернет-магазин ≈ 8 млн сум и выше. Сроки, таблица сравнения и калькулятор цены.">
+<meta property="og:image" content="https://nafisoft.uz/img/atoyo-bosh.webp">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<!-- Ariza worker manzili (ariza-worker/; narxlar va boglanish sahifalarida bir xil). Bo'sh bo'lsa — zaxira: Telegram chati. -->
+<meta name="ariza-url" content="https://ariza-worker.abdulmajidkhan.workers.dev">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<script>
+  // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
+  (function () {
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
+  })();
+</script>
+<link rel="preload" href="/assets/fonts/geologica-kirill.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://nafisoft.uz/ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Цены",
+      "item": "https://nafisoft.uz/ru/narxlar/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/ru/"><img src="/assets/logo.svg" width="34" height="34" alt="Логотип NafiSoft"> NafiSoft</a>
+    <nav class="main-nav" id="main-nav" aria-label="Главное меню">
+      <ul>
+        <li><a href="/ru/xizmatlar/">Услуги</a></li>
+        <li><a href="/ru/narxlar/" aria-current="page">Цены</a></li>
+        <li><a href="/ru/loyihalar/">Проекты</a></li>
+        <li><a href="/ru/kompaniya/">Компания</a></li>
+        <li><a href="/ru/savollar/">Вопросы</a></li>
+        <li class="nav-cta"><a href="/ru/boglanish/">Оставить заявку</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <nav class="tillar" aria-label="Til">
+        <a href="/narxlar/" hreflang="uz" lang="uz">UZ</a>
+        <a href="/ru/narxlar/" hreflang="ru" lang="ru" aria-current="true">RU</a>
+        <a href="/en/narxlar/" hreflang="en" lang="en">EN</a>
+      </nav>
+      <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Светлая / тёмная тема">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap page-head">
+    <nav class="crumbs" aria-label="Навигационная цепочка"><ol>
+      <li><a href="/ru/">Главная</a></li>
+      <li><span aria-current="page">Цены</span></li>
+    </ol></nav>
+    <h1>Цены на Telegram-бот и сайт магазина</h1>
+    <p>Примерная цена и срок каждого пакета. Отметьте нужные услуги — калькулятор посчитает сумму со скидкой.</p>
+  </div>
+
+  <section id="paketlar" style="padding-top:24px">
+    <div class="wrap">
+      <p class="note-box">Цены и сроки примерные (средние). Точная цена и срок зависят от задачи, объёма и состояния проекта — напишите: изучим задачу и в течение 1 дня назовём точную цену и срок.</p>
+      <div class="pk-grid">
+      <div class="pk-list">
+      <div class="acc">
+      <div class="acc">
+      <article class="acc-item">
+        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b1" aria-expanded="false" aria-controls="acc-p1">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#bot"/></svg></span>
+          <span class="acc-name">Простой Telegram-бот</span>
+          <span class="acc-sub">Отвечает на вопросы, собирает заявки.</span>
+          <span class="acc-price">≈ 1,5 млн сум<small>и выше</small></span>
+          <span class="acc-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="acc-panel" id="acc-p1" role="region" aria-labelledby="acc-b1"><div><div class="acc-body">
+          <div><h4>Что делаем</h4><ul class="list">
+                <li>Клиент задаёт вопрос — бот сразу отвечает</li>
+                <li>Заявки и заказы приходят в ваш Telegram</li>
+                <li>Список клиентов хранится в самом боте</li>
+                <li>Запустим бота и научим им пользоваться</li>
+          </ul></div>
+          <div><h4>Кому подходит</h4><p>Магазин, кафе, учебный центр, салон красоты, сфера услуг.</p></div>
+          <div class="acc-meta"><div><b>Срок:</b> <span>≈ 3–7 дней</span></div><div><b>Цена:</b> <span>от ≈ 1,5 млн сум</span></div></div>
+          <button class="btn btn-primary" type="button" data-svc="bot" aria-pressed="false">Выбрать</button>
+        </div></div></div>
+      </article>
+      <article class="acc-item">
+        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b2" aria-expanded="false" aria-controls="acc-p2">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#menyu"/></svg></span>
+          <span class="acc-name">Бот + встроенное меню (мини-приложение)</span>
+          <span class="acc-sub">Меню ресторана или каталог прямо в Telegram: клиент выбирает, кладёт в корзину и заказывает.</span>
+          <span class="acc-price">≈ 4,5 млн сум<small>и выше</small></span>
+          <span class="acc-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="acc-panel" id="acc-p2" role="region" aria-labelledby="acc-b2"><div><div class="acc-body">
+          <div><h4>Что делаем</h4><ul class="list">
+                <li>В Telegram открывается красивое меню или каталог</li>
+                <li>Клиент выбирает, кладёт в корзину и оформляет заказ</li>
+                <li>Заказ сразу приходит вам и сотрудникам</li>
+                <li>Цены и блюда можете менять сами</li>
+          </ul></div>
+          <div><h4>Кому подходит</h4><p>Ресторан, кафе, доставка, небольшой магазин.</p></div>
+          <div class="acc-meta"><div><b>Срок:</b> <span>≈ 2–3 недели</span></div><div><b>Цена:</b> <span>от ≈ 4,5 млн сум</span></div></div>
+          <button class="btn btn-primary" type="button" data-svc="menu" aria-pressed="false">Выбрать</button>
+        </div></div></div>
+      </article>
+      <article class="acc-item">
+        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b3" aria-expanded="false" aria-controls="acc-p3">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#sayt"/></svg></span>
+          <span class="acc-name">Одностраничный сайт</span>
+          <span class="acc-sub">Красивая страница о вашем бизнесе: услуги, цены, адрес, форма заявки.</span>
+          <span class="acc-price">≈ 3 млн сум<small>и выше</small></span>
+          <span class="acc-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="acc-panel" id="acc-p3" role="region" aria-labelledby="acc-b3"><div><div class="acc-body">
+          <div><h4>Что делаем</h4><ul class="list">
+                <li>Хорошо выглядит и на телефоне, и на компьютере</li>
+                <li>Услуги, цены, адрес и карта</li>
+                <li>Форма заявки — сообщение приходит в ваш Telegram</li>
+                <li>Настроим, чтобы сайт находили в Google</li>
+          </ul></div>
+          <div><h4>Кому подходит</h4><p>Новый бизнес, сфера услуг, учебный центр, мастера и специалисты.</p></div>
+          <div class="acc-meta"><div><b>Срок:</b> <span>≈ 5–10 дней</span></div><div><b>Цена:</b> <span>от ≈ 3 млн сум</span></div></div>
+          <button class="btn btn-primary" type="button" data-svc="sayt" aria-pressed="false">Выбрать</button>
+        </div></div></div>
+      </article>
+      <article class="acc-item">
+        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b4" aria-expanded="false" aria-controls="acc-p4">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dokon"/></svg></span>
+          <span class="acc-name">Интернет-магазин</span>
+          <span class="acc-sub">Товары, поиск, корзина, заказы и админ-панель, которой вы управляете сами.</span>
+          <span class="acc-price">≈ 8 млн сум<small>и выше</small></span>
+          <span class="acc-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="acc-panel" id="acc-p4" role="region" aria-labelledby="acc-b4"><div><div class="acc-body">
+          <div><h4>Что делаем</h4><ul class="list">
+                <li>Каталог товаров, поиск и корзина</li>
+                <li>Заказы приходят и в ваш Telegram</li>
+                <li>Админ-панель: товары и цены меняете сами</li>
+                <li>Разместим на домене и запустим</li>
+          </ul></div>
+          <div><h4>Кому подходит</h4><p>Магазины с большим ассортиментом: одежда, продукты, товары для дома.</p></div>
+          <div class="acc-meta"><div><b>Срок:</b> <span>≈ 3–5 недель</span></div><div><b>Цена:</b> <span>от ≈ 8 млн сум</span></div></div>
+          <button class="btn btn-primary" type="button" data-svc="dokon" aria-pressed="false">Выбрать</button>
+        </div></div></div>
+      </article>
+      <article class="acc-item">
+        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b5" aria-expanded="false" aria-controls="acc-p5">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#android"/></svg></span>
+          <span class="acc-name">Android-приложение</span>
+          <span class="acc-sub">Мобильное приложение для вашего магазина или сервиса, разместим в Play Market.</span>
+          <span class="acc-price">≈ 5 млн сум<small>и выше</small></span>
+          <span class="acc-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="acc-panel" id="acc-p5" role="region" aria-labelledby="acc-b5"><div><div class="acc-body">
+          <div><h4>Что делаем</h4><ul class="list">
+                <li>Каталог, корзина, заказ</li>
+                <li>Уведомления о новостях на телефон</li>
+                <li>Одна база данных с вашим сайтом и Telegram</li>
+                <li>Разместим в Play Market</li>
+          </ul></div>
+          <div><h4>Кому подходит</h4><p>Магазины с постоянными клиентами, доставка и сфера услуг.</p></div>
+          <div class="acc-meta"><div><b>Срок:</b> <span>≈ 3–6 недель</span></div><div><b>Цена:</b> <span>от ≈ 5 млн сум</span></div></div>
+          <button class="btn btn-primary" type="button" data-svc="android" aria-pressed="false">Выбрать</button>
+        </div></div></div>
+      </article>
+      <article class="acc-item">
+        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b6" aria-expanded="false" aria-controls="acc-p6">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#hisob"/></svg></span>
+          <span class="acc-name">Учёт торговли и склада</span>
+          <span class="acc-sub">Приход и расход, остатки, касса, отчёты — в одном месте.</span>
+          <span class="acc-price">≈ 12 млн сум<small>и выше</small></span>
+          <span class="acc-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="acc-panel" id="acc-p6" role="region" aria-labelledby="acc-b6"><div><div class="acc-body">
+          <div><h4>Что делаем</h4><ul class="list">
+                <li>Приход и расход товара, остатки на складе</li>
+                <li>Касса и отчёт о продажах за день</li>
+                <li>Какой товар продаётся лучше, а какой залежался</li>
+                <li>Одна система вместо тетради и Excel</li>
+          </ul></div>
+          <div><h4>Кому подходит</h4><p>Магазины со складом и кассой, оптовая торговля.</p></div>
+          <div class="acc-meta"><div><b>Срок:</b> <span>≈ 1–2 месяца</span></div><div><b>Цена:</b> <span>от ≈ 12 млн сум</span></div></div>
+          <button class="btn btn-primary" type="button" data-svc="hisob" aria-pressed="false">Выбрать</button>
+        </div></div></div>
+      </article>
+      <article class="acc-item">
+        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b7" aria-expanded="false" aria-controls="acc-p7">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dastur"/></svg></span>
+          <span class="acc-name">Разработка программы</span>
+          <span class="acc-sub">Сначала изучаем вашу задачу, потом вместе выбираем решение: сайт, бот, приложение или отдельная программа.</span>
+          <span class="acc-price">Цена зависит от задачи</span>
+          <span class="acc-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="acc-panel" id="acc-p7" role="region" aria-labelledby="acc-b7"><div><div class="acc-body">
+          <div><h4>Что делаем</h4><ul class="list">
+                <li>Расспросим, как сейчас идёт работа и где возникают трудности</li>
+                <li>Скажем, что вам нужно: сайт, бот, приложение или отдельная программа</li>
+                <li>Письменно согласуем объём работ, срок и цену</li>
+                <li>Разработаем программу под эту задачу, например: база клиентов, очередь, отчёты</li>
+          </ul></div>
+          <div><h4>Кому подходит</h4><p>Бизнесу, у которого есть проблема, но неясно, какая программа её решит, или готовые пакеты не подошли.</p></div>
+          <div class="acc-meta"><div><b>Срок и цена:</b> <span>изучим задачу и назовём в течение 1 дня</span></div></div>
+          <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=Dastur%20ishlab%20chiqish">Оставить заявку</a>
+        </div></div></div>
+      </article>
+      <article class="acc-item">
+        <h3 class="acc-head"><button class="acc-btn" type="button" id="acc-b8" aria-expanded="false" aria-controls="acc-p8">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#qoshimcha"/></svg></span>
+          <span class="acc-name">Дополнения</span>
+          <span class="acc-sub">Возможности, которые добавляются к основной работе.</span>
+          <span class="acc-price">+2 млн сум<small>и выше</small></span>
+          <span class="acc-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="acc-panel" id="acc-p8" role="region" aria-labelledby="acc-b8"><div><div class="acc-body">
+          <div><h4>Что можно добавить</h4><ul class="list">
+                <li>Добавление товаров с помощью AI — <b>+2 млн сум</b></li>
+                <li>Экран для ТВ в магазине — <b>+2 млн сум</b></li>
+                <li>Мобильное приложение (дополнение к сайту) — <b>+5 млн сум</b></li>
+                <li>Ежемесячная поддержка — <b>500 тыс. сум/мес.</b></li>
+          </ul></div>
+          <div><h4>Кому подходит</h4><p>Каждому клиенту, выбравшему один из пакетов выше.</p></div>
+          <div class="acc-btns"><button class="btn btn-primary" type="button" data-svc="ai" aria-pressed="false">Выбрать добавление товаров с AI</button><button class="btn btn-primary" type="button" data-svc="tv" aria-pressed="false">Выбрать экран для ТВ</button></div>
+        </div></div></div>
+      </article>
+      </div>
+      </div>
+      </div>
+      <aside class="calc card" id="kalkulyator" aria-labelledby="calc-h">
+        <h3 id="calc-h">Калькулятор цены</h3>
+        <p class="note">Отметьте нужные услуги — примерная цена появится ниже.</p>
+        <fieldset class="calc-list">
+          <legend class="sr">Услуги</legend>
+          <label class="chk"><input type="checkbox" name="svc" value="bot" data-price="1500" data-name="Oddiy Telegram bot"><span>Простой Telegram-бот</span><b>1,5</b></label>
+          <label class="chk"><input type="checkbox" name="svc" value="menu" data-price="4500" data-name="Bot + ichki menyu"><span>Бот + встроенное меню</span><b>4,5</b></label>
+          <label class="chk"><input type="checkbox" name="svc" value="sayt" data-price="3000" data-name="Bir sahifali sayt"><span>Одностраничный сайт</span><b>3</b></label>
+          <label class="chk"><input type="checkbox" name="svc" value="dokon" data-price="8000" data-name="Internet-do'kon"><span>Интернет-магазин</span><b>8</b></label>
+          <label class="chk"><input type="checkbox" name="svc" value="android" data-price="5000" data-name="Android ilova"><span>Android-приложение</span><b>5</b></label>
+          <label class="chk"><input type="checkbox" name="svc" value="hisob" data-price="12000" data-name="Savdo va ombor hisobi"><span>Учёт торговли и склада</span><b>12</b></label>
+          <label class="chk"><input type="checkbox" name="svc" value="ai" data-price="2000" data-name="AI bilan mahsulot kiritish"><span>Добавление товаров с AI</span><b>2</b></label>
+          <label class="chk"><input type="checkbox" name="svc" value="tv" data-price="2000" data-name="Do'kon TV ekrani"><span>Экран для ТВ в магазине</span><b>2</b></label>
+        </fieldset>
+        <p class="note calc-unit">Цены в млн сум, примерные.</p>
+        <dl class="sum" aria-live="polite">
+          <div><dt>Сумма</dt><dd id="calc-sum">0</dd></div>
+          <div id="calc-disc-row" hidden><dt id="calc-disc-label">Скидка</dt><dd id="calc-disc">0</dd></div>
+          <div class="sum-total"><dt>Итого</dt><dd id="calc-total">≈ 0 млн сум</dd></div>
+        </dl>
+        <p class="note">2 услуги — −5%, 3 и больше — −10%.</p>
+        <form id="calc-form" class="ariza-form" novalidate>
+          <label><span>Какая у вас задача?<span class="req" aria-hidden="true">*</span></span>
+            <textarea name="tavsif" maxlength="800" required placeholder="Например: нужен бот для приёма заказов в магазин"></textarea>
+            <span class="fld-err" data-err="tavsif"></span>
+          </label>
+          <label><span>Ваше имя<span class="req" aria-hidden="true">*</span></span>
+            <input name="ism" autocomplete="name" required maxlength="60" placeholder="Например: Жасур">
+            <span class="fld-err" data-err="ism"></span>
+          </label>
+          <label><span>Телефон<span class="req" aria-hidden="true">*</span></span>
+            <input name="tel" type="tel" autocomplete="tel" required maxlength="20" placeholder="+998 90 123 45 67">
+            <span class="fld-err" data-err="tel"></span>
+          </label>
+          <div class="row-2">
+            <label><span>Email <small>(необязательно)</small></span>
+              <input name="email" type="email" autocomplete="email" maxlength="254" placeholder="name@gmail.com">
+              <span class="fld-err" data-err="email"></span>
+            </label>
+            <label><span>Telegram <small>(необязательно)</small></span>
+              <input name="telegram" autocomplete="off" maxlength="33" placeholder="@username">
+              <span class="fld-err" data-err="telegram"></span>
+            </label>
+          </div>
+          <input class="hp" name="sayt" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="sent" hidden role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><div><b>Заявка отправлена</b><span>Скоро свяжемся с вами.</span></div></div>
+          <button class="btn btn-primary" type="submit"><span class="spin" hidden aria-hidden="true"></span><span class="btn-text">Отправить заявку</span></button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+      </aside>
+      </div>
+      <div class="section-foot">
+        <p>Сервер и домен оплачивает клиент.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="taqqoslash">
+    <div class="wrap">
+      <h2>Сравнение пакетов</h2>
+      <p class="lead">Что входит в каждый пакет, одним взглядом.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Таблица сравнения пакетов">
+        <table class="compare">
+          <caption>✓ — входит в пакет. «—» — не входит; при необходимости обсуждается как дополнение.</caption>
+          <thead><tr><th scope="col">Пакет</th><th scope="col">Цена (от)</th><th scope="col">Срок</th><th scope="col">Сообщения в Telegram</th><th scope="col">Каталог / корзина</th><th scope="col">Управляете сами</th><th scope="col">Кому подходит</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Простой Telegram-бот</th><td data-label="Narx (dan)" class="nw">≈ 1,5 млн сум</td><td data-label="Muddat" class="nw">≈ 3–7 дней</td><td data-label="Xabar Telegram'ga" class="y">✓</td><td data-label="Katalog / savat" class="n">—</td><td data-label="O'zingiz boshqarasiz" class="n">—</td><td data-label="Kimga mos">Вопросы-ответы и заявки</td></tr>
+            <tr><th scope="row">Бот + встроенное меню</th><td data-label="Narx (dan)" class="nw">≈ 4,5 млн сум</td><td data-label="Muddat" class="nw">≈ 2–3 недели</td><td data-label="Xabar Telegram'ga" class="y">✓</td><td data-label="Katalog / savat" class="y">✓</td><td data-label="O'zingiz boshqarasiz" class="y">✓</td><td data-label="Kimga mos">Ресторан, кафе, доставка</td></tr>
+            <tr><th scope="row">Одностраничный сайт</th><td data-label="Narx (dan)" class="nw">≈ 3 млн сум</td><td data-label="Muddat" class="nw">≈ 5–10 дней</td><td data-label="Xabar Telegram'ga" class="y">✓</td><td data-label="Katalog / savat" class="n">—</td><td data-label="O'zingiz boshqarasiz" class="n">—</td><td data-label="Kimga mos">Новый бизнес, сфера услуг</td></tr>
+            <tr><th scope="row">Интернет-магазин</th><td data-label="Narx (dan)" class="nw">≈ 8 млн сум</td><td data-label="Muddat" class="nw">≈ 3–5 недель</td><td data-label="Xabar Telegram'ga" class="y">✓</td><td data-label="Katalog / savat" class="y">✓</td><td data-label="O'zingiz boshqarasiz" class="y">✓</td><td data-label="Kimga mos">Магазин с большим ассортиментом</td></tr>
+            <tr><th scope="row">Android-приложение</th><td data-label="Narx (dan)" class="nw">≈ 5 млн сум</td><td data-label="Muddat" class="nw">≈ 3–6 недель</td><td data-label="Xabar Telegram'ga" class="n">—</td><td data-label="Katalog / savat" class="y">✓</td><td data-label="O'zingiz boshqarasiz" class="n">—</td><td data-label="Kimga mos">Магазин с постоянными клиентами</td></tr>
+            <tr><th scope="row">Учёт торговли и склада</th><td data-label="Narx (dan)" class="nw">≈ 12 млн сум</td><td data-label="Muddat" class="nw">≈ 1–2 месяца</td><td data-label="Xabar Telegram'ga" class="n">—</td><td data-label="Katalog / savat" class="n">—</td><td data-label="O'zingiz boshqarasiz" class="y">✓</td><td data-label="Kimga mos">Магазин со складом и кассой</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tolov">
+    <div class="wrap">
+      <h2>Оплата и условия</h2>
+      <div class="grid grid-3" style="margin-top:20px">
+        <div class="card"><h3 style="margin-top:0">50% предоплата</h3><p>Начинаем после письменного согласования работ, срока и цены.</p></div>
+        <div class="card"><h3 style="margin-top:0">50% при сдаче</h3><p>После запуска и обучения. Карта или наличные.</p></div>
+        <div class="card"><h3 style="margin-top:0">Скидка</h3><p>2 услуги — −5%, 3 и больше — −10%. Ежемесячная поддержка — от 500 тыс. сум в месяц.</p></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="cta-box">
+        <h2>Вашему магазину нужна такая же система?</h2>
+        <p>Посмотрите работающие проекты и выберите понравившийся — адаптируем под ваш бизнес.</p>
+        <div class="actions">
+          <a class="btn btn-primary btn-lg" href="/ru/boglanish/">Оставить заявку</a>
+          <a class="btn btn-ghost btn-lg" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Написать в Telegram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-row">
+    <p class="foot-copy">© 2026 NafiSoft</p>
+    <ul class="foot-links">
+      <li>Коканд</li>
+      <li><a href="tel:+998908545603">+998 90 854 56 03</a></li>
+      <li><a href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram</a></li>
+      <li><a href="https://t.me/NafiSoftUz" target="_blank" rel="noopener">Канал</a></li>
+      <li><a href="https://abdulmajid.uz" target="_blank" rel="noopener">Портфолио</a></li>
+      <li><a href="https://github.com/Abdulmajidkhan007" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

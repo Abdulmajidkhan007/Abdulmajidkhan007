@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- tools/til.py yasagan: o'zbekcha sahifani va tools/lugat.json ni tahrirlang. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects: store websites, Telegram bots and apps</title>
+<meta name="description" content="Examples of our work: Atoyo Santexnika (website, bot, admin panel), the Organick store, KidsWear and Memory Game, each with its real status.">
+<link rel="canonical" href="https://nafisoft.uz/en/loyihalar/">
+<link rel="alternate" hreflang="uz" href="https://nafisoft.uz/loyihalar/">
+<link rel="alternate" hreflang="ru" href="https://nafisoft.uz/ru/loyihalar/">
+<link rel="alternate" hreflang="en" href="https://nafisoft.uz/en/loyihalar/">
+<link rel="alternate" hreflang="x-default" href="https://nafisoft.uz/loyihalar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="NafiSoft">
+<meta property="og:url" content="https://nafisoft.uz/en/loyihalar/">
+<meta property="og:title" content="Projects: store websites, Telegram bots and apps">
+<meta property="og:description" content="Examples of our work: Atoyo Santexnika (website, bot, admin panel), the Organick store, KidsWear and Memory Game, each with its real status.">
+<meta property="og:image" content="https://nafisoft.uz/img/atoyo-bosh.webp">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<script>
+  // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
+  (function () {
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
+  })();
+</script>
+<link rel="preload" href="/assets/fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://nafisoft.uz/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projects",
+      "item": "https://nafisoft.uz/en/loyihalar/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/en/"><img src="/assets/logo.svg" width="34" height="34" alt="NafiSoft logo"> NafiSoft</a>
+    <nav class="main-nav" id="main-nav" aria-label="Main menu">
+      <ul>
+        <li><a href="/en/xizmatlar/">Services</a></li>
+        <li><a href="/en/narxlar/">Pricing</a></li>
+        <li><a href="/en/loyihalar/" aria-current="page">Projects</a></li>
+        <li><a href="/en/kompaniya/">Company</a></li>
+        <li><a href="/en/savollar/">FAQ</a></li>
+        <li class="nav-cta"><a href="/en/boglanish/">Send a request</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <nav class="tillar" aria-label="Til">
+        <a href="/loyihalar/" hreflang="uz" lang="uz">UZ</a>
+        <a href="/ru/loyihalar/" hreflang="ru" lang="ru">RU</a>
+        <a href="/en/loyihalar/" hreflang="en" lang="en" aria-current="true">EN</a>
+      </nav>
+      <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Light / dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol>
+      <li><a href="/en/">Home</a></li>
+      <li><span aria-current="page">Projects</span></li>
+    </ol></nav>
+    <h1>Projects: store websites, Telegram bots and apps</h1>
+    <p>Work you can open and look at. Every card shows the real status: live, stopped or in progress.</p>
+  </div>
+  <section id="ishlar" style="padding-top:24px">
+    <div class="wrap">
+      <div class="works">
+
+        <article class="card work">
+          <img class="work-thumb" src="/img/organick.webp" width="960" height="540" loading="lazy" decoding="async" alt="Organick home page: grocery store banner">
+          <div class="work-body">
+            <div class="work-head"><h3>Organick</h3><span class="badge ok">Live</span></div>
+            <p>For a small grocery store: a catalog in three languages, cart, orders and an admin panel; orders arrive in Telegram.</p>
+            <p class="work-note">No online payment yet.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>React 19</li><li>Tailwind v4</li><li>Vite 8</li><li>Firebase</li></ul>
+            <div class="work-links"><a class="btn btn-primary work-main" href="https://organick-e1c5a.web.app" target="_blank" rel="noopener">Open</a></div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <img class="work-thumb" src="/img/memory-game.webp" width="800" height="450" loading="lazy" decoding="async" alt="Memory Game: home page and the game menu on a phone">
+          <div class="work-body">
+            <div class="work-head"><h3>Memory Game</h3><span class="badge ok">Live</span></div>
+            <p>A memory game: a tournament with bosses, a diamond duel and free play. Web (PWA) and Android, 3 languages.</p>
+            <p class="work-note">Can be installed on a phone and played offline (PWA).</p>
+            <ul class="work-tags" aria-label="Technologies"><li>React 19</li><li>React Native</li><li>Fastify</li><li>PostgreSQL</li></ul>
+            <div class="work-links"><a class="btn btn-primary work-main" href="https://memory.nafisoft.uz/" target="_blank" rel="noopener">Open</a> <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=uz.nafi.memorygame" target="_blank" rel="noopener">Google Play</a></div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <img class="work-thumb" src="/img/lahza.webp" width="800" height="450" loading="lazy" decoding="async" alt="Lahza: home page and the feed on a phone">
+          <div class="work-body">
+            <div class="work-head"><h3>Lahza</h3><span class="badge ok">Live</span></div>
+            <p>A photo and video sharing app: feed, stories, reels and messages.</p>
+            <p class="work-note">The Android app is available on Google Play.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>React Native</li><li>TanStack Query</li><li>Zustand</li></ul>
+            <div class="work-links">
+              <a class="btn btn-primary work-main" href="https://lahza-app.uz" target="_blank" rel="noopener">Open</a>
+              <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=uz.nafi.lahza" target="_blank" rel="noopener">Google Play</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <img class="work-thumb" src="/img/vodiy.webp" width="960" height="540" loading="lazy" decoding="async" alt="Vodiy: Living City — 3D bazaar gate and the start button">
+          <div class="work-body">
+            <div class="work-head"><h3>Vodiy: Living City</h3><span class="badge">Closed testing</span></div>
+            <p>An online 3D game about Kokand: haggle at the bazaar, drive a taxi. Runs in the browser.</p>
+            <p class="work-note">The Android app is in closed testing on Google Play.</p>
+            <ul class="work-tags" aria-label="Type"><li>3D</li><li>Online</li><li>Browser</li><li>Telegram</li></ul>
+            <div class="work-links">
+              <a class="btn btn-primary work-main" href="https://vodiy.nafisoft.uz" target="_blank" rel="noopener">Play</a>
+              <a class="btn btn-ghost" href="https://youtu.be/W6MZWABv5EY" target="_blank" rel="noopener">Trailer</a>
+              <a class="btn btn-ghost" href="https://t.me/VodiyGameBot" target="_blank" rel="noopener">On Telegram</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <img class="work-thumb" src="/img/kidswear.webp" width="960" height="540" loading="lazy" decoding="async" alt="KidsWear home page: children's clothing banner and categories">
+          <div class="work-body">
+            <div class="work-head"><h3>KidsWear</h3><span class="badge">In progress</span></div>
+            <p>For a children's clothing store: a website and an Android app from one codebase, with orders shown in real time.</p>
+            <p class="work-note">The catalog is still being filled; online payment is not connected.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>React 19</li><li>MUI</li><li>React Native</li><li>PostgreSQL</li></ul>
+            <div class="work-links"><a class="btn btn-primary work-main" href="https://kidswear.nafisoft.uz" target="_blank" rel="noopener">Open</a></div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <img class="work-thumb" src="/img/gashtak.webp" width="960" height="540" loading="lazy" decoding="async" alt="Gashtak website: an Uzbek messenger">
+          <div class="work-body">
+            <div class="work-head"><h3>Gashtak</h3><span class="badge">In development</span></div>
+            <p>A messenger in Uzbek: chats, groups, channels and voice calls.</p>
+            <p class="work-note">Web, desktop and Android, in beta.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>NestJS</li><li>PostgreSQL</li><li>WebRTC</li><li>React 19</li></ul>
+            <div class="work-links">
+              <a class="btn btn-primary work-main" href="https://gashtak-app.uz" target="_blank" rel="noopener">Open</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#maktab"/></svg></div>
+          <div class="work-body">
+            <div class="work-head"><h3>A.L.I.A.</h3><span class="badge">Team project</span></div>
+            <p>A CRM for learning centers: we are responsible for the frontend.</p>
+            <p class="work-note">Built by a team, not by one person.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>React 19</li><li>TypeScript</li><li>Tailwind v4</li><li>Vite 8</li></ul>
+            <div class="work-links">
+              <a class="btn btn-primary work-main" href="https://alia.uz" target="_blank" rel="noopener">Open</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <img class="work-thumb" src="/img/portfolio-ocean.webp" width="1280" height="720" loading="lazy" decoding="async" alt="3D Lab: an ocean, an island and a rowing boat">
+          <div class="work-body">
+            <div class="work-head"><h3>Portfolio 3D</h3><span class="badge ok">Live</span></div>
+            <p>For employers: who I am and my work in one place, with a 3D scene where you steer a boat yourself (3D Lab).</p>
+            <p class="work-note">The contact form sends requests straight to Telegram.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>React 19</li><li>Three.js</li><li>GSAP</li><li>Vite 8</li></ul>
+            <div class="work-links">
+              <a class="btn btn-primary work-main" href="https://abdulmajid.uz" target="_blank" rel="noopener">Open</a>
+              <a class="btn btn-ghost" href="https://abdulmajid.uz/3d-lab" target="_blank" rel="noopener">3D Lab</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <img class="work-thumb" src="/img/atoyo-bosh.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Atoyo Santexnika website: catalog categories and the main banner">
+          <div class="work-body">
+            <div class="work-head"><h3>Atoyo Santexnika</h3><span class="badge">Stopped</span></div>
+            <p>For a plumbing store in Kokand, so customers don't have to ask for prices: a catalog, orders and an admin panel in one place.</p>
+            <p class="work-note">The store stopped the system on 2026-10-26, so a copy with sample data opens instead of the live site.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>Next.js 16</li><li>Firebase</li><li>Telegram bot</li><li>Android</li></ul>
+            <div class="work-links"><a class="btn btn-primary work-main" href="/demo-atoyo.html" target="_blank" rel="noopener">View</a></div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#hamyon"/></svg></div>
+          <div class="work-body">
+            <div class="work-head"><h3>Hamyon</h3><span class="badge ok">Open source</span></div>
+            <p>A personal finance app: write “taxi yesterday for 27000” and the expense is recorded by itself.</p>
+            <p class="work-note">There is no live link, but you can view the code.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>Vue 3</li><li>NestJS</li><li>Prisma 7</li><li>PostgreSQL</li></ul>
+            <div class="work-links">
+              <a class="btn btn-primary work-main" href="https://github.com/Abdulmajidkhan007/hamyon" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-ghost" href="https://gitlab.com/AbdulmajidSharipov/hamyon" target="_blank" rel="noopener">GitLab</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work">
+          <div class="work-thumb ph" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#rasm"/></svg></div>
+          <div class="work-body">
+            <div class="work-head"><h3>Catalog bot</h3><span class="badge">Internal bot</span></div>
+            <p>For the shop admin: send a product photo and the bot writes a finished catalog card.</p>
+            <p class="work-note">Not public. Ask us for a demo.</p>
+            <ul class="work-tags" aria-label="Technologies"><li>Python</li><li>Gemini Vision</li><li>Telegram</li></ul>
+            <div class="work-links"><a class="btn btn-ghost work-main" href="/en/boglanish/?tur=savol&amp;xabar=Katalog-bot%20(rasmdan%20katalog%20kartasi)%20bilan%20tanishmoqchiman.">Ask for a demo</a></div>
+          </div>
+        </article>
+
+        <article class="card work work-next">
+          <div class="work-body">
+            <h3>Will the next one be yours?</h3>
+            <p>Describe your task in a few words: we'll tell you what it can become, the price and the timeline.</p>
+            <div class="work-links"><a class="btn btn-primary work-main" href="/en/boglanish/">Send a request</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="keys" class="soft">
+    <div class="wrap">
+      <div class="case">
+        <div class="card">
+          <span class="tag">Before</span>
+          <p>Customers wrote to ask for prices and the seller answered all day. Orders were written down by hand and old prices stayed in the channel.</p>
+          <span class="tag" style="margin-top:18px">Now</span>
+          <p>It ran in a Kokand store until October 2026 and is now stopped: the staff have no time to run the whole system. Customers saw prices themselves and orders went to the store's Telegram group.</p>
+          <p class="live">⏸ Website stopped (2026-10-26) · private repo</p>
+          <div class="chips">
+            <a href="/en/keys-atoyo.html" data-sheet>Read more →</a>
+          </div>
+        </div>
+        <div class="card">
+          <span class="tag">What we did</span>
+          <ul class="done">
+            <li><b>Website</b> — catalog, search, orders</li>
+            <li><b>Orders to a group</b> — accepted with one button</li>
+            <li><b>Telegram bot</b> — customers can order in the bot too</li>
+            <li><b>Channel</b> — new products are posted automatically</li>
+            <li><b>Android app</b></li>
+            <li><b>Admin panel</b> — products, prices, orders</li>
+          </ul>
+          <p class="honest">Online payment: the Payme/Click integration is ready in code, but the merchant key was never connected, so no live payments were made.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="cta-box">
+        <h2>Does your shop need a system like this?</h2>
+        <p>Look at the live projects and pick one you like. We will adapt it to your business.</p>
+        <div class="actions">
+          <a class="btn btn-primary btn-lg" href="/en/boglanish/">Send a request</a>
+          <a class="btn btn-ghost btn-lg" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Message on Telegram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet-handle" aria-hidden="true"></div>
+  <div class="sheet-body" id="sheet-body"></div>
+  <div class="sheet-bar">
+    <button type="button" class="sheet-close" id="sheet-close" aria-label="Close">✕</button>
+    <span class="sheet-title" id="sheet-title"></span>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="wrap foot-row">
+    <p class="foot-copy">© 2026 NafiSoft</p>
+    <ul class="foot-links">
+      <li>Kokand</li>
+      <li><a href="tel:+998908545603">+998 90 854 56 03</a></li>
+      <li><a href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram</a></li>
+      <li><a href="https://t.me/NafiSoftUz" target="_blank" rel="noopener">Channel</a></li>
+      <li><a href="https://abdulmajid.uz" target="_blank" rel="noopener">Portfolio</a></li>
+      <li><a href="https://github.com/Abdulmajidkhan007" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
