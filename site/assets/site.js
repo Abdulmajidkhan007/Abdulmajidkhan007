@@ -5,6 +5,10 @@
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
+  // Ekrandagi matn sahifa tilida (uz, ru, en). Arizaning o'zi bizga doim o'zbekcha keladi.
+  var LANG = document.documentElement.lang;
+  function T(uz, ru, en) { return LANG === "ru" ? ru : LANG === "en" ? en : uz; }
+
   // Eski bitta sahifali manzillar (nafisoft.uz/#ariza va h.k.) — tegishli yangi sahifaga.
   (function () {
     if (document.body.dataset.page !== "home") return;
@@ -19,7 +23,7 @@
       "#qanday-ishlaydi": "/xizmatlar/#qanday-ishlaydi"
     };
     var to = map[location.hash];
-    if (to) location.replace(to);
+    if (to) location.replace((LANG === "uz" ? "" : "/" + LANG) + to);
   })();
 
   // Kunduzgi / tungi ko'rinish: tanlov localStorage'da, bo'lmasa tizim temasi.
@@ -43,7 +47,7 @@
     if (!btn || !nav) return;
     function set(open) {
       btn.setAttribute("aria-expanded", String(open));
-      btn.setAttribute("aria-label", open ? "Menyuni yopiş" : "Menyuni oçiş");
+      btn.setAttribute("aria-label", open ? T("Menyuni yopiş", "Закрыть меню", "Close menu") : T("Menyuni oçiş", "Открыть меню", "Open menu"));
       nav.classList.toggle("open", open);
     }
     btn.addEventListener("click", function () { set(btn.getAttribute("aria-expanded") !== "true"); });
@@ -92,7 +96,7 @@
     var btn = document.createElement("button");
     btn.type = "button";
     btn.className = "to-top";
-    btn.setAttribute("aria-label", "Tepaga qaytiş");
+    btn.setAttribute("aria-label", T("Tepaga qaytiş", "Наверх", "Back to top"));
     btn.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><circle class="ring" cx="24" cy="24" r="22" pathLength="1"/><path d="M24 32V17M17 23l7-7 7 7"/></svg>';
     document.body.appendChild(btn);
     btn.addEventListener("click", function () { window.scrollTo({ top: 0 }); });
@@ -168,6 +172,7 @@
     var totalEl = $("#calc-total");
 
     function mln(ming) { return String(Math.round(ming) / 1000).replace(".", ","); }
+    function pul(ming) { return T(mln(ming) + " mln söm", mln(ming) + " млн сум", mln(ming).replace(",", ".") + "M UZS"); }
     function compute() {
       var list = boxes.filter(function (b) { return b.checked; });
       var sum = list.reduce(function (t, b) { return t + Number(b.dataset.price); }, 0);
@@ -177,16 +182,16 @@
     }
     function render() {
       var c = compute();
-      sumEl.textContent = mln(c.sum) + " mln söm";
+      sumEl.textContent = pul(c.sum);
       discRow.hidden = c.pct === 0;
-      discLabel.textContent = "Çegirma (−" + c.pct + "%, " + c.list.length + " ta xizmat)";
-      discEl.textContent = "−" + mln(c.disc) + " mln söm";
-      totalEl.textContent = "≈ " + mln(c.total) + " mln söm";
+      discLabel.textContent = T("Çegirma (−" + c.pct + "%, " + c.list.length + " ta xizmat)", "Скидка (−" + c.pct + "%, услуг: " + c.list.length + ")", "Discount (−" + c.pct + "%, " + c.list.length + " services)");
+      discEl.textContent = "−" + pul(c.disc);
+      totalEl.textContent = "≈ " + pul(c.total);
       $$("[data-svc]").forEach(function (btn) {
         var on = boxes.some(function (b) { return b.value === btn.dataset.svc && b.checked; });
         btn.setAttribute("aria-pressed", String(on));
         if (btn.dataset.label === undefined) btn.dataset.label = btn.textContent;
-        btn.textContent = on ? "✓ Tanlandi" : btn.dataset.label;
+        btn.textContent = on ? T("✓ Tanlandi", "✓ Выбрано", "✓ Selected") : btn.dataset.label;
       });
     }
     boxes.forEach(function (b) { b.addEventListener("change", render); });
@@ -228,8 +233,16 @@
     if (!form || !tabs.length) return null;
     var tur = form.elements.tur;
     var TEXT = {
-      buyurtma: { label: "Nima kerak?", ph: "Masalan: oziq-ovqat dökonimga katalog va buyurtma sayti kerak", btn: "Ariza yuboriş" },
-      savol: { label: "Savolingiz", ph: "Masalan: tayyor saytimga Telegram bot ulasa böladimi?", btn: "Savol yuboriş" }
+      buyurtma: {
+        label: T("Nima kerak?", "Что нужно?", "What do you need?"),
+        ph: T("Masalan: oziq-ovqat dökonimga katalog va buyurtma sayti kerak", "Например: продуктовому магазину нужен сайт с каталогом и заказами", "For example: my grocery store needs a website with a catalog and orders"),
+        btn: T("Ariza yuboriş", "Отправить заявку", "Send request")
+      },
+      savol: {
+        label: T("Savolingiz", "Ваш вопрос", "Your question"),
+        ph: T("Masalan: tayyor saytimga Telegram bot ulasa böladimi?", "Например: можно ли подключить Telegram-бота к готовому сайту?", "For example: can you connect a Telegram bot to my existing website?"),
+        btn: T("Savol yuboriş", "Отправить вопрос", "Send question")
+      }
     };
     var label = $("[data-tavsif-label]", form);
     var ta = form.elements.tavsif;
@@ -309,13 +322,13 @@
     // Maydon -> xato matni (bo'sh obyekt — hammasi to'g'ri).
     function validate(v) {
       var e = {};
-      if (!v.ism) e.ism = "Ismni kiriting";
-      if (!v.tel) e.tel = "Telefon raqamini kiriting";
-      else if (!normalizePhone(v.tel)) e.tel = "Telefon +998 va 9 raqamdan iborat bölsin";
-      if (v.email && (v.email.length > 254 || !EMAIL_RE.test(v.email))) e.email = "Email manzil notöğri";
-      if (v.telegram && !TELEGRAM_RE.test(v.telegram)) e.telegram = "Telegram username notöğri (@ bilan, 5–32 belgi: harf, raqam, _)";
-      if (!v.tavsif) e.tavsif = "Xabarni kiriting";
-      else if (v.tavsif.length < 5) e.tavsif = "Xabar kamida 5 belgi bölsin";
+      if (!v.ism) e.ism = T("Ismni kiriting", "Введите имя", "Enter your name");
+      if (!v.tel) e.tel = T("Telefon raqamini kiriting", "Введите номер телефона", "Enter your phone number");
+      else if (!normalizePhone(v.tel)) e.tel = T("Telefon +998 va 9 raqamdan iborat bölsin", "Номер: +998 и ещё 9 цифр", "Use +998 followed by 9 digits");
+      if (v.email && (v.email.length > 254 || !EMAIL_RE.test(v.email))) e.email = T("Email manzil notöğri", "Неверный адрес email", "This email address is not valid");
+      if (v.telegram && !TELEGRAM_RE.test(v.telegram)) e.telegram = T("Telegram username notöğri (@ bilan, 5–32 belgi: harf, raqam, _)", "Неверное имя в Telegram (с @, 5–32 символа: латинские буквы, цифры, _)", "This Telegram username is not valid (with @, 5–32 characters: letters, digits, _)");
+      if (!v.tavsif) e.tavsif = T("Xabarni kiriting", "Введите сообщение", "Enter a message");
+      else if (v.tavsif.length < 5) e.tavsif = T("Xabar kamida 5 belgi bölsin", "Сообщение должно быть не короче 5 символов", "The message must be at least 5 characters");
       return e;
     }
 
@@ -359,7 +372,7 @@
       function busy(on) {
         btn.disabled = on; spin.hidden = !on;
         btn.setAttribute("aria-busy", String(on));
-        btnText.textContent = on ? "Yuborilmoqda..." : (btnText.dataset.idle || "Ariza yuboriş");
+        btnText.textContent = on ? T("Yuborilmoqda...", "Отправляем...", "Sending...") : (btnText.dataset.idle || T("Ariza yuboriş", "Отправить заявку", "Send request"));
       }
       function say(text, err) { status.textContent = text; status.classList.toggle("err", !!err); }
       form.addEventListener("input", function () { sent.hidden = true; });
@@ -389,14 +402,14 @@
           var link = "https://t.me/" + USERNAME + "?text=" + encodeURIComponent(text);
           if (navigator.clipboard) navigator.clipboard.writeText(text).catch(function () {});
           status.classList.add("err");
-          status.textContent = reason + " Zaxira: Telegram çati oçilmoqda — xabar tayyor, \"Yuboriş\" ni bosing. ";
+          status.textContent = reason + T(" Zaxira: Telegram çati oçilmoqda — xabar tayyor, \"Yuboriş\" ni bosing. ", " Открываем чат Telegram: текст готов, нажмите «Отправить». ", " Opening a Telegram chat: the text is ready, just press Send. ");
           var a = document.createElement("a");
-          a.href = link; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Oçilmasa — şu yerni bosing";
+          a.href = link; a.target = "_blank"; a.rel = "noopener"; a.textContent = T("Oçilmasa — şu yerni bosing", "Не открылось? Нажмите сюда", "Didn't open? Click here");
           status.appendChild(a);
           setTimeout(function () { window.open(link, "_blank", "noopener"); }, 1500);
         }
 
-        if (!url) { openTelegram("Ariza serveri hozirça ulanmagan."); return; }
+        if (!url) { openTelegram(T("Ariza serveri hozirça ulanmagan.", "Сервер заявок пока не подключён.", "The request server is not connected yet.")); return; }
 
         sent.hidden = true;
         busy(true);
@@ -421,16 +434,16 @@
               sent.hidden = false;
             } else if (r.res.status === 400 && r.data && r.data.field) {
               // Worker rad etdi (masalan, email domeni MX yozuvisiz) — foydalanuvchi to'g'rilaydi.
-              var er = {}; er[r.data.field] = r.data.error;
+              var er = {}; er[r.data.field] = T(r.data.error, "Проверьте это поле", "Please check this field");
               showErrors(form, er);
               say("", false);
             } else if (r.res.status === 429) {
-              openTelegram("Juda köp uriniş böldi, keyinroq qayta urining.");
+              openTelegram(T("Juda köp uriniş böldi, keyinroq qayta urining.", "Слишком много попыток, попробуйте позже.", "Too many attempts, please try again later."));
             } else {
-              openTelegram("Arizani yuborib bölmadi.");
+              openTelegram(T("Arizani yuborib bölmadi.", "Не удалось отправить заявку.", "The request could not be sent."));
             }
           })
-          .catch(function () { openTelegram("Ariza serveriga ulanib bölmadi."); })
+          .catch(function () { openTelegram(T("Ariza serveriga ulanib bölmadi.", "Нет связи с сервером заявок.", "Could not reach the request server.")); })
           .finally(function () { busy(false); });
       });
     }
@@ -508,8 +521,8 @@
           yol: "/sorovnoma",
           tavsif: matn,
           paket: "Sörovnoma" + (biznes ? " — " + biznes : ""),
-          error: !matn ? "Kamida bitta savolga javob bering."
-            : matn.length > MAX ? "Javoblar juda uzun (" + matn.length + " / " + MAX + " belgi). Biroz qisqartiring." : "",
+          error: !matn ? T("Kamida bitta savolga javob bering.", "Ответьте хотя бы на один вопрос.", "Please answer at least one question.")
+            : matn.length > MAX ? T("Javoblar juda uzun (" + matn.length + " / " + MAX + " belgi). Biroz qisqartiring.", "Ответы слишком длинные (" + matn.length + " / " + MAX + " символов). Немного сократите.", "The answers are too long (" + matn.length + " / " + MAX + " characters). Please shorten them.") : "",
           onSent: function () {
             $$(".sv-item:not([data-kerak])", list).forEach(function (el) { el.remove(); });
             extraCount = 0;
@@ -523,7 +536,7 @@
     if (cf && calc) {
       setup(cf, function () {
         var s = calc.summary();
-        if (!s.count) return { error: "Kamida bitta xizmatni belgilang." };
+        if (!s.count) return { error: T("Kamida bitta xizmatni belgilang.", "Отметьте хотя бы одну услугу.", "Select at least one service.") };
         return { paket: s.names, jami: s.jami, onSent: calc.reset };
       });
     }

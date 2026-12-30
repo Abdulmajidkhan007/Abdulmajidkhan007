@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- tools/til.py yasagan: o'zbekcha sahifani va tools/lugat.json ni tahrirlang. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atoyo Santexnika: сайт, Telegram-бот и админ-панель магазина — пример</title>
+<meta name="description" content="Сайт, Telegram-бот, канал, Android-приложение и админ-панель для магазина сантехники в Коканде.">
+<meta property="og:title" content="Atoyo Santexnika — пример">
+<meta property="og:description" content="Сайт, бот и приложение для магазина: как было раньше и что сделано.">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://nafisoft.uz/ru/keys-atoyo.html">
+<link rel="alternate" hreflang="uz" href="https://nafisoft.uz/keys-atoyo.html">
+<link rel="alternate" hreflang="ru" href="https://nafisoft.uz/ru/keys-atoyo.html">
+<link rel="alternate" hreflang="en" href="https://nafisoft.uz/en/keys-atoyo.html">
+<link rel="alternate" hreflang="x-default" href="https://nafisoft.uz/keys-atoyo.html">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) { /* tizim temasi */ }
+  })();
+</script>
+<style>
+  @font-face { font-family: Geologica; src: url("/assets/fonts/geologica-kirill.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+  :root {
+    color-scheme: light;
+    --bg: #faf7f0; --bg-soft: #fff0c8; --text: #14302c; --muted: #55665f;
+    --line: #d8d1bf; --accent: #0f3d38; --accent-ink: #ffffff; --sun: #ffd166; --ok: #13713a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #181712; --bg-soft: #211f18; --text: #f5f0e2; --muted: #b5ae9b;
+      --line: #3b372b; --accent: #ffd166; --accent-ink: #1b1a12; --ok: #4ade80;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #181712; --bg-soft: #211f18; --text: #f5f0e2; --muted: #b5ae9b;
+    --line: #3b372b; --accent: #ffd166; --accent-ink: #1b1a12; --ok: #4ade80;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: Geologica, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-weight: 350; line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  article { max-width: 680px; margin: 0 auto; padding: 24px 16px 56px; }
+  a { color: var(--accent); }
+  .back { display: inline-block; margin-bottom: 20px; text-decoration: none; font-weight: 600; }
+  h1 { font-size: clamp(1.7rem, 6vw, 2.3rem); line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+  p, li { color: var(--muted); }
+  .live { color: var(--ok); font-weight: 600; margin: 0 0 4px; }
+  ul.done { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ul.done li { position: relative; padding-left: 26px; }
+  ul.done li::before { content: ""; position: absolute; left: 0; top: .5em; width: 11px; height: 11px; background: var(--sun); }
+  ul.done b { color: var(--text); }
+  .note { padding: 12px 14px; border-radius: 4px; background: var(--bg-soft); border: 1px solid var(--line); font-size: .95rem; }
+  .cta {
+    display: block; text-align: center; margin-top: 32px; padding: 14px 20px; border-radius: 4px;
+    background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none;
+  }
+</style>
+</head>
+<body>
+<article>
+  <a class="back" href="/ru/loyihalar/">← Проекты</a>
+
+  <h1>Atoyo Santexnika</h1>
+  <p class="live">⏸ Сайт остановлен (26.10.2026) — закрытый репозиторий</p>
+  <p>Магазин сантехники и отопительного оборудования в Коканде. Ассортимент большой — сайт рассчитан более чем на 10 000 товаров.</p>
+
+  <h2>Как было раньше</h2>
+  <p>Торговля шла через канал в Telegram и по телефону. Клиент писал, чтобы узнать цену, продавец отвечал на это весь день. Если цена менялась, в канале оставалась старая. Заказы записывали вручную.</p>
+
+  <h2>Что мы сделали</h2>
+  <ul class="done">
+    <li><b>Сайт.</b> Каталог, поиск, фильтры, корзина. Заказать можно и без регистрации. На узбекском, русском и английском.</li>
+    <li><b>Заказы в группу.</b> Каждый заказ приходит в группу сотрудников. Под ним кнопки: «Принять», «В доставке», «Завершён». После нажатия статус видит и клиент.</li>
+    <li><b>Telegram-бот</b> — <a href="https://t.me/Atoyo_uz_bot" target="_blank" rel="noopener">@Atoyo_uz_bot</a>. Можно найти товар и заказать прямо в боте, не заходя на сайт.</li>
+    <li><b>Канал.</b> Новый товар публикуется сам, с фото и ценой.</li>
+    <li><b>Android-приложение.</b> Всё, что есть на сайте, — в телефоне; приходят уведомления о статусе заказа.</li>
+    <li><b>Админ-панель.</b> Товары, цены, остатки и заказы в одном месте. Цену меняете один раз — на сайте, в боте, приложении и канале она одинаковая.</li>
+    <li><b>AI-помощник</b> на сайте, в приложении и боте. Отвечает на вопросы клиентов, берёт цены и остатки из базы, в боте сам принимает заказ.</li>
+    <li><b>AI-контент.</b> По узбекскому названию и фото товара AI пишет описание и переводит его на русский и английский. Из обычного фото делает каталожное: белый фон, интерьер, другой ракурс.</li>
+    <li><b>Склад и отчёты.</b> Приход, расход, возврат, пересчёт. Выручка, прибыль, средний чек, самые продаваемые товары. Загрузка каталога из Excel.</li>
+    <li><b>Оптовый кабинет.</b> Магазины из регионов входят по секретному ключу и видят оптовые цены.</li>
+    <li><b>Телевизор в магазине.</b> Товары сменяют друг друга: крупное фото, цена и QR-код — нужен только браузер.</li>
+    <li><b>iPhone и компьютер.</b> На iPhone сайт добавляется на главный экран и работает как приложение (PWA), для компьютера магазина есть программа.</li>
+    <li><b>3D-просмотр</b> (тест). Модель товара можно вращать пальцем и менять цвет.</li>
+    <li><b>Контроль расходов.</b> Когда подходит срок оплаты сервера, AI, домена или SMS, в группу приходит напоминание. На расходы AI стоит лимит.</li>
+  </ul>
+
+  <h2>Сейчас</h2>
+  <p>Система работала полностью: клиент сам видел цену и заказывал, продавец принимал заказ в Telegram одной кнопкой, цена везде была одинаковой. В каталог внесли ≈500 товаров.</p>
+  <p>Остановлена 26.10.2026: у сотрудников не было времени вести систему каждый день. Код сохранён — его можно адаптировать и запустить для другого магазина.</p>
+  <!-- egasi to'ldiradi: oylik buyurtmalar soni, sayt tashrifchilari, tejalgan vaqt, do'kon egasining fikri -->
+
+  <p class="note">Чего не было: живой онлайн-оплаты — интеграция Payme/Click готова в коде, но ключ мерчанта не подключили; каталог был заполнен не полностью, Android-приложения не было в Play Market.</p>
+
+  <a class="cta" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Хочу такую же — написать</a>
+</article>
+</body>
+</html>

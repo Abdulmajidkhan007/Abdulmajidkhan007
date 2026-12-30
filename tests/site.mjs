@@ -7,6 +7,7 @@
 import { createRequire } from "node:module";
 const { chromium } = createRequire(import.meta.url)("playwright");
 import http from "node:http";
+import { execFileSync } from "node:child_process";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -44,6 +45,10 @@ const PAGES = [
   { path: "/sorovnoma/", type: ["BreadcrumbList"], menyuda: false },
 ];
 
+// Ruscha va inglizcha nusxalar tools/til.py dan chiqadi: o'sha sahifalar, o'sha qoidalar.
+const TILLAR = { uz: "", ru: "/ru", en: "/en" };
+execFileSync("python3", [new URL("../tools/til.py", import.meta.url).pathname, "--tekshir"], { stdio: "inherit" });
+
 const browser = await chromium.launch();
 
 // ---------- 1–2. SEO va havolalar (statik tekshiruv, brauzerda parse) ----------
@@ -51,8 +56,10 @@ async function seo() {
   const ctx = await browser.newContext();
   const page = await ctx.newPage();
   const links = new Set();
+  for (const [til, old] of Object.entries(TILLAR)) {
   let headerRef = null, footerRef = null;
-  for (const p of PAGES) {
+  for (const p0 of PAGES) {
+    const p = { ...p0, path: old + p0.path };
     const res = await page.goto(base + p.path);
     assert.equal(res.status(), 200, p.path);
     const m = await page.evaluate(() => {
@@ -66,9 +73,13 @@ async function seo() {
         ogUrl: meta("meta[property='og:url']"),
         ogImage: meta("meta[property='og:image']"),
         lang: document.documentElement.lang,
+        locale: meta("meta[property='og:locale']"),
+        alt: [...document.querySelectorAll("link[rel=alternate][hreflang]")].map((l) => [l.hreflang, l.getAttribute("href")]),
+        tillar: [...document.querySelectorAll(".tillar a")].map((a) => [a.lang, a.getAttribute("href"), a.getAttribute("aria-current")]),
+        matn: document.body.innerText,
         h1: document.querySelectorAll("h1").length,
         ld: [...document.querySelectorAll("script[type='application/ld+json']")].map((s) => s.textContent),
-        header: document.querySelector(".site-header").outerHTML.replace(/ aria-current="page"/g, ""),
+        header: document.querySelector(".site-header").outerHTML.replace(/ aria-current="page"/g, "").replace(/<nav class="tillar"[^]*?<\/nav>/, ""),
         footer: document.querySelector(".site-footer").outerHTML,
         current: [...document.querySelectorAll(".site-header [aria-current=page]")].map((a) => a.getAttribute("href")),
         hrefs: [...document.querySelectorAll("a[href], link[rel=stylesheet], script[src], img[src]")]
@@ -82,14 +93,19 @@ async function seo() {
     assert.equal(m.canonical, ORIGIN + p.path, `${p.path}: canonical`);
     assert.equal(m.ogUrl, ORIGIN + p.path);
     assert.ok(m.ogTitle && m.ogDesc && m.ogImage?.startsWith(ORIGIN + "/"), `${p.path}: OG`);
-    assert.equal(m.lang, "uz");
+    assert.equal(m.lang, til);
+    assert.equal(m.locale, { uz: "uz_UZ", ru: "ru_RU", en: "en_US" }[til]);
+    assert.deepEqual(m.alt, [["uz", ""], ["ru", "/ru"], ["en", "/en"], ["x-default", ""]].map(([h, o]) => [h, ORIGIN + o + p0.path]), `${p.path}: hreflang`);
+    assert.deepEqual(m.tillar, Object.entries(TILLAR).map(([h, o]) => [h, o + p0.path, h === til ? "true" : null]), `${p.path}: til tugmalari`);
+    // Tarjimada o'zbekcha harf qolmasin.
+    if (til !== "uz") assert.ok(!/[şçğöŞÇĞÖ]/.test(m.matn), `${p.path}: tarjima qilinmagan: ${m.matn.match(/.*[şçğöŞÇĞÖ].*/)?.[0]}`);
     assert.equal(m.h1, 1, `${p.path}: bitta h1`);
     const types = m.ld.map((t) => JSON.parse(t)["@type"]);
     assert.deepEqual(types, p.type, `${p.path}: JSON-LD turlari`);
     const lds = m.ld.map((t) => JSON.parse(t));
     const crumbs = lds.find((o) => o["@type"] === "BreadcrumbList");
     if (crumbs) {
-      assert.equal(crumbs.itemListElement[0].item, ORIGIN + "/");
+      assert.equal(crumbs.itemListElement[0].item, ORIGIN + old + "/");
       assert.equal(crumbs.itemListElement.at(-1).item, ORIGIN + p.path);
     }
     const faq = lds.find((o) => o["@type"] === "FAQPage");
@@ -98,11 +114,12 @@ async function seo() {
       assert.deepEqual(faq.mainEntity.map((q) => [q.name, q.acceptedAnswer.text]), m.faqVisible);
     }
     for (const i of m.imgs) assert.ok(i.w && i.h && i.alt, `${p.path}: ${i.src} — width/height/alt`);
-    assert.deepEqual(m.current, p.path === "/" ? ["/"] : p.menyuda === false ? [] : [p.path], `${p.path}: aria-current`);
+    assert.deepEqual(m.current, p0.path === "/" ? [p.path] : p.menyuda === false ? [] : [p.path], `${p.path}: aria-current`);
     headerRef ??= m.header; footerRef ??= m.footer;
     assert.equal(m.header, headerRef, `${p.path}: header boshqa sahifalardan farq qiladi`);
     assert.equal(m.footer, footerRef, `${p.path}: footer boshqa sahifalardan farq qiladi`);
     for (const h of m.hrefs) links.add(new URL(h, base + p.path).href);
+  }
   }
 
   // Ichki havolalar va #anchor'lar mavjud.
@@ -120,7 +137,7 @@ async function seo() {
   const robots = readFileSync(join(ROOT, "robots.txt"), "utf8");
   for (const l of ["Disallow: /demo-atoyo.html", "Disallow: /atoyo-pauza/", `Sitemap: ${ORIGIN}/sitemap.xml`]) assert.ok(robots.includes(l), l);
   const locs = [...readFileSync(join(ROOT, "sitemap.xml"), "utf8").matchAll(/<loc>(.*?)<\/loc>/g)].map((x) => x[1]);
-  for (const p of PAGES) assert.ok(locs.includes(ORIGIN + p.path), `sitemap: ${p.path}`);
+  for (const o of Object.values(TILLAR)) for (const p of PAGES) assert.ok(locs.includes(ORIGIN + o + p.path), `sitemap: ${o}${p.path}`);
   for (const l of locs) {
     assert.ok(resolve(new URL(l).pathname), `sitemap 404: ${l}`);
     assert.ok(!/demo-|atoyo-pauza/.test(l), `sitemap'da yopiq sahifa: ${l}`);
@@ -140,7 +157,7 @@ async function seo() {
   assert.ok(!/\+998|@gmail|@mail/.test(llms), "llms.txt'da telefon/email bo'lmasin");
 
   // Eski bitta sahifali manzillar yangi joyga olib boradi; o'zgarmasligi kerak bo'lgan manzillar joyida.
-  for (const [from, to] of [["/#ariza", "/boglanish/"], ["/#kalkulyator", "/narxlar/#kalkulyator"], ["/#ishlar", "/loyihalar/"], ["/#keys", "/loyihalar/#keys"], ["/#paketlar", "/narxlar/"], ["/#savollar", "/savollar/"]]) {
+  for (const [from, to] of [["/#ariza", "/boglanish/"], ["/#kalkulyator", "/narxlar/#kalkulyator"], ["/#ishlar", "/loyihalar/"], ["/#keys", "/loyihalar/#keys"], ["/#paketlar", "/narxlar/"], ["/#savollar", "/savollar/"], ["/ru/#ariza", "/ru/boglanish/"]]) {
     await page.goto(base + from);
     await page.waitForURL(base + to);
   }
@@ -397,13 +414,50 @@ async function forms(name, viewport) {
   console.log("OK forms", name);
 }
 
+// ---------- 5. Ruscha va inglizcha: sig'ishi, skript matnlari, formadan bizga keladigan qiymat o'zbekcha qolishi ----------
+async function tillar() {
+  const KUT = { ru: ["≈ 4,5 млн сум", "Введите имя", "Отправить заявку"], en: ["≈ 4.5M UZS", "Enter your name", "Send request"] };
+  for (const til of ["ru", "en"]) for (const width of [360, 900, 1366]) {
+    const ctx = await browser.newContext({ viewport: { width, height: 800 } });
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on("pageerror", (e) => errors.push(String(e)));
+    for (const p of [...PAGES, { path: "/keys-atoyo.html" }]) {
+      await page.goto(`${base}/${til}${p.path}`);
+      const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      assert.ok(over <= 0, `${til} ${width} ${p.path}: gorizontal scroll ${over}px`);
+      const past = await page.evaluate(() => [...document.querySelectorAll(".site-header li a, .site-header .logo")].filter((a) => a.offsetParent && a.getClientRects().length && a.offsetHeight > 48).length);
+      assert.equal(past, 0, `${til} ${width} ${p.path}: menyu ikki qatorga tushgan`);
+      if (shots && (p.path === "/" || p.path === "/narxlar/")) await page.screenshot({ path: `${shots}/${til}-${width}-${p.path === "/" ? "bosh" : "narx"}.png` });
+    }
+    if (width === 360) {
+      await page.goto(`${base}/${til}/narxlar/?tanlash=menu#kalkulyator`);
+      assert.equal((await page.locator("#calc-total").textContent()).trim(), KUT[til][0]);
+      await page.goto(`${base}/${til}/boglanish/`);
+      assert.equal((await page.locator("#ariza-form .btn-text").textContent()).trim(), KUT[til][2]);
+      await page.locator("#ariza-form button[type=submit]").click();
+      assert.equal(await page.locator("#ariza-form [data-err=ism]").textContent(), KUT[til][1]);
+      const val = (u) => page.goto(base + u).then(() => page.$$eval("form option, form input[type=radio], [data-savol], [data-kerak], [data-name]", (l) => l.map((e) => [e.value, e.dataset.savol, e.dataset.kerak, e.dataset.name])));
+      for (const u of ["/boglanish/", "/sorovnoma/", "/narxlar/"]) assert.deepEqual(await val(`/${til}${u}`), await val(u), `${til}${u}: formadagi qiymatlar o'zgargan`);
+    }
+    assert.deepEqual(errors, [], `${til} ${width}: skript xatosi`);
+    await ctx.close();
+  }
+  console.log("OK tillar: ru, en");
+}
+
+// Hammasi ketma-ket; bitta bo'lak: QISM=seo|visual|forms|tillar node tests/site.mjs
+const qism = (n) => !process.env.QISM || process.env.QISM === n;
 try {
-  await seo();
-  for (const scheme of ["light", "dark"]) {
+  if (qism("seo")) await seo();
+  if (qism("tillar")) await tillar();
+  if (qism("visual")) for (const scheme of ["light", "dark"]) {
     await visual(`telefon-390-${scheme}`, { width: 390, height: 844 }, scheme);
     await visual(`planshet-820-${scheme}`, { width: 820, height: 1180 }, scheme);
     await visual(`desktop-1366-${scheme}`, { width: 1366, height: 768 }, scheme);
   }
-  await forms("telefon-390", { width: 390, height: 844 });
-  await forms("desktop-1366", { width: 1366, height: 768 });
+  if (qism("forms")) {
+    await forms("telefon-390", { width: 390, height: 844 });
+    await forms("desktop-1366", { width: 1366, height: 768 });
+  }
 } finally { await browser.close(); server.close(); }

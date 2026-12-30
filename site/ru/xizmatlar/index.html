@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- tools/til.py yasagan: o'zbekcha sahifani va tools/lugat.json ni tahrirlang. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Услуги: Telegram-бот, интернет-магазин, Android-приложение</title>
+<meta name="description" content="Telegram-бот (от 1,5 млн сум), одностраничный сайт, меню в боте, интернет-магазин, Android-приложение и складской учёт: что входит, сроки и цены.">
+<link rel="canonical" href="https://nafisoft.uz/ru/xizmatlar/">
+<link rel="alternate" hreflang="uz" href="https://nafisoft.uz/xizmatlar/">
+<link rel="alternate" hreflang="ru" href="https://nafisoft.uz/ru/xizmatlar/">
+<link rel="alternate" hreflang="en" href="https://nafisoft.uz/en/xizmatlar/">
+<link rel="alternate" hreflang="x-default" href="https://nafisoft.uz/xizmatlar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="NafiSoft">
+<meta property="og:url" content="https://nafisoft.uz/ru/xizmatlar/">
+<meta property="og:title" content="Услуги: Telegram-бот, интернет-магазин, Android-приложение">
+<meta property="og:description" content="Telegram-бот (от 1,5 млн сум), одностраничный сайт, меню в боте, интернет-магазин, Android-приложение и складской учёт: что входит, сроки и цены.">
+<meta property="og:image" content="https://nafisoft.uz/img/atoyo-bosh.webp">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<script>
+  // Tema sahifa chizilishidan oldin qo'yiladi — "oq chaqnash" bo'lmasin.
+  (function () {
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) { /* saqlash yopiq bo'lsa — tizim temasi */ }
+  })();
+</script>
+<link rel="preload" href="/assets/fonts/geologica-kirill.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://nafisoft.uz/ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Услуги",
+      "item": "https://nafisoft.uz/ru/xizmatlar/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/ru/"><img src="/assets/logo.svg" width="34" height="34" alt="Логотип NafiSoft"> NafiSoft</a>
+    <nav class="main-nav" id="main-nav" aria-label="Главное меню">
+      <ul>
+        <li><a href="/ru/xizmatlar/" aria-current="page">Услуги</a></li>
+        <li><a href="/ru/narxlar/">Цены</a></li>
+        <li><a href="/ru/loyihalar/">Проекты</a></li>
+        <li><a href="/ru/kompaniya/">Компания</a></li>
+        <li><a href="/ru/savollar/">Вопросы</a></li>
+        <li class="nav-cta"><a href="/ru/boglanish/">Оставить заявку</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <nav class="tillar" aria-label="Til">
+        <a href="/xizmatlar/" hreflang="uz" lang="uz">UZ</a>
+        <a href="/ru/xizmatlar/" hreflang="ru" lang="ru" aria-current="true">RU</a>
+        <a href="/en/xizmatlar/" hreflang="en" lang="en">EN</a>
+      </nav>
+      <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Светлая / тёмная тема">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap page-head">
+    <nav class="crumbs" aria-label="Навигационная цепочка"><ol>
+      <li><a href="/ru/">Главная</a></li>
+      <li><span aria-current="page">Услуги</span></li>
+    </ol></nav>
+    <h1>Услуги: CRM, сайт, Telegram-бот и AI</h1>
+    <p>По каждой услуге — что делаем, кому подходит, срок и примерная цена. Не знаете, что выбрать, — напишите, подберём вместе.</p>
+  </div>
+  <section style="padding-top:28px;padding-bottom:28px">
+    <div class="wrap">
+      <div class="dirs">
+        <a class="dir" href="/ru/xizmatlar/#crm">
+          <img src="/assets/ikon-crm.svg" width="96" height="96" alt="Значок CRM и систем учёта">
+          <span class="dir-no" aria-hidden="true">01</span>
+          <h2>CRM и системы учёта</h2>
+          <p>Для учебных центров и магазинов: клиенты, оплаты, долги, склад и касса.</p>
+        </a>
+        <a class="dir" href="/ru/xizmatlar/#dastur">
+          <img src="/assets/ikon-dastur.svg" width="96" height="96" alt="Значок программы под задачу">
+          <span class="dir-no" aria-hidden="true">02</span>
+          <h2>Программа под задачу</h2>
+          <p>Сначала выясняем, где работа буксует, потом вместе выбираем решение.</p>
+        </a>
+        <a class="dir" href="/ru/xizmatlar/#dokon">
+          <img src="/assets/ikon-sayt.svg" width="96" height="96" alt="Значок сайта, бота и приложения">
+          <span class="dir-no" aria-hidden="true">03</span>
+          <h2>Сайт, бот и приложение</h2>
+          <p>Интернет-магазин, Telegram-бот, мини-приложение, одностраничный сайт и Android-приложение.</p>
+        </a>
+        <a class="dir" href="/ru/xizmatlar/#ai">
+          <img src="/assets/ikon-ai.svg" width="96" height="96" alt="Значок AI и автоматизации">
+          <span class="dir-no" aria-hidden="true">04</span>
+          <h2>AI и автоматизация</h2>
+          <p>Ежедневную рутину выполняет программа, а AI помогает с текстами и изображениями.</p>
+        </a>
+        <a class="dir dir-ask" href="/ru/boglanish/?tur=buyurtma&amp;paket=Bilmayman%2C%20maslahat%20kerak">
+          <img src="/assets/ikon-maslahat.svg" width="96" height="96" alt="Значок консультации">
+          <h2>Не знаю, нужна консультация</h2>
+          <p>Так тоже бывает. Расскажите о своей работе, и мы вместе определим, что нужно.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="grid grid-2">
+        <article class="card svc" id="crm">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#maktab"/></svg></span>
+          <h2>CRM: учебный центр и магазин</h2>
+          <p>Это не готовая коробка: систему разрабатываем под то, как устроена ваша работа.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>Список и история клиентов или учеников</li>
+            <li>Оплаты, долги и напоминания</li>
+            <li>Отдельные права для сотрудников</li>
+            <li>Отчёты за день и месяц</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Учебный центр, магазин, оптовая торговля.</p>
+          <p class="price">Цена зависит от задачи<small> · назовём письменно после разговора</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=CRM%20va%20hisob%20tizimi">Оставить заявку</a>
+          </div>
+        </article>
+        <article class="card svc" id="ai">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dastur"/></svg></span>
+          <h2>AI и автоматизация</h2>
+          <p>То, что каждый день повторяется вручную, поручаем программе.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>Подготовка текста каталога по фото товара</li>
+            <li>Бот-помощник для вопросов клиентов</li>
+            <li>Автоматизация работы между Excel и Telegram</li>
+            <li>AI может ошибаться: в важных местах решение подтверждает человек</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Бизнесу, где много времени уходит на однотипную работу.</p>
+          <p class="price">Цена зависит от задачи<small> · назовём письменно после разговора</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=AI%20va%20avtomatlashtirish">Оставить заявку</a>
+          </div>
+        </article>
+        <article class="card svc" id="bot">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#bot"/></svg></span>
+          <h2>Простой Telegram-бот</h2>
+          <p>Отвечает на вопросы, собирает заявки.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>Клиент задаёт вопрос — бот сразу отвечает</li>
+            <li>Заявки и заказы приходят в ваш Telegram</li>
+            <li>Список клиентов хранится в самом боте</li>
+            <li>Запустим бота и научим им пользоваться</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Магазин, кафе, учебный центр, салон красоты, сфера услуг.</p>
+          <p class="price">≈ 1,5 млн сум<small>и выше · срок ≈ 3–7 дней</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=Oddiy%20Telegram%20bot">Оставить заявку</a>
+            <a class="btn btn-ghost" href="/ru/narxlar/?tanlash=bot#kalkulyator">Рассчитать цену</a>
+          </div>
+        </article>
+        <article class="card svc" id="menyu">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#menyu"/></svg></span>
+          <h2>Бот + встроенное меню (мини-приложение)</h2>
+          <p>Меню ресторана или каталог прямо в Telegram: клиент выбирает, кладёт в корзину и заказывает.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>В Telegram открывается красивое меню или каталог</li>
+            <li>Клиент выбирает, кладёт в корзину и оформляет заказ</li>
+            <li>Заказ сразу приходит вам и сотрудникам</li>
+            <li>Цены и блюда можете менять сами</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Ресторан, кафе, доставка, небольшой магазин.</p>
+          <p class="price">≈ 4,5 млн сум<small>и выше · срок ≈ 2–3 недели</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=Bot%20%2B%20ichki%20menyu%20(mini%20ilova)">Оставить заявку</a>
+            <a class="btn btn-ghost" href="/ru/narxlar/?tanlash=menu#kalkulyator">Рассчитать цену</a>
+          </div>
+        </article>
+        <article class="card svc" id="sayt">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#sayt"/></svg></span>
+          <h2>Одностраничный сайт</h2>
+          <p>Красивая страница о вашем бизнесе: услуги, цены, адрес, форма заявки.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>Хорошо выглядит и на телефоне, и на компьютере</li>
+            <li>Услуги, цены, адрес и карта</li>
+            <li>Форма заявки — сообщение приходит в ваш Telegram</li>
+            <li>Настроим, чтобы сайт находили в Google</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Новый бизнес, сфера услуг, учебный центр, мастера и специалисты.</p>
+          <p class="price">≈ 3 млн сум<small>и выше · срок ≈ 5–10 дней</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=Bir%20sahifali%20sayt">Оставить заявку</a>
+            <a class="btn btn-ghost" href="/ru/narxlar/?tanlash=sayt#kalkulyator">Рассчитать цену</a>
+          </div>
+        </article>
+        <article class="card svc" id="dokon">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dokon"/></svg></span>
+          <h2>Интернет-магазин</h2>
+          <p>Товары, поиск, корзина, заказы и админ-панель, которой вы управляете сами.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>Каталог товаров, поиск и корзина</li>
+            <li>Заказы приходят и в ваш Telegram</li>
+            <li>Админ-панель: товары и цены меняете сами</li>
+            <li>Разместим на домене и запустим</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Магазины с большим ассортиментом: одежда, продукты, товары для дома.</p>
+          <p class="price">≈ 8 млн сум<small>и выше · срок ≈ 3–5 недель</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=Internet-do'kon">Оставить заявку</a>
+            <a class="btn btn-ghost" href="/ru/narxlar/?tanlash=dokon#kalkulyator">Рассчитать цену</a>
+          </div>
+        </article>
+        <article class="card svc" id="android">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#android"/></svg></span>
+          <h2>Android-приложение</h2>
+          <p>Мобильное приложение для вашего магазина или сервиса, разместим в Play Market.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>Каталог, корзина, заказ</li>
+            <li>Уведомления о новостях на телефон</li>
+            <li>Одна база данных с вашим сайтом и Telegram</li>
+            <li>Разместим в Play Market</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Магазины с постоянными клиентами, доставка и сфера услуг.</p>
+          <p class="price">≈ 5 млн сум<small>и выше · срок ≈ 3–6 недель</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=Android%20ilova">Оставить заявку</a>
+            <a class="btn btn-ghost" href="/ru/narxlar/?tanlash=android#kalkulyator">Рассчитать цену</a>
+          </div>
+        </article>
+        <article class="card svc" id="hisob">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#hisob"/></svg></span>
+          <h2>Учёт торговли и склада</h2>
+          <p>Приход и расход, остатки, касса, отчёты — в одном месте.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>Приход и расход товара, остатки на складе</li>
+            <li>Касса и отчёт о продажах за день</li>
+            <li>Какой товар продаётся лучше, а какой залежался</li>
+            <li>Одна система вместо тетради и Excel</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Магазины со складом и кассой, оптовая торговля.</p>
+          <p class="price">≈ 12 млн сум<small>и выше · срок ≈ 1–2 месяца</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=Savdo%20va%20ombor%20hisobi">Оставить заявку</a>
+            <a class="btn btn-ghost" href="/ru/narxlar/?tanlash=hisob#kalkulyator">Рассчитать цену</a>
+          </div>
+        </article>
+        <article class="card svc" id="dastur">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#dastur"/></svg></span>
+          <h2>Разработка программы</h2>
+          <p>Сначала изучаем вашу задачу, потом вместе выбираем решение: сайт, бот, приложение или отдельная программа.</p>
+          <h3 class="svc-sub">Что делаем</h3>
+          <ul class="list">
+            <li>Расспросим, как сейчас идёт работа и где возникают трудности</li>
+            <li>Скажем, что вам нужно: сайт, бот, приложение или отдельная программа</li>
+            <li>Письменно согласуем объём работ, срок и цену</li>
+            <li>Разработаем программу под эту задачу, например: база клиентов, очередь, отчёты</li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Бизнесу, у которого есть проблема, но неясно, какая программа её решит, или готовые пакеты не подошли.</p>
+          <p class="price">Цена зависит от задачи<small> · срок тоже зависит от неё</small></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/ru/boglanish/?tur=buyurtma&amp;paket=Dastur%20ishlab%20chiqish">Оставить заявку</a>
+            <a class="btn btn-ghost" href="/ru/sorovnoma/">Заполнить опрос</a>
+          </div>
+        </article>
+        <article class="card svc" id="qoshimcha">
+          <span class="icon" aria-hidden="true"><svg class="ico"><use href="/assets/icons.svg#qoshimcha"/></svg></span>
+          <h2>Дополнения</h2>
+          <p>Возможности, которые добавляются к основной работе.</p>
+          <ul class="list" style="margin-top:12px">
+            <li>Добавление товаров с помощью AI — <b>+2 млн сум</b></li>
+            <li>Экран для ТВ в магазине — <b>+2 млн сум</b></li>
+            <li>Мобильное приложение (дополнение к сайту) — <b>+5 млн сум</b></li>
+            <li>Ежемесячная поддержка — <b>500 тыс. сум/мес.</b></li>
+          </ul>
+          <p class="svc-who"><b>Кому подходит:</b> Каждому клиенту, выбравшему один из пакетов выше.</p>
+          <div class="actions" style="margin-top:auto;padding-top:12px">
+            <a class="btn btn-ghost" href="/ru/narxlar/#kalkulyator">Рассчитать в калькуляторе</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="soft" id="qanday-ishlaydi">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <p class="kicker">Заказы</p>
+          <h2>Заказ сразу приходит в Telegram</h2>
+          <p>Каждый заказ приходит вам или в группу сотрудников: кто, что, сколько и номер телефона. Под ним кнопки «Принять», «В доставке», «Завершён». После нажатия статус видит и клиент.</p>
+          <ul class="list">
+            <li>Заказы с сайта и из бота приходят в одно место</li>
+            <li>Заказать можно без регистрации</li>
+          </ul>
+        </div>
+        <div class="tg-mock" role="img" aria-label="Схема: сообщение о заказе в группе Telegram и кнопки статуса">
+          <div class="tg-head"><span class="tg-ava" aria-hidden="true">B</span><div><b>Заказы магазина</b><span>группа · бот</span></div></div>
+          <div class="tg-msg">
+            <p><b>🛒 Новый заказ</b></p>
+            <p class="muted">Клиент: Пример · +998 00 000 00 00</p>
+            <p>Шаровой кран 1/2 — 2 шт.</p>
+            <p>Труба PPR 20 мм — 10 шт.</p>
+            <p><b>Итого: пример суммы</b></p>
+          </div>
+          <div class="tg-keys" aria-hidden="true"><span>Принять</span><span>В доставке</span><span>Завершён</span></div>
+          <p class="tg-note">Схема (данные для примера). Кнопки такие же, как у Atoyo.</p>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <p class="kicker">Каталог</p>
+          <h2>Клиент сам видит цену</h2>
+          <p>Категории, поиск, фильтры и корзина. Даже при большом ассортименте товар находится быстро: сайт Atoyo рассчитан более чем на 10 000 товаров.</p>
+          <ul class="list">
+            <li>Удобно и на телефоне, и на компьютере</li>
+            <li>По желанию — каталог и внутри Telegram (мини-приложение)</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="/img/atoyo-katalog.webp" width="960" height="540" loading="lazy" decoding="async" alt="Каталог Atoyo: категории, поиск и карточки товаров">
+          <figcaption>Каталог Atoyo — снимок настоящего сайта, данные для примера.</figcaption>
+        </figure>
+      </div>
+
+      <div class="feature">
+        <div>
+          <p class="kicker">Админ-панель</p>
+          <h2>Ценами и заказами управляете сами</h2>
+          <p>Товары, цены, остатки и заказы в одном месте. Цену меняете один раз — на сайте, в боте, приложении и канале она одинаковая.</p>
+          <ul class="list">
+            <li>Статусы заказа: ожидает, принят, в доставке, завершён</li>
+            <li>Загрузка каталога из Excel</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="/img/atoyo-buyurtmalar.webp" width="960" height="540" loading="lazy" decoding="async" alt="Админ-панель Atoyo: список заказов и кнопки статуса">
+          <figcaption>Админ-панель Atoyo, раздел заказов — данные для примера.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-box">
+        <h2>Вашему магазину нужна такая же система?</h2>
+        <p>Посмотрите работающие проекты и выберите понравившийся — адаптируем под ваш бизнес.</p>
+        <div class="actions">
+          <a class="btn btn-primary btn-lg" href="/ru/boglanish/">Оставить заявку</a>
+          <a class="btn btn-ghost btn-lg" href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Написать в Telegram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-row">
+    <p class="foot-copy">© 2026 NafiSoft</p>
+    <ul class="foot-links">
+      <li>Коканд</li>
+      <li><a href="tel:+998908545603">+998 90 854 56 03</a></li>
+      <li><a href="https://t.me/abdulmajid_sharipov" target="_blank" rel="noopener">Telegram</a></li>
+      <li><a href="https://t.me/NafiSoftUz" target="_blank" rel="noopener">Канал</a></li>
+      <li><a href="https://abdulmajid.uz" target="_blank" rel="noopener">Портфолио</a></li>
+      <li><a href="https://github.com/Abdulmajidkhan007" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

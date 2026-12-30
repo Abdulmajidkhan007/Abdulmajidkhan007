@@ -1,6 +1,6 @@
 # NafiSoft
 
-> NafiSoft (Qo'qon, O'zbekiston) — o'quv markaz va do'konlar uchun CRM va hisob tizimi, sayt, Telegram bot, Android ilova hamda AI ulash. Narxlar taxminiy: oddiy Telegram bot ≈ 1,5 mln so'mdan, internet-do'kon ≈ 8 mln so'mdan; CRM narxi suhbatdan keyin. Sayt tili — o'zbekcha.
+> NafiSoft (Qo'qon, O'zbekiston) — o'quv markaz va do'konlar uchun CRM va hisob tizimi, sayt, Telegram bot, Android ilova hamda AI ulash. Narxlar taxminiy: oddiy Telegram bot ≈ 1,5 mln so'mdan, internet-do'kon ≈ 8 mln so'mdan; CRM narxi suhbatdan keyin. Sayt uch tilda: o'zbekcha, ruscha (https://nafisoft.uz/ru/), inglizcha (https://nafisoft.uz/en/).
 
 ## Sahifalar
 
