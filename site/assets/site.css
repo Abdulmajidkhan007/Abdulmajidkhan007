@@ -547,25 +547,12 @@ input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: var(--
 .sheet-title { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* ---------- Footer ---------- */
-.site-footer { border-top: 1px solid var(--line); padding: 36px 0 40px; color: var(--muted); font-size: .95rem; background: var(--bg-soft); }
-.foot-grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
-.foot-title { color: var(--text); font-weight: 600; margin: 0 0 10px; }
-.foot-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.foot-links a { color: var(--text); text-decoration: none; }
+.site-footer { border-top: 1px solid var(--line); padding: 8px 0; color: var(--muted); font-size: .9rem; background: var(--bg-soft); }
+.foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; }
+.foot-copy { margin: 0; }
+.foot-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 20px; }
+.foot-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); text-decoration: none; }
 .foot-links a:hover { color: var(--accent); text-decoration: underline; }
-.foot-about p { margin: 8px 0 0; }
-.ct-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); overflow: hidden; }
-.ct-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-left: 16px; }
-.ct-list li + li { border-top: 1px solid var(--line); }
-.ct-label { color: var(--muted); }
-.ct-link {
-  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px;
-  color: var(--text); font-weight: 600; text-decoration: none; transition: background .15s, color .15s;
-}
-.ct-link svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
-.ct-link:hover { color: var(--accent); background: var(--accent-soft); }
-.ct-link:focus-visible { outline-offset: -2px; background: var(--accent-soft); }
-.foot-copy { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .88rem; }
 .solution { margin: 34px 0 0; padding: 24px 28px; border-radius: var(--radius); background: var(--slab); color: var(--slab-text); font-size: 1.15rem; }
 .solution b { color: var(--sun); }
 .compare td.nw { white-space: nowrap; }

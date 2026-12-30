@@ -173,8 +173,15 @@
     var ta = form.elements.tavsif;
     var btnText = $("button[type=submit] .btn-text", form);
 
+    // Har tabning matni alohida: "So'rang" havolasidan kelgan savol Buyurtma tabiga o'tib qolmasin.
+    var matn = { buyurtma: "", savol: "" };
+
     function select(name, focus) {
       if (!TEXT[name]) name = "buyurtma";
+      if (TEXT[tur.value] && tur.value !== name) {
+        matn[tur.value] = ta.value;
+        ta.value = matn[name];
+      }
       tabs.forEach(function (t) {
         var on = t.dataset.tab === name;
         t.setAttribute("aria-selected", String(on));

@@ -328,6 +328,14 @@ async function forms(name, viewport) {
   await page.goto(base + "/boglanish/?tur=savol&xabar=" + encodeURIComponent("Katalog-bot haqida"));
   assert.equal(await page.locator("#tab-savol").getAttribute("aria-selected"), "true");
   assert.equal(await m.locator("[name=tavsif]").inputValue(), "Katalog-bot haqida");
+  // Savol matni Buyurtma tabiga o'tib qolmaydi, har tab o'z matnini saqlaydi
+  await page.locator("#tab-buyurtma").click();
+  assert.equal(await m.locator("[name=tavsif]").inputValue(), "");
+  await m.locator("[name=tavsif]").fill("Do'konimga sayt kerak");
+  await page.locator("#tab-savol").click();
+  assert.equal(await m.locator("[name=tavsif]").inputValue(), "Katalog-bot haqida");
+  await page.locator("#tab-buyurtma").click();
+  assert.equal(await m.locator("[name=tavsif]").inputValue(), "Do'konimga sayt kerak");
   await page.goto(base + "/boglanish/?tur=buyurtma&paket=" + encodeURIComponent("Android ilova"));
   assert.equal(await m.locator("[name=paket]").inputValue(), "Android ilova");
 
