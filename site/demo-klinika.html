@@ -79,4 +79,5 @@ document.addEventListener('click',x=>{const b=x.target.closest('[data-a]');if(b&
 document.addEventListener('input',x=>{const t=x.target,d=t.dataset;if(d.f){S.f[d.f]=t.value;if(d.f==='fam'||d.f==='ism'){delete S.f.pid;$('eski').innerHTML=eski()}}else if(d.w){S.w[d.w]=t.value;$('yk').disabled=!t.value.trim()}else if(d.d)S.w.d[d.d][1]=t.value;else if(t.id==='qid'){S.qs=t.value;$('ryx').innerHTML=ryx()}});
 document.addEventListener('submit',x=>{x.preventDefault();if(x.target.id==='qf'){const f=S.f;let id=f.pid;if(!id){id=++S.id;S.P.push({id,fam:f.fam.trim(),ism:f.ism.trim(),yil:f.yil||'—',man:f.man||'—',tel:f.tel||'—',t:[]})}S.V.push({id:++S.id,p:id,n:null,sh:f.shifokor,x:f.xizmat,h:'kassa',vq:soat()});S.k=S.id;S.f={shifokor:SH[0],xizmat:'LOR ko‘rigi'};R();T('Kassaga yuborildi')}else{const d=new FormData(x.target);S.A.unshift({id:++S.id,ism:d.get('ism').trim(),tel:d.get('tel'),x:d.get('x'),vq:soat()});R();T('Ariza qabulxonaga tushdi')}});
 $('nom').textContent=NOM;S=yangi();R();
-</script></body></html>
+</script><script src="/assets/alifbo.js"></script>
+</body></html>

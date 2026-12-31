@@ -414,6 +414,67 @@ async function forms(name, viewport) {
   console.log("OK forms", name);
 }
 
+// ---------- 4b. Ariza oynasi: havola formani shu sahifada ochadi; yuklanmasa oddiy havola ----------
+async function oyna(viewport) {
+  const ctx = await browser.newContext({ viewport });
+  const page = await ctx.newPage();
+  const posts = [];
+  await mockWorker(page, posts);
+  const xato = [];
+  page.on("pageerror", (e) => xato.push(e.message));
+  const link = 'main a[href^="/boglanish/"]';
+  const dlg = page.locator("#ariza-oyna");
+  await page.goto(base + "/");
+  await page.locator(link).first().click();
+  await dlg.waitFor({ state: "visible" });
+  assert.equal(new URL(page.url()).pathname, "/", "oyna: sahifa almashmasin");
+  assert.equal(await page.evaluate(() => document.activeElement.name), "ism", "oyna: fokus ismda");
+  assert.ok(await dlg.evaluate((d) => d.scrollWidth <= d.clientWidth), "oyna: yon surilish yo'q");
+  if (shots) await page.screenshot({ path: `${shots}/oyna-${viewport.width}.png` });
+  // Yozilgan matn yopib ochilganda ham turadi.
+  await dlg.locator("[name=ism]").fill("Sinov");
+  await dlg.locator("[name=tel]").fill("+998901234567");
+  await dlg.locator("[name=tavsif]").fill("Sinov xabari");
+  await page.keyboard.press("Escape");
+  await dlg.waitFor({ state: "hidden" });
+  assert.ok(!(await page.evaluate(() => document.body.classList.contains("no-scroll"))), "oyna: yopilganda sahifa suriladi");
+  await page.locator('main a[href*="maslahat"]').first().click();
+  await dlg.waitFor({ state: "visible" });
+  assert.equal(await dlg.locator("[name=tavsif]").inputValue(), "Sinov xabari");
+  assert.equal(await dlg.locator("[name=paket]").inputValue(), "Bilmayman, maslahat kerak");
+  await page.evaluate(() => { document.querySelector("meta[name=ariza-url]").content = "https://worker.test/"; });
+  await dlg.locator("button[type=submit]").click();
+  await dlg.locator(".sent").waitFor({ state: "visible" });
+  assert.equal(posts.length, 1, "oyna: ariza bir marta ketadi");
+  // Forma yuklanmasa, havola odatdagidek sahifaga olib boradi.
+  await page.goto(base + "/ru/");
+  let birinchi = true;
+  await page.route("**/ru/boglanish/", (r) => (r.request().resourceType() === "fetch" && birinchi ? r.abort() : r.continue()));
+  await page.locator('main a[href^="/ru/boglanish/"]').first().click();
+  await page.waitForURL("**/ru/boglanish/**");
+  birinchi = false;
+  assert.deepEqual(xato, [], "oyna: JS xatosi");
+  await ctx.close();
+}
+
+// ---------- 4c. Demolar: ekranda eski imlo qolmagan, mantiq ishlaydi ----------
+async function demo() {
+  const page = await browser.newPage({ viewport: { width: 375, height: 800 } });
+  const xato = [];
+  page.on("pageerror", (e) => xato.push(e.message));
+  for (const p of ["/demo-klinika.html", "/demo-atoyo.html"]) {
+    await page.goto(base + p);
+    await page.waitForTimeout(800);
+    const t = await page.locator("body").innerText();
+    assert.match(t, /[şçöğ]/, `${p}: yangi alifbo ko'rinmadi`);
+    const eski = [...new Set(t.match(/[A-Za-z]*[ogOG]['‘’ʻ][A-Za-z]*|[A-Za-z]*(?:sh|ch|Sh|Ch)[a-z]*/g) || [])];
+    console.log(p, "o'zgarmagan so'zlar:", eski.join(", ") || "yo'q");
+    if (shots) await page.screenshot({ path: `${shots}/${p.slice(1, -5)}.png` });
+  }
+  assert.deepEqual(xato, [], "demo: JS xatosi");
+  await page.close();
+}
+
 // ---------- 5. Ruscha va inglizcha: sig'ishi, skript matnlari, formadan bizga keladigan qiymat o'zbekcha qolishi ----------
 async function tillar() {
   const KUT = { ru: ["≈ 4,5 млн сум", "Введите имя", "Отправить заявку"], en: ["≈ 4.5M UZS", "Enter your name", "Send request"] };
@@ -446,7 +507,7 @@ async function tillar() {
   console.log("OK tillar: ru, en");
 }
 
-// Hammasi ketma-ket; bitta bo'lak: QISM=seo|visual|forms|tillar node tests/site.mjs
+// Hammasi ketma-ket; bitta bo'lak: QISM=seo|visual|forms|tillar|oyna|demo node tests/site.mjs
 const qism = (n) => !process.env.QISM || process.env.QISM === n;
 try {
   if (qism("seo")) await seo();
@@ -456,6 +517,8 @@ try {
     await visual(`planshet-820-${scheme}`, { width: 820, height: 1180 }, scheme);
     await visual(`desktop-1366-${scheme}`, { width: 1366, height: 768 }, scheme);
   }
+  if (qism("oyna")) { await oyna({ width: 375, height: 812 }); await oyna({ width: 1366, height: 768 }); }
+  if (qism("demo")) await demo();
   if (qism("forms")) {
     await forms("telefon-390", { width: 390, height: 844 });
     await forms("desktop-1366", { width: 1366, height: 768 });
