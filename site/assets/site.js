@@ -227,8 +227,7 @@
 
   // Bog'lanish: bitta forma, 2 tab (Buyurtma / Savol). ?tur=buyurtma|savol&paket=...&xabar=...
   // Noma'lum yoki eski ?tur= qiymati — Buyurtma tabi.
-  var contactTabs = (function () {
-    var form = $("#ariza-form");
+  function contactTabs(form, q) {
     var tabs = $$("[role=tab]", form ? form.parentNode : document);
     if (!form || !tabs.length) return null;
     var tur = form.elements.tur;
@@ -280,20 +279,24 @@
         select(tabs[(i + d + tabs.length) % tabs.length].dataset.tab, true);
       });
     });
-    var q = new URLSearchParams(location.search);
-    select(q.get("tur") || "buyurtma", false);
-    var xabar = q.get("xabar");
-    if (xabar && !ta.value.trim()) ta.value = xabar.slice(0, 800);
-    var paket = q.get("paket");
     // Eski havolalar aniq xizmat nomi bilan keladi: yo'nalish tanlanadi, nomi matnga yoziladi.
     var YON = { "Savdo va ombor hisobi": "CRM va hisob tizimi", "Dastur ishlab chiqish": "Muammoga qarab dastur" };
-    if (paket && form.elements.paket) {
-      var sel = form.elements.paket;
-      var bor = $$("option", sel).some(function (o) { return o.value === paket; });
-      sel.value = bor ? paket : YON[paket] || "Sayt, bot yoki ilova";
-      if (!bor && !ta.value.trim()) ta.value = paket + ": ";
+    // Havoladagi tanlov. Odam yozib qo'ygan matn ustiga yozilmaydi.
+    function apply(q) {
+      select(q.get("tur") || "buyurtma", false);
+      var xabar = q.get("xabar");
+      if (xabar && !ta.value.trim()) ta.value = xabar.slice(0, 800);
+      var paket = q.get("paket");
+      if (paket && form.elements.paket) {
+        var sel = form.elements.paket;
+        var bor = $$("option", sel).some(function (o) { return o.value === paket; });
+        sel.value = bor ? paket : YON[paket] || "Sayt, bot yoki ilova";
+        if (!bor && !ta.value.trim()) ta.value = paket + ": ";
+      }
     }
+    apply(q);
     return {
+      apply: apply,
       extra: function (d) {
         if (tur.value === "savol") return { paket: "Savol" };
         return { paket: String(d.get("paket") || "") || "Buyurtma" };
@@ -301,7 +304,7 @@
       current: function () { return tur.value; },
       reselect: function () { select(tur.value, false); }
     };
-  })();
+  }
 
   // Ariza formalari. Tekshiruv ariza-worker/src/validate.ts bilan bir xil.
   // Ariza meta[name=ariza-url] manzilidagi Cloudflare Worker'ga ketadi, u bot orqali guruhga tashlaydi
@@ -448,16 +451,84 @@
       });
     }
 
-    var main = $("#ariza-form");
-    if (main) {
-      setup(main, function (d) {
-        if (!contactTabs) return { paket: String(d.get("paket") || "") };
-        var tab = contactTabs.current();
-        var x = contactTabs.extra(d);
+    function contact(form, q) {
+      var tabs = contactTabs(form, q);
+      setup(form, function (d) {
+        if (!tabs) return { paket: String(d.get("paket") || "") };
+        var tab = tabs.current();
+        var x = tabs.extra(d);
         // form.reset() yashirin "tur" ni ham tozalaydi — tabni saqlab qolamiz.
-        x.onSent = function () { main.elements.tur.value = tab; contactTabs.reselect(); };
+        x.onSent = function () { form.elements.tur.value = tab; tabs.reselect(); };
         return x;
       });
+      return tabs;
+    }
+
+    var main = $("#ariza-form");
+    if (main) {
+      contact(main, new URLSearchParams(location.search));
+    } else if (window.HTMLDialogElement) {
+      // Boshqa sahifalarda "Ariza" havolasi formani shu yerning o'zida, oynada ochadi. Forma bitta joyda
+      // turadi: boglanish/ dan olinadi. Yuklanmasa yoki JS bo'lmasa — oddiy havola sifatida ishlaydi.
+      (function () {
+        var YOL = /^\/(?:(?:ru|en)\/)?boglanish\/$/;
+        var dlg = null, tabs = null, vada = null;
+        function top(a) {
+          return a && a.origin === location.origin && YOL.test(a.pathname) && !a.hash ? a : null;
+        }
+        function yukla(url) {
+          if (vada) return vada;
+          vada = fetch(url)
+            .then(function (res) { if (!res.ok) throw new Error("status " + res.status); return res.text(); })
+            .then(function (html) {
+              var doc = new DOMParser().parseFromString(html, "text/html");
+              var form = $("#ariza-form", doc);
+              var h1 = $("h1", doc);
+              var meta = $("meta[name=ariza-url]", doc);
+              if (!form || !h1) throw new Error("forma yoq");
+              if (meta && !$("meta[name=ariza-url]")) document.head.appendChild(document.importNode(meta, true));
+              dlg = document.createElement("dialog");
+              dlg.className = "sheet ariza-oyna";
+              dlg.id = "ariza-oyna";
+              dlg.setAttribute("aria-labelledby", "ariza-oyna-h");
+              var bar = document.createElement("div");
+              bar.className = "sheet-bar";
+              var h = document.createElement("h2");
+              h.className = "sheet-title"; h.id = "ariza-oyna-h"; h.textContent = h1.textContent;
+              var x = document.createElement("button");
+              x.type = "button"; x.className = "sheet-close"; x.textContent = "✕";
+              x.setAttribute("aria-label", T("Yopiş", "Закрыть", "Close"));
+              x.addEventListener("click", function () { dlg.close(); });
+              bar.append(x, h);
+              var body = document.createElement("div");
+              body.className = "sheet-body";
+              body.appendChild(document.importNode(form.parentNode, true));
+              dlg.append(body, bar);
+              dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+              dlg.addEventListener("close", function () { if (!$("dialog[open]")) document.body.classList.remove("no-scroll"); });
+              document.body.appendChild(dlg);
+              tabs = contact($("#ariza-form", dlg), new URLSearchParams());
+            });
+          vada.catch(function () { vada = null; });
+          return vada;
+        }
+        document.addEventListener("pointerover", function (e) {
+          var a = top(e.target.closest && e.target.closest("a"));
+          if (a && e.pointerType === "mouse") yukla(a.pathname).catch(function () {});
+        });
+        document.addEventListener("click", function (e) {
+          var a = top(e.target.closest("a"));
+          if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.target === "_blank") return;
+          e.preventDefault();
+          yukla(a.pathname).then(function () {
+            if (dlg.open) return;
+            if (tabs) tabs.apply(new URLSearchParams(a.search));
+            document.body.classList.add("no-scroll");
+            dlg.showModal();
+            $("[name=ism]", dlg).focus();
+          }).catch(function () { location.href = a.href; });
+        });
+      })();
     }
 
     // So'rovnoma (/sorovnoma/): javoblar matnga yig'ilib, Worker'ning /sorovnoma yo'liga ketadi.
