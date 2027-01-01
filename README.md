@@ -6,7 +6,7 @@
 
 ## Experience
 
-**Frontend team lead — A.L.I.A. Learning Center** (CRM for training centers, [alia.uz](https://alia.uz)) · Jun 2026 – present
+**Frontend team lead — A.L.I.A. Learning Center** (CRM for training centers, [alia.uz](https://alia.uz)) · Aug 2026 – present
 - Migrated the whole frontend from JSX to strict TypeScript; 128 of the repo's 440+ commits are mine.
 - Wrote the team's coding rules and docs, so every frontend developer follows the same structure.
 - Built two-step login, developer and super-admin panels, duplicate-phone checks and teacher KPI screens.
